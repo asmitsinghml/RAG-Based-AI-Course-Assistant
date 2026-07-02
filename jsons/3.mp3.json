@@ -1,0 +1,894 @@
+{
+    "chunks": [
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 0.0,
+            "end": 5.72,
+            "text": " Hello guys, welcome to my YouTube channel. This is day 3 of 100 days of machine learning"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 5.72,
+            "end": 9.4,
+            "text": " and today we are going to study types of machine learning."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 9.4,
+            "end": 15.4,
+            "text": " So it's a very important topic and I will try to explain everything in detail."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 15.4,
+            "end": 20.6,
+            "text": " So first of all, types of machine learning depend on different things."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 20.6,
+            "end": 26.6,
+            "text": " So we will talk about 3 different things but in today's video we are going to focus on just one thing."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 26.6,
+            "end": 32.6,
+            "text": " The amount of supervision needed for a machine learning algorithm to get trained."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 32.6,
+            "end": 35.6,
+            "text": " How much supervision is needed? External supervision."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 35.6,
+            "end": 39.6,
+            "text": " Based on that, we will study types of machine learning algorithms."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 39.6,
+            "end": 43.6,
+            "text": " So I will first show you a chart and then we will discuss that chart in detail."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 43.6,
+            "end": 51.6,
+            "text": " So yeah, based on the amount of supervision needed, we can divide our machine learning algorithms"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 51.6,
+            "end": 57.6,
+            "text": " into 4 different categories. So the first category is supervised machine learning."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 57.6,
+            "end": 62.6,
+            "text": " Next one is unsupervised machine learning. Third is semi-supervised machine learning."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 62.6,
+            "end": 67.6,
+            "text": " And the last one is reinforcement learning. This is the most famous categorization."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 67.6,
+            "end": 73.6,
+            "text": " And whenever you watch a video or read a book, this will be the categorization that you will see"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 73.6,
+            "end": 78.6,
+            "text": " in most of the videos and texts. So let's discuss all of these in detail."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 78.6,
+            "end": 82.6,
+            "text": " You can divide supervised machine learning into 2 more categories."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 82.6,
+            "end": 89.6,
+            "text": " Regression and classification. You can also divide unsupervised learning into 4 categories."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 89.6,
+            "end": 95.6,
+            "text": " Clustering, dimensionality reduction, anomaly detection, and association rule learning."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 95.6,
+            "end": 101.6,
+            "text": " So we will study all of these in detail so that we can understand the logic behind them."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 101.6,
+            "end": 105.6,
+            "text": " So we will start with supervised machine learning. What is supervised machine learning?"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 105.6,
+            "end": 111.6,
+            "text": " So I will just switch tab. And over here we will discuss supervised machine learning."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 111.6,
+            "end": 117.6,
+            "text": " So see, machine learning is all about learning from data. Getting trained on your data."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 117.6,
+            "end": 126.6,
+            "text": " Now if you have input and output in data and your job is to find the relationship between input and output"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 126.6,
+            "end": 132.6,
+            "text": " so that you can tell the output for a new input, then this learning is called supervised machine learning."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 132.6,
+            "end": 141.6,
+            "text": " Let me explain it with an example. Let's say we have some student's data where we have 2 pieces of information"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 141.6,
+            "end": 146.6,
+            "text": " about each student. First, what is their IQ? Second, what is their CGPA?"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 146.6,
+            "end": 150.6,
+            "text": " And then we also have this data that whether they got a placement or not."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 150.6,
+            "end": 166.6,
+            "text": " We have this data of 5000 students. So a possible row will look like this."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 166.6,
+            "end": 180.6,
+            "text": " 87 IQ, 7.1 CGPA, placement done. 111 IQ, 8.9 CGPA, placement done. 75 IQ, 6.3 CGPA, placement not done."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 180.6,
+            "end": 189.6,
+            "text": " And so on. Like this I have data of 5000 students. If someone asks you which is the input column out of these 3 columns"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 189.6,
+            "end": 202.6,
+            "text": " then you can easily tell that these 2 columns, IQ and CGPA are your input columns and placement or not is your output column."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 202.6,
+            "end": 207.6,
+            "text": " So whether the output is placement or not depends on the other 2 columns."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 207.6,
+            "end": 214.6,
+            "text": " So in a way, it can be said that the data you have here, you have input and output."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 215.6,
+            "end": 219.6,
+            "text": " Now when you bring a machine learning algorithm, what will be its function?"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 219.6,
+            "end": 228.6,
+            "text": " To draw a mathematical relationship between this input and output so that in future if you ask about a new student"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 228.6,
+            "end": 237.6,
+            "text": " let's say you asked that there is 7.3 CGPA and 73 IQ, so tell me whether there will be a placement or not."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 237.6,
+            "end": 245.6,
+            "text": " So now your machine learning algorithm has learned about the patterns on this data, it can easily tell the output for this new input."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 245.6,
+            "end": 250.6,
+            "text": " Yes or No. And this is what supervised machine learning is. Let me summarize this for you."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 250.6,
+            "end": 259.6,
+            "text": " If you have a dataset which has input and output and your job is to understand the relationship between input and output"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 259.6,
+            "end": 265.6,
+            "text": " and to make a prediction on the new input, then this type of machine learning is known as supervised machine learning."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 265.6,
+            "end": 273.6,
+            "text": " And to be honest, most of the machine learning that you will do ahead, you will find that you are working more on supervised machine learning."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 273.6,
+            "end": 280.6,
+            "text": " Now comes the second part. There are 2 parts of supervised machine learning. The first one is regression."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 280.6,
+            "end": 291.6,
+            "text": " And the second one is classification. Now let's discuss what is regression and classification."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 291.6,
+            "end": 301.6,
+            "text": " To understand these two, we just need to understand the types of data. Generally, there are 2 types of data."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 301.6,
+            "end": 325.6,
+            "text": " One is numerical data like age, weight, CGPA, IQ. All these are numerical data. And the second is categorical data like your gender, nationality,"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 325.6,
+            "end": 334.6,
+            "text": " which brand of phone you use. All these are categorical. Now that we know that there are 2 types of data, let us understand what is regression."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 334.6,
+            "end": 344.6,
+            "text": " It is very simple. If you are working on a supervised machine learning problem, which means you have a dataset which has input and output columns."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 344.6,
+            "end": 355.6,
+            "text": " If your output column is numerical, then that supervised machine learning problem is called regression. Let's say I give you an example."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 355.6,
+            "end": 371.6,
+            "text": " For example, my input is IQ, CGPA, and my output is how much did I spend on the package. Now here is a row like this."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 371.6,
+            "end": 386.6,
+            "text": " 8.7, 8.9, package 6 lakhs. 111 IQ, 8.9, 4 lakhs. So these are numbers. So it is still a supervised machine learning problem but it will be regressed."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 386.6,
+            "end": 396.6,
+            "text": " Because your output column is numerical. Now if you understand this, then you will understand classification easily."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 396.6,
+            "end": 406.6,
+            "text": " The only difference in classification is that you are still working on a supervised machine learning problem but your output column is categorical."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 406.6,
+            "end": 417.6,
+            "text": " Like you saw earlier, placement will be there or not. This is categorical. So the first example we took was a classification problem in supervised machine learning."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 417.6,
+            "end": 425.6,
+            "text": " In future also you will get many supervised machine learning problems which will be either regression or classification. I will give you some examples."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 425.6,
+            "end": 436.6,
+            "text": " Given the data of the house, you have to predict the price of the house. Regression problem. You have to predict whether the mail is spam or not."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 436.6,
+            "end": 448.6,
+            "text": " You have to predict weather condition and tell whether it will rain or not. So you can see different ways of predicting. You have to see an image and tell whether it has a dog or not."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 448.6,
+            "end": 456.6,
+            "text": " You have to see different images and tell how many dogs are there. Again regression problem. So it is very simple guys. You have to just ask this question."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 456.6,
+            "end": 468.6,
+            "text": " First of all, is there input or output? If there is both, then it is a supervised machine learning problem. If someone asks you whether it is regression or classification, you will just see the output column."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 468.6,
+            "end": 479.6,
+            "text": " If it is a number, regression. If it is a category, classification. And that is the entire thing. That's all you have to study. I hope you understood supervised machine learning."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 480.6,
+            "end": 491.6,
+            "text": " Now let's move on to unsupervised machine learning. What is unsupervised machine learning? We will discuss that. So I will just write it down."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 491.6,
+            "end": 509.6,
+            "text": " So unsupervised machine learning is quite opposite of supervised machine learning. In supervised machine learning, you have input and output. In unsupervised, you have only input."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 509.6,
+            "end": 521.6,
+            "text": " I will give you an example. Let's say you have data of 5000 students. And you have only two columns. IQ and CGPA. No data of placement. So you have data like this."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 521.6,
+            "end": 538.6,
+            "text": " 77.0, 66.0, 109. So you have data of 5000 students. Now if you see carefully, I have only input here. So there can be no task prediction here."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 538.6,
+            "end": 551.6,
+            "text": " Because I don't know what to predict. So the question is what to do? So in unsupervised learning, you do many things. You do 4 things which I showed you in the first slide."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 551.6,
+            "end": 566.6,
+            "text": " Either you do clustering. I will discuss all of them one by one. You don't have to worry. Or you do dimensionality reduction. Or you do anomaly detection."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 566.6,
+            "end": 589.6,
+            "text": " Or you do clustering, dimensionality reduction, anomaly detection, and association rule learning. These are the 4 things you do. So we will discuss all of these things one by one."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 589.6,
+            "end": 603.6,
+            "text": " Let's first talk about clustering. So clustering is a very simple and useful thing. To be honest, unsupervised is very interesting and useful. In fact, when you do a lot of machine learning, you have to work on unsupervised machine learning."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 603.6,
+            "end": 614.6,
+            "text": " I will give you one example of clustering. So if you have data of students about 2 columns, you can actually plot this data on to a 2D coordinate system."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 614.6,
+            "end": 629.6,
+            "text": " Where on the x-axis, there will be IQ and on the y-axis, there will be CGPA. And all of your data can be plotted like this. Now what will a clustering algorithm do?"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 629.6,
+            "end": 645.6,
+            "text": " It can detect which students should come in one group. Like here you can see these students are of one group, these students are of another group, and these students are of third group."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 645.6,
+            "end": 659.6,
+            "text": " So what benefit am I getting? I am able to divide my students into categories. Students with higher IQ have higher CGPA, students with higher IQ have lower CGPA, students with higher CGPA have lower IQ."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 659.6,
+            "end": 673.6,
+            "text": " So I can put any incoming student in categories and I can process whatever I want. In fact, now I can label these students. 0 means both are higher. 1 means CGPA is higher and IQ is lower."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 673.6,
+            "end": 689.6,
+            "text": " 2 means both are higher. So I can create labeled data for supervised machine learning. Or it can help me in my own analysis. Like if I am running an e-commerce website, I should know the type of customers I have."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 689.6,
+            "end": 699.6,
+            "text": " I should know their type, how they behave, in which category they can be put. So clustering in that sense is very important. And the good part about clustering is that there were only 2 columns."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 699.6,
+            "end": 711.6,
+            "text": " So here you could have told with naked eyes that 3 clusters will be created. But what clustering algorithms can do is that they can divide high dimensional data into clusters in an n-dimensional hyperspace."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 711.6,
+            "end": 725.6,
+            "text": " Where you can't see with naked eyes. So clustering is a very powerful technique used quite a lot in industry to do a lot of things. In today's industry, a lot of things are done in a way where clustering is needed."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 725.6,
+            "end": 741.6,
+            "text": " You can divide your customers into groups. There is a concept of hierarchical clustering where you create groups inside groups. So you can know everything group by group."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 741.6,
+            "end": 753.6,
+            "text": " So it's a powerful technique and we will study it in future. In fact, there are already some videos on my channel related to clustering. You can watch them. Next is dimensionality reduction."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 753.6,
+            "end": 765.6,
+            "text": " Dimensionality reduction is again a very powerful concept. So let me tell you what is needed for it. Sometimes when you are working on supervised machine learning, the input data you have,"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 765.6,
+            "end": 781.6,
+            "text": " like we had 2 input columns IQ and CGP. But sometimes you will have a lot of input columns. Like if you work on image based data or textual data, then you might have 1000 input columns."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 781.6,
+            "end": 798.6,
+            "text": " What happens if you have 1000 input columns? First of all, your algorithm will run very slow because you have to work on a lot of data. Second, if you add more input columns after a point, there is no improvement in the result."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 798.6,
+            "end": 813.6,
+            "text": " So there is no need for more columns. Dimensionality reduction comes from dimension. Dimension means column. Dimensionality reduction will remove those extra columns. I will give you an example."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 813.6,
+            "end": 831.6,
+            "text": " Let's say you were working on a house data set where you have 2 columns. One was number of rooms and another was number of washrooms. You had to predict the price of the house."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 831.6,
+            "end": 848.6,
+            "text": " So what will a dimensionality reduction algorithm do? It will take these related columns and convert them into a single column. Square feet area. It will say that the number of rooms and washrooms is increasing."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 848.6,
+            "end": 875.6,
+            "text": " Instead of keeping 2 columns, let's keep 1 column by the name of square feet area. You have created a new column from the given columns. This is called feature extraction."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 875.6,
+            "end": 894.6,
+            "text": " There is a simple technique. There is an algorithm called PCA. You will work on PCA. Another thing related to this is visualization. Sometimes you get data with a lot of dimensions."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 894.6,
+            "end": 911.6,
+            "text": " You cannot plot it on a graph because you can only plot it on 3 axis. But the data you have has 1000 axis, 2000 axis, 500 columns etc. You cannot plot that on a 3D coordinate system."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 911.6,
+            "end": 928.6,
+            "text": " In this scenario, you use dimensionality reduction algorithm to reduce the number of dimensions and convert it into 2 or 3. In 2 or 3 dimensional coordinate system, you plot those same points."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 928.6,
+            "end": 945.6,
+            "text": " You capture that relationship and bring it to lower dimension and you can study it. I will show you an example. There is a famous dataset called MNIST. MNIST is basically image of handwritten digits."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 945.6,
+            "end": 964.6,
+            "text": " These are small images of 28x28 pixels. People converted it into tabular form. They made each pixel's value into a column. So we have 28x28 which is 784 columns."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 964.6,
+            "end": 982.6,
+            "text": " This data is in 784 dimensional space. I cannot visualize things in 784 dimensional space. So you use a technique called T-SNAY which is a dimensionality reduction technique. It will bring 784 dimensional space into 3D."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 982.6,
+            "end": 1005.6,
+            "text": " You can see the relationship between 2 points in 3D space. You can see there are 10 different colors and each color signifies a digit. Yellow signifies 1, blue signifies 6, red signifies 0, green signifies 4."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1005.6,
+            "end": 1019.6,
+            "text": " This is the relationship between these points in 3D space. I have brought 784 dimensional points into 3D space and I can visualize the relationship between them. Again a very powerful technique."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1019.6,
+            "end": 1029.6,
+            "text": " This is very advanced. You will study it in future. But just to show you that this exists, I am discussing this example. Next is anomaly detection. You can understand from the name."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1029.6,
+            "end": 1045.6,
+            "text": " You want to detect a different issue. It could be manufacturing defect, credit card processing, loan approval. You just have to detect outliers and remove them from the system."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1045.6,
+            "end": 1065.6,
+            "text": " You can use unsupervised machine learning for this. You have trained your model on these red points and told it that these are normal points. Tomorrow if a new green point comes, your system will say that these are like other points."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1065.6,
+            "end": 1089.6,
+            "text": " But if tomorrow you get a point which is far away from other points, you will raise a flag that this is an anomaly. This can be in case of classification or regression."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1089.6,
+            "end": 1113.6,
+            "text": " The last one is association rule based learning. Let's say you are going to a super market. If you notice there are a lot of things which are properly organized. Things are in sections."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1113.6,
+            "end": 1129.6,
+            "text": " If you think about it, there would be 5000-6000 different products. How can we arrange them properly? If you are setting up a store like big bazaar, how would you decide which thing will go where?"
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1129.6,
+            "end": 1147.6,
+            "text": " It is difficult to decide. You can use association. In this case, you can generate the shopping bills for the past 1-2 years. You will notice patterns."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1147.6,
+            "end": 1166.6,
+            "text": " If you scan 100 bills, you will see that 80 times milk was bought, 60 times egg was also bought. You can see there is a strong association between these two products. That is why you will keep them together."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1166.6,
+            "end": 1191.6,
+            "text": " That is how you do association rule based learning. You fetch information in data and draw conclusions. There was an interesting case study in US. A Walmart employee suggested that you should keep beer with baby diapers."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1191.6,
+            "end": 1208.6,
+            "text": " It sounds weird that why should you keep baby diapers, beer and huggies together. It seems like unrelated products. But this study showed that when Walmart customers bought baby diapers, they also bought beer."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1208.6,
+            "end": 1237.6,
+            "text": " This is a very interesting case study. I will put the link in the description. You will get a strong feeling of machine learning. There are many hidden patterns in this world."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1237.6,
+            "end": 1253.6,
+            "text": " Supervised learning is very useful and you have to do it many times. These are the 4 most important use cases. Now going back to the first slide, we have covered both."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1253.6,
+            "end": 1273.6,
+            "text": " Now we are studying semi-supervised. What is semi-supervised? It is partially unsupervised and partially supervised. That is why the word semi-supervised. Labels are very expensive."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1273.6,
+            "end": 1285.6,
+            "text": " What does it mean? At the end, who will tell if there is a dog in this image? Only a human being will tell. At the end, who will tell if the student's IQ was that much and if he got a placement. Only a human being will tell."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1285.6,
+            "end": 1307.6,
+            "text": " Labels take human effort to create. It is very difficult to create labels. You can fetch input columns from anywhere. I can scrape images and download them."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1307.6,
+            "end": 1325.6,
+            "text": " But to know what is in the image, I have to manually create labels. Labels are difficult and expensive. People thought what if we use a technique where I don't have to label all the data points."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1325.6,
+            "end": 1338.6,
+            "text": " What if I label one or two data points and the rest of the data points are automatically labeled? That is the core idea behind semi-supervised learning. I will give an example. You all must have used Google Photos."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1338.6,
+            "end": 1356.6,
+            "text": " Google Photos is a service where it automatically identifies the person's photos. It brings all the photos together. It also separates the photos of other people."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1356.6,
+            "end": 1372.6,
+            "text": " You are clustering photos. If you ask a person about a photo, he will automatically label the rest of the photos. If you ask someone else, he will label the rest of the photos."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1372.6,
+            "end": 1394.6,
+            "text": " This is a very cheap technique. I had to tell only one photo and the rest of the work was done by unsupervised machine learning. I just had to copy labels. This technique has become famous in recent years."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1394.6,
+            "end": 1406.6,
+            "text": " The last one is reinforcement learning. What is the funda of reinforcement learning? What is the funda of supervised learning? It has both input and output. What is the funda of unsupervised learning? It has only input."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1406.6,
+            "end": 1420.6,
+            "text": " What is the funda of reinforcement learning? You don't give data. Your system doesn't have any data. Your algorithm starts learning from scratch and then slowly improves. It's like us human beings."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1420.6,
+            "end": 1439.6,
+            "text": " We study in a new scenario. You don't have data on how to behave in college. But you learn by making mistakes. A good example is a self-driving car. It doesn't have data. It learns by getting down on the road."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1439.6,
+            "end": 1458.6,
+            "text": " The funda is very simple. I got this image from Google. In reinforcement learning, you have an algorithm called an agent. An agent has to live in a given environment. Just like we live in life, this is an environment of an agent."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1458.6,
+            "end": 1478.6,
+            "text": " Just like the environment of a self-driving car is roads. The environment of a chess player is a chess game. There are multiple possibilities. There is a threat here. Fire. Water is one more possibility."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1478.6,
+            "end": 1498.6,
+            "text": " The agent has to decide whether to go to fire or water. The agent observes the changes and then has a policy. The policy is basically the rule book. The policy says go to fire."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1498.6,
+            "end": 1514.6,
+            "text": " As soon as he goes to fire, you have defined fire as a negative reward or punishment. As soon as he goes to fire, you have detected some points. The agent understands that he shouldn't go to fire. He will update his policy."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1514.6,
+            "end": 1532.6,
+            "text": " He will repeat the process. Since he doesn't want to go to fire, he will go to water. The overall idea is simple. There is an agent in an environment. You either reward him or punish him."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1532.6,
+            "end": 1556.6,
+            "text": " The agent's end goal is to increase his rewards and punishments while living in the environment. It's like training your dog. If he is doing something good, you give him chocolate. If he is doing something wrong, you beat him."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1556.6,
+            "end": 1578.6,
+            "text": " Google acquired DeepMind. They made an agent called Go. This is a Chinese game. It is more complex than chess. People thought it was impossible to defeat humans in this game."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1578.6,
+            "end": 1601.6,
+            "text": " DeepMind created an agent called AlphaGo. In 2017-16, the champion was defeated 4 times in 5 games. Since then, there has been a lot of talk about reinforcement learning in the industry."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1602.6,
+            "end": 1627.6,
+            "text": " It is a little difficult. You have to learn on your own. People use it these days. This is what we have to learn. We will start with supervised learning and then move on to unsupervised learning."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1627.6,
+            "end": 1646.6,
+            "text": " If you are a beginner in machine learning, you should know this diagram. You should always have this understanding. I hope I was able to explain it to you."
+        },
+        {
+            "number": "3",
+            "title": "mp3",
+            "start": 1646.6,
+            "end": 1661.6,
+            "text": " Tomorrow and day after tomorrow, we will discuss two more types of machine learning. That's it for the video. If you liked it, please consider subscribing. Thanks for watching."
+        }
+    ],
+    "text": " Hello guys, welcome to my YouTube channel. This is day 3 of 100 days of machine learning and today we are going to study types of machine learning. So it's a very important topic and I will try to explain everything in detail. So first of all, types of machine learning depend on different things. So we will talk about 3 different things but in today's video we are going to focus on just one thing. The amount of supervision needed for a machine learning algorithm to get trained. How much supervision is needed? External supervision. Based on that, we will study types of machine learning algorithms. So I will first show you a chart and then we will discuss that chart in detail. So yeah, based on the amount of supervision needed, we can divide our machine learning algorithms into 4 different categories. So the first category is supervised machine learning. Next one is unsupervised machine learning. Third is semi-supervised machine learning. And the last one is reinforcement learning. This is the most famous categorization. And whenever you watch a video or read a book, this will be the categorization that you will see in most of the videos and texts. So let's discuss all of these in detail. You can divide supervised machine learning into 2 more categories. Regression and classification. You can also divide unsupervised learning into 4 categories. Clustering, dimensionality reduction, anomaly detection, and association rule learning. So we will study all of these in detail so that we can understand the logic behind them. So we will start with supervised machine learning. What is supervised machine learning? So I will just switch tab. And over here we will discuss supervised machine learning. So see, machine learning is all about learning from data. Getting trained on your data. Now if you have input and output in data and your job is to find the relationship between input and output so that you can tell the output for a new input, then this learning is called supervised machine learning. Let me explain it with an example. Let's say we have some student's data where we have 2 pieces of information about each student. First, what is their IQ? Second, what is their CGPA? And then we also have this data that whether they got a placement or not. We have this data of 5000 students. So a possible row will look like this. 87 IQ, 7.1 CGPA, placement done. 111 IQ, 8.9 CGPA, placement done. 75 IQ, 6.3 CGPA, placement not done. And so on. Like this I have data of 5000 students. If someone asks you which is the input column out of these 3 columns then you can easily tell that these 2 columns, IQ and CGPA are your input columns and placement or not is your output column. So whether the output is placement or not depends on the other 2 columns. So in a way, it can be said that the data you have here, you have input and output. Now when you bring a machine learning algorithm, what will be its function? To draw a mathematical relationship between this input and output so that in future if you ask about a new student let's say you asked that there is 7.3 CGPA and 73 IQ, so tell me whether there will be a placement or not. So now your machine learning algorithm has learned about the patterns on this data, it can easily tell the output for this new input. Yes or No. And this is what supervised machine learning is. Let me summarize this for you. If you have a dataset which has input and output and your job is to understand the relationship between input and output and to make a prediction on the new input, then this type of machine learning is known as supervised machine learning. And to be honest, most of the machine learning that you will do ahead, you will find that you are working more on supervised machine learning. Now comes the second part. There are 2 parts of supervised machine learning. The first one is regression. And the second one is classification. Now let's discuss what is regression and classification. To understand these two, we just need to understand the types of data. Generally, there are 2 types of data. One is numerical data like age, weight, CGPA, IQ. All these are numerical data. And the second is categorical data like your gender, nationality, which brand of phone you use. All these are categorical. Now that we know that there are 2 types of data, let us understand what is regression. It is very simple. If you are working on a supervised machine learning problem, which means you have a dataset which has input and output columns. If your output column is numerical, then that supervised machine learning problem is called regression. Let's say I give you an example. For example, my input is IQ, CGPA, and my output is how much did I spend on the package. Now here is a row like this. 8.7, 8.9, package 6 lakhs. 111 IQ, 8.9, 4 lakhs. So these are numbers. So it is still a supervised machine learning problem but it will be regressed. Because your output column is numerical. Now if you understand this, then you will understand classification easily. The only difference in classification is that you are still working on a supervised machine learning problem but your output column is categorical. Like you saw earlier, placement will be there or not. This is categorical. So the first example we took was a classification problem in supervised machine learning. In future also you will get many supervised machine learning problems which will be either regression or classification. I will give you some examples. Given the data of the house, you have to predict the price of the house. Regression problem. You have to predict whether the mail is spam or not. You have to predict weather condition and tell whether it will rain or not. So you can see different ways of predicting. You have to see an image and tell whether it has a dog or not. You have to see different images and tell how many dogs are there. Again regression problem. So it is very simple guys. You have to just ask this question. First of all, is there input or output? If there is both, then it is a supervised machine learning problem. If someone asks you whether it is regression or classification, you will just see the output column. If it is a number, regression. If it is a category, classification. And that is the entire thing. That's all you have to study. I hope you understood supervised machine learning. Now let's move on to unsupervised machine learning. What is unsupervised machine learning? We will discuss that. So I will just write it down. So unsupervised machine learning is quite opposite of supervised machine learning. In supervised machine learning, you have input and output. In unsupervised, you have only input. I will give you an example. Let's say you have data of 5000 students. And you have only two columns. IQ and CGPA. No data of placement. So you have data like this. 77.0, 66.0, 109. So you have data of 5000 students. Now if you see carefully, I have only input here. So there can be no task prediction here. Because I don't know what to predict. So the question is what to do? So in unsupervised learning, you do many things. You do 4 things which I showed you in the first slide. Either you do clustering. I will discuss all of them one by one. You don't have to worry. Or you do dimensionality reduction. Or you do anomaly detection. Or you do clustering, dimensionality reduction, anomaly detection, and association rule learning. These are the 4 things you do. So we will discuss all of these things one by one. Let's first talk about clustering. So clustering is a very simple and useful thing. To be honest, unsupervised is very interesting and useful. In fact, when you do a lot of machine learning, you have to work on unsupervised machine learning. I will give you one example of clustering. So if you have data of students about 2 columns, you can actually plot this data on to a 2D coordinate system. Where on the x-axis, there will be IQ and on the y-axis, there will be CGPA. And all of your data can be plotted like this. Now what will a clustering algorithm do? It can detect which students should come in one group. Like here you can see these students are of one group, these students are of another group, and these students are of third group. So what benefit am I getting? I am able to divide my students into categories. Students with higher IQ have higher CGPA, students with higher IQ have lower CGPA, students with higher CGPA have lower IQ. So I can put any incoming student in categories and I can process whatever I want. In fact, now I can label these students. 0 means both are higher. 1 means CGPA is higher and IQ is lower. 2 means both are higher. So I can create labeled data for supervised machine learning. Or it can help me in my own analysis. Like if I am running an e-commerce website, I should know the type of customers I have. I should know their type, how they behave, in which category they can be put. So clustering in that sense is very important. And the good part about clustering is that there were only 2 columns. So here you could have told with naked eyes that 3 clusters will be created. But what clustering algorithms can do is that they can divide high dimensional data into clusters in an n-dimensional hyperspace. Where you can't see with naked eyes. So clustering is a very powerful technique used quite a lot in industry to do a lot of things. In today's industry, a lot of things are done in a way where clustering is needed. You can divide your customers into groups. There is a concept of hierarchical clustering where you create groups inside groups. So you can know everything group by group. So it's a powerful technique and we will study it in future. In fact, there are already some videos on my channel related to clustering. You can watch them. Next is dimensionality reduction. Dimensionality reduction is again a very powerful concept. So let me tell you what is needed for it. Sometimes when you are working on supervised machine learning, the input data you have, like we had 2 input columns IQ and CGP. But sometimes you will have a lot of input columns. Like if you work on image based data or textual data, then you might have 1000 input columns. What happens if you have 1000 input columns? First of all, your algorithm will run very slow because you have to work on a lot of data. Second, if you add more input columns after a point, there is no improvement in the result. So there is no need for more columns. Dimensionality reduction comes from dimension. Dimension means column. Dimensionality reduction will remove those extra columns. I will give you an example. Let's say you were working on a house data set where you have 2 columns. One was number of rooms and another was number of washrooms. You had to predict the price of the house. So what will a dimensionality reduction algorithm do? It will take these related columns and convert them into a single column. Square feet area. It will say that the number of rooms and washrooms is increasing. Instead of keeping 2 columns, let's keep 1 column by the name of square feet area. You have created a new column from the given columns. This is called feature extraction. There is a simple technique. There is an algorithm called PCA. You will work on PCA. Another thing related to this is visualization. Sometimes you get data with a lot of dimensions. You cannot plot it on a graph because you can only plot it on 3 axis. But the data you have has 1000 axis, 2000 axis, 500 columns etc. You cannot plot that on a 3D coordinate system. In this scenario, you use dimensionality reduction algorithm to reduce the number of dimensions and convert it into 2 or 3. In 2 or 3 dimensional coordinate system, you plot those same points. You capture that relationship and bring it to lower dimension and you can study it. I will show you an example. There is a famous dataset called MNIST. MNIST is basically image of handwritten digits. These are small images of 28x28 pixels. People converted it into tabular form. They made each pixel's value into a column. So we have 28x28 which is 784 columns. This data is in 784 dimensional space. I cannot visualize things in 784 dimensional space. So you use a technique called T-SNAY which is a dimensionality reduction technique. It will bring 784 dimensional space into 3D. You can see the relationship between 2 points in 3D space. You can see there are 10 different colors and each color signifies a digit. Yellow signifies 1, blue signifies 6, red signifies 0, green signifies 4. This is the relationship between these points in 3D space. I have brought 784 dimensional points into 3D space and I can visualize the relationship between them. Again a very powerful technique. This is very advanced. You will study it in future. But just to show you that this exists, I am discussing this example. Next is anomaly detection. You can understand from the name. You want to detect a different issue. It could be manufacturing defect, credit card processing, loan approval. You just have to detect outliers and remove them from the system. You can use unsupervised machine learning for this. You have trained your model on these red points and told it that these are normal points. Tomorrow if a new green point comes, your system will say that these are like other points. But if tomorrow you get a point which is far away from other points, you will raise a flag that this is an anomaly. This can be in case of classification or regression. The last one is association rule based learning. Let's say you are going to a super market. If you notice there are a lot of things which are properly organized. Things are in sections. If you think about it, there would be 5000-6000 different products. How can we arrange them properly? If you are setting up a store like big bazaar, how would you decide which thing will go where? It is difficult to decide. You can use association. In this case, you can generate the shopping bills for the past 1-2 years. You will notice patterns. If you scan 100 bills, you will see that 80 times milk was bought, 60 times egg was also bought. You can see there is a strong association between these two products. That is why you will keep them together. That is how you do association rule based learning. You fetch information in data and draw conclusions. There was an interesting case study in US. A Walmart employee suggested that you should keep beer with baby diapers. It sounds weird that why should you keep baby diapers, beer and huggies together. It seems like unrelated products. But this study showed that when Walmart customers bought baby diapers, they also bought beer. This is a very interesting case study. I will put the link in the description. You will get a strong feeling of machine learning. There are many hidden patterns in this world. Supervised learning is very useful and you have to do it many times. These are the 4 most important use cases. Now going back to the first slide, we have covered both. Now we are studying semi-supervised. What is semi-supervised? It is partially unsupervised and partially supervised. That is why the word semi-supervised. Labels are very expensive. What does it mean? At the end, who will tell if there is a dog in this image? Only a human being will tell. At the end, who will tell if the student's IQ was that much and if he got a placement. Only a human being will tell. Labels take human effort to create. It is very difficult to create labels. You can fetch input columns from anywhere. I can scrape images and download them. But to know what is in the image, I have to manually create labels. Labels are difficult and expensive. People thought what if we use a technique where I don't have to label all the data points. What if I label one or two data points and the rest of the data points are automatically labeled? That is the core idea behind semi-supervised learning. I will give an example. You all must have used Google Photos. Google Photos is a service where it automatically identifies the person's photos. It brings all the photos together. It also separates the photos of other people. You are clustering photos. If you ask a person about a photo, he will automatically label the rest of the photos. If you ask someone else, he will label the rest of the photos. This is a very cheap technique. I had to tell only one photo and the rest of the work was done by unsupervised machine learning. I just had to copy labels. This technique has become famous in recent years. The last one is reinforcement learning. What is the funda of reinforcement learning? What is the funda of supervised learning? It has both input and output. What is the funda of unsupervised learning? It has only input. What is the funda of reinforcement learning? You don't give data. Your system doesn't have any data. Your algorithm starts learning from scratch and then slowly improves. It's like us human beings. We study in a new scenario. You don't have data on how to behave in college. But you learn by making mistakes. A good example is a self-driving car. It doesn't have data. It learns by getting down on the road. The funda is very simple. I got this image from Google. In reinforcement learning, you have an algorithm called an agent. An agent has to live in a given environment. Just like we live in life, this is an environment of an agent. Just like the environment of a self-driving car is roads. The environment of a chess player is a chess game. There are multiple possibilities. There is a threat here. Fire. Water is one more possibility. The agent has to decide whether to go to fire or water. The agent observes the changes and then has a policy. The policy is basically the rule book. The policy says go to fire. As soon as he goes to fire, you have defined fire as a negative reward or punishment. As soon as he goes to fire, you have detected some points. The agent understands that he shouldn't go to fire. He will update his policy. He will repeat the process. Since he doesn't want to go to fire, he will go to water. The overall idea is simple. There is an agent in an environment. You either reward him or punish him. The agent's end goal is to increase his rewards and punishments while living in the environment. It's like training your dog. If he is doing something good, you give him chocolate. If he is doing something wrong, you beat him. Google acquired DeepMind. They made an agent called Go. This is a Chinese game. It is more complex than chess. People thought it was impossible to defeat humans in this game. DeepMind created an agent called AlphaGo. In 2017-16, the champion was defeated 4 times in 5 games. Since then, there has been a lot of talk about reinforcement learning in the industry. It is a little difficult. You have to learn on your own. People use it these days. This is what we have to learn. We will start with supervised learning and then move on to unsupervised learning. If you are a beginner in machine learning, you should know this diagram. You should always have this understanding. I hope I was able to explain it to you. Tomorrow and day after tomorrow, we will discuss two more types of machine learning. That's it for the video. If you liked it, please consider subscribing. Thanks for watching."
+}

@@ -1,0 +1,1657 @@
+{
+    "chunks": [
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 0.0,
+            "end": 6.0,
+            "text": " Hello guys, welcome to my YouTube channel. This is 100 days of machine learning and today is day 23"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 6.0,
+            "end": 13.0,
+            "text": " So if you are following the whole playlist then you must have noticed that we have covered 3 important topics"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 13.0,
+            "end": 20.0,
+            "text": " In the first topic we discussed introduction about machine learning which is the first 5-8 videos"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 20.0,
+            "end": 26.0,
+            "text": " After that we started data gathering and then we started EDA"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 26.0,
+            "end": 35.0,
+            "text": " So till this point we have come so far that we are able to do basic level data analysis"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 35.0,
+            "end": 43.0,
+            "text": " From today's video, next 10-15 videos we are going to discuss a very important topic"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 43.0,
+            "end": 50.0,
+            "text": " It's called feature engineering. So in this video I will tell you all about feature engineering"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 50.0,
+            "end": 55.0,
+            "text": " What are the various types of feature engineering and when should they be applied"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 55.0,
+            "end": 63.0,
+            "text": " We will see all this in this video and then we will discuss all the techniques one by one in the next 10-15 videos"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 63.0,
+            "end": 66.0,
+            "text": " So I will share the screen and we will start our discussion"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 66.0,
+            "end": 71.0,
+            "text": " So guys let us first talk about the formal definition of feature engineering"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 71.0,
+            "end": 78.0,
+            "text": " According to Wikipedia, feature engineering is the process of using domain knowledge"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 78.0,
+            "end": 86.0,
+            "text": " to extract features from raw data. These features can be used to improve the performance of machine learning algorithms"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 86.0,
+            "end": 95.0,
+            "text": " See it's a very simple thing. If you have data, it does not mean that you can give that data directly to machine learning algorithm"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 95.0,
+            "end": 102.0,
+            "text": " You have to prepare the data for your machine learning model. Only then you get good results"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 102.0,
+            "end": 108.0,
+            "text": " When you create such data from raw data, which your machine learning model will consume"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 108.0,
+            "end": 115.0,
+            "text": " That process is called feature engineering. And trust me guys, you will see this everywhere"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 115.0,
+            "end": 120.0,
+            "text": " Everyone will tell you that feature engineering is extremely important"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 120.0,
+            "end": 127.0,
+            "text": " And it is something which is not exactly science. It means there is no exact process"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 127.0,
+            "end": 134.0,
+            "text": " It's more of an art. I know you should know data structures and algorithms"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 134.0,
+            "end": 140.0,
+            "text": " But there is a problem solving technique. It is different from one programmer to another"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 140.0,
+            "end": 144.0,
+            "text": " Now that is an art. Every programmer has a different talent"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 144.0,
+            "end": 150.0,
+            "text": " Similarly, if you talk about machine learning, every data scientist has a different approach to feature engineering"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 151.0,
+            "end": 156.0,
+            "text": " So when you read about this on the internet or watch videos on YouTube"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 156.0,
+            "end": 160.0,
+            "text": " You will see that different people are teaching different things"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 160.0,
+            "end": 164.0,
+            "text": " It's because there is no single generalized thing in it"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 164.0,
+            "end": 169.0,
+            "text": " So this is a grey area of machine learning. But trust me, it is extremely important"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 169.0,
+            "end": 177.0,
+            "text": " In fact, it is said about feature engineering that if you create a bad algorithm with very good features"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 177.0,
+            "end": 183.0,
+            "text": " Features means columns. And if you create a very powerful algorithm with bad features"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 183.0,
+            "end": 189.0,
+            "text": " Then bad algorithm will perform better in comparison to good algorithm"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 189.0,
+            "end": 195.0,
+            "text": " It is that important. And that is why we are going to spend 10-15 videos on this"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 195.0,
+            "end": 199.0,
+            "text": " So I hope you understood what feature engineering is"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 199.0,
+            "end": 204.0,
+            "text": " If you see the whole pipeline of machine learning, we have discussed this many times"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 204.0,
+            "end": 209.0,
+            "text": " We were talking about machine learning life cycle. As soon as you get data"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 209.0,
+            "end": 214.0,
+            "text": " After initial pre-processing, you do feature engineering work"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 214.0,
+            "end": 218.0,
+            "text": " Here it is written feature extraction and engineering and feature scaling and selection"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 218.0,
+            "end": 222.0,
+            "text": " You can call it feature engineering by grouping these two"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 222.0,
+            "end": 226.0,
+            "text": " And then you move forward from here and model your data"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 226.0,
+            "end": 229.0,
+            "text": " As in you give data to an algorithm and do the work ahead"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 229.0,
+            "end": 233.0,
+            "text": " So this step is extremely important"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 233.0,
+            "end": 238.0,
+            "text": " Now here in feature engineering, there are more sub-steps and types"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 238.0,
+            "end": 242.0,
+            "text": " We will discuss those types first. So I have made a flow chart"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 242.0,
+            "end": 246.0,
+            "text": " You will understand a good picture from that flow chart"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 246.0,
+            "end": 249.0,
+            "text": " Because honestly when I was studying feature engineering for the first time"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 249.0,
+            "end": 255.0,
+            "text": " I was not able to make a clear picture in my mind that what all things come under feature engineering"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 255.0,
+            "end": 260.0,
+            "text": " So if you want to classify broadly that what all things come under feature engineering"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 260.0,
+            "end": 264.0,
+            "text": " So these four things come. The first thing that comes under feature engineering"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 264.0,
+            "end": 271.0,
+            "text": " It is called feature transformation. Means you have a feature, a column"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 271.0,
+            "end": 276.0,
+            "text": " An input column and you are transforming it in any other form"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 276.0,
+            "end": 280.0,
+            "text": " So that it performs better while training"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 280.0,
+            "end": 285.0,
+            "text": " When you give data to the algorithm, then there are better results"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 285.0,
+            "end": 290.0,
+            "text": " So feature transformation is the first step in feature engineering"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 290.0,
+            "end": 297.0,
+            "text": " Now there are other things like missing value imputation, handling categorical features"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 297.0,
+            "end": 302.0,
+            "text": " Outlier detection, feature scaling. We will discuss all these in a while"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 302.0,
+            "end": 307.0,
+            "text": " Meanwhile moving on to the second sub-step, this is feature construction"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 307.0,
+            "end": 312.0,
+            "text": " So sometimes there are no features available in your data"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 312.0,
+            "end": 317.0,
+            "text": " You create them manually because you think that if these features are there"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 317.0,
+            "end": 321.0,
+            "text": " Then better results will come. I will give you an example of this in a while"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 321.0,
+            "end": 329.0,
+            "text": " After that comes feature selection. Means you are not giving all the features to the algorithm"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 329.0,
+            "end": 334.0,
+            "text": " You are removing something which is not that important. This is called feature selection"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 334.0,
+            "end": 340.0,
+            "text": " And the last one is feature extraction. From a given feature, extracting completely new features"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 340.0,
+            "end": 348.0,
+            "text": " Programatically, not manually. We will discuss this too"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 348.0,
+            "end": 353.0,
+            "text": " Now let's try to understand this chart properly"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 353.0,
+            "end": 358.0,
+            "text": " Because what is in this chart is the topic of our next videos"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 358.0,
+            "end": 361.0,
+            "text": " So let's start with the first thing, feature transformation"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 361.0,
+            "end": 366.0,
+            "text": " As I told you, you have a column in a form"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 366.0,
+            "end": 371.0,
+            "text": " But you think that form will not give the best performance in the algorithm"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 371.0,
+            "end": 375.0,
+            "text": " So you are making changes in it. Now the nature of changes is very different"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 375.0,
+            "end": 381.0,
+            "text": " I will tell you 3-4 things. So the first one is missing values"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 381.0,
+            "end": 387.0,
+            "text": " So if you ever work with real world data, then you will realize that"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 387.0,
+            "end": 392.0,
+            "text": " The data you have is missing some values. Now there can be any reason for this"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 392.0,
+            "end": 397.0,
+            "text": " It can be that the users you were collecting from did not specify you"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 397.0,
+            "end": 403.0,
+            "text": " Or there was some mistake in the data collection process. There can be any reason for missing values"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 403.0,
+            "end": 406.0,
+            "text": " But this is a big problem. Why is it a big problem?"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 406.0,
+            "end": 411.0,
+            "text": " Because your main library Scikit-learn does not accept those missing values"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 411.0,
+            "end": 415.0,
+            "text": " While training the model. So what you have to do is"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 415.0,
+            "end": 419.0,
+            "text": " Before training the model, you have to either remove those missing values"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 419.0,
+            "end": 424.0,
+            "text": " Or you have to fill those missing values. So this becomes a very important step"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 424.0,
+            "end": 430.0,
+            "text": " In fact, the first step of this entire feature engineering pipeline starts from here"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 430.0,
+            "end": 438.0,
+            "text": " Now first of all, you fill the missing values. Now there are different ways to fill missing values"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 438.0,
+            "end": 443.0,
+            "text": " Sometimes you remove the missing values. Because there are very less values missing"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 443.0,
+            "end": 447.0,
+            "text": " So you remove it. There is no difference in removing such less data"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 447.0,
+            "end": 451.0,
+            "text": " Sometimes there are a lot of values missing. So you say that you have to fill it"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 451.0,
+            "end": 455.0,
+            "text": " Now there are different ways to fill it. Either you can replace it with mean"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 455.0,
+            "end": 462.0,
+            "text": " Or you can replace it with median. If it is categorical data, then you can replace it with most frequent category"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 462.0,
+            "end": 468.0,
+            "text": " And there are many other techniques to fill missing data. This is called imputation"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 468.0,
+            "end": 476.0,
+            "text": " We will discuss this in 3-4 videos. I guess not 3-4 but minimum 2 videos"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 476.0,
+            "end": 481.0,
+            "text": " We will study about every technique. Which technique is useful and when not useful"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 481.0,
+            "end": 487.0,
+            "text": " We will study all this. But this is a very important aspect of feature engineering"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 487.0,
+            "end": 497.0,
+            "text": " So this is the first thing. The second type of feature transformation is handling categorical values"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 497.0,
+            "end": 505.0,
+            "text": " So if you look at the screen here, you have a dataset in which there is a column called animal"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 505.0,
+            "end": 511.0,
+            "text": " And the values in it are categorical values. Dog, cat, sheep, horse, lion"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 511.0,
+            "end": 520.0,
+            "text": " Now the problem with this kind of data is that your library is just working on numerical values"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 520.0,
+            "end": 526.0,
+            "text": " And you have to convert it in numerical values. So you had data in one form"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 526.0,
+            "end": 531.0,
+            "text": " But it is not acceptable. So you are transforming it into a different form"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 531.0,
+            "end": 537.0,
+            "text": " And what is that different form? If you look at the right side, I have made 5 new columns"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 537.0,
+            "end": 545.0,
+            "text": " And the first row was value dog. So I made 1 in dog column and 0 in all other columns"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 545.0,
+            "end": 553.0,
+            "text": " Now this entire encoding 10000, this actually represents a dog"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 553.0,
+            "end": 558.0,
+            "text": " So what I have done here, this technique is called one-hot encoding. We will study this later"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 558.0,
+            "end": 565.0,
+            "text": " There will be a full video on this. Here we have converted a string variable into a numerical variable"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 565.0,
+            "end": 572.0,
+            "text": " There are many more techniques like this. Sometimes you convert numerical values into categorical values"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 572.0,
+            "end": 580.0,
+            "text": " Like age. Age is a numerical value right? But you need the ranges of age. 0-15 means child"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 580.0,
+            "end": 586.0,
+            "text": " 15-30 means teenage, 30-45 means adult. You have to create groups like this"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 586.0,
+            "end": 594.0,
+            "text": " This is called binning. This is also a way to transform features. There are many more such transformations"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 594.0,
+            "end": 601.0,
+            "text": " The next very important transformation is outlier detection. So outlier you might know by now"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 601.0,
+            "end": 609.0,
+            "text": " Sharma ji's son. A person who is very different from others. The class numbers are 50 and this person's numbers are 98-99"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 610.0,
+            "end": 616.0,
+            "text": " So this type of data is very risky and dangerous. I can show you an example of this"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 616.0,
+            "end": 624.0,
+            "text": " If you notice here, we have pink colored dots. And I have fitted a linear regression line here"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 624.0,
+            "end": 632.0,
+            "text": " Linear regression draws a line which is closest to all the points. Now if you notice here"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 632.0,
+            "end": 642.0,
+            "text": " Since we had some points which were actually outliers, we had to consider these points and draw the line"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 642.0,
+            "end": 649.0,
+            "text": " But obviously this is wrong. It should not be like this. Now if you remove these outliers"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 649.0,
+            "end": 657.0,
+            "text": " Now my line will focus on this which is the actual data pattern and will draw a different line"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 657.0,
+            "end": 663.0,
+            "text": " So there are certain algorithms which have a lot of impact if there are outliers in the data"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 663.0,
+            "end": 669.0,
+            "text": " So if you are working with such algorithms, then it is your duty, it is your responsibility"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 669.0,
+            "end": 678.0,
+            "text": " That you remove outliers before giving data to the algorithm. Now removing outliers is before detecting outliers"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 678.0,
+            "end": 686.0,
+            "text": " And there are many principles and methods for that. And we will talk about outlier detection in detail in one or two videos"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 686.0,
+            "end": 692.0,
+            "text": " So this is the third feature transformation technique. The fourth one is feature scaling"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 692.0,
+            "end": 699.0,
+            "text": " So what is the trick of feature scaling? When you do all the feature transformation"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 699.0,
+            "end": 706.0,
+            "text": " Then you are giving data to the ML model for training. But sometimes the scale of your input columns"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 706.0,
+            "end": 711.0,
+            "text": " Is very different. Like if you see here on the screen, you have two input columns"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 711.0,
+            "end": 718.0,
+            "text": " Actually you have three input columns. But if you focus on age and salary, then age is in the range of 100s"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 718.0,
+            "end": 724.0,
+            "text": " Actually in the range of 10s and salary is in the range of 1000s. So if you are working on such an algorithm"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 724.0,
+            "end": 731.0,
+            "text": " Which works on the process of finding the Euclidean distance between two points"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 731.0,
+            "end": 739.0,
+            "text": " Like KNN, K nearest neighbor. So what will happen is that each point will have an age and salary"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 739.0,
+            "end": 748.0,
+            "text": " Each point will have an age and salary. Now when you calculate the distance between them"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 748.0,
+            "end": 758.0,
+            "text": " Since there is a big difference in the scale between these two, then when you put the root over of X2-X1 whole square"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 758.0,
+            "end": 766.0,
+            "text": " Plus Y2-Y1 whole square, then this term will dominate a lot. The term of salary will dominate a lot"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 766.0,
+            "end": 775.0,
+            "text": " And your age will not be able to control the behavior of your ML model. So this is not a good thing"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 775.0,
+            "end": 781.0,
+            "text": " So what is done is that before giving data to an algorithm, you scale the features"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 781.0,
+            "end": 788.0,
+            "text": " Scaling the features means you bring it in a given range. Generally that range is minus 1 to 1"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 788.0,
+            "end": 795.0,
+            "text": " Now there are different techniques here like min-max scaling, standardization, normalization, mean absolute scaling"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 795.0,
+            "end": 803.0,
+            "text": " We will talk about all these techniques in detail in a future video. So this was the feature transformation stage"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 803.0,
+            "end": 813.0,
+            "text": " Till now we have talked about this that you have data in one form and you are converting it in another form"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 813.0,
+            "end": 821.0,
+            "text": " There are many more techniques like log transform, box-cox transform, there are many techniques"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 821.0,
+            "end": 827.0,
+            "text": " And we will try to cover each one of them. I will do a detailed discussion here. I will spend around 10-15 videos"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 827.0,
+            "end": 833.0,
+            "text": " So your feature engineering will be great, that is my guarantee. So you don't have to worry about that"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 833.0,
+            "end": 837.0,
+            "text": " Now let's move on to this second thing. What is feature construction?"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 837.0,
+            "end": 843.0,
+            "text": " So I can give you a good example of feature construction by using the titanic data set"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 843.0,
+            "end": 851.0,
+            "text": " So in titanic data set, if you have noticed, there were two columns. One was sibling-spouse and one was parent-child"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 851.0,
+            "end": 857.0,
+            "text": " By the way, what you do in feature construction is you create a completely new column"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 857.0,
+            "end": 865.0,
+            "text": " Now how do you create? It depends on your domain knowledge, means how much you know about the data set"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 865.0,
+            "end": 874.0,
+            "text": " Or it depends on your intuition or experience. It is very artistic, means someone will do it in a different way"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 874.0,
+            "end": 880.0,
+            "text": " You will do it in a different way. There is no set method for this. Means there are methods but generally it is very intuition based"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 880.0,
+            "end": 889.0,
+            "text": " So if you see here, then sibling-spouse tells how many siblings or spouses you are traveling with"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 889.0,
+            "end": 895.0,
+            "text": " And parent-child tells how many parents and children you are traveling with"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 895.0,
+            "end": 904.0,
+            "text": " So what you can do here or an experienced data scientist can say that these two are family"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 904.0,
+            "end": 913.0,
+            "text": " So what I can do is I can actually add them up and I can create a new column by the name of family"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 913.0,
+            "end": 922.0,
+            "text": " So for the first one, it will be 1 and for this one it will be 4. Rest all are 1 only"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 922.0,
+            "end": 932.0,
+            "text": " So this is my number of family members traveling with me. Now what you can do with this is you can convert it into a categorical variable"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 932.0,
+            "end": 940.0,
+            "text": " So you can say that if total family members are 0, then you will write alone, traveling alone"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 940.0,
+            "end": 952.0,
+            "text": " If it is 4 from 0, then you will write traveling with small family and if it is more than 4, then you will say traveling with large family"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 952.0,
+            "end": 964.0,
+            "text": " So what happened here is that I added my knowledge in two columns and made a new important column"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 964.0,
+            "end": 970.0,
+            "text": " So there are many examples like this and it actually clicks in your mind when you work with data"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 970.0,
+            "end": 975.0,
+            "text": " When you read a lot about it, then you get an idea that you should do something like this"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 975.0,
+            "end": 985.0,
+            "text": " Now it varies from domain to domain, so you learn with experience, but this feature construction thing is extremely important"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 985.0,
+            "end": 994.0,
+            "text": " There are different techniques like feature splitting, grouping, and rest you do it with your gut feeling"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 994.0,
+            "end": 1004.0,
+            "text": " So this was feature construction. Now next is feature selection. Feature selection as you can understand from the name"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1004.0,
+            "end": 1013.0,
+            "text": " You have many input columns and you are selecting some of them. Now I can give you a very good example of this"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1013.0,
+            "end": 1020.0,
+            "text": " This is a very good example of MNIST dataset. So MNIST dataset is a very famous dataset in machine learning"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1020.0,
+            "end": 1027.0,
+            "text": " Especially in deep learning, when you read convolutional neural network, then you will work a lot on this dataset"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1027.0,
+            "end": 1036.0,
+            "text": " So what is in this dataset? There is a photograph of these handwritten digits and we have around 50,000 images"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1036.0,
+            "end": 1046.0,
+            "text": " Now this image is a very low resolution image, it has a resolution of only 28x28"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1046.0,
+            "end": 1054.0,
+            "text": " This means that in this image, there are 28 pixels in width and 28 pixels in height"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1054.0,
+            "end": 1062.0,
+            "text": " So if you see here, then in this image there are 28 multiplied by 28, that is 784 pixels"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1062.0,
+            "end": 1071.0,
+            "text": " And most of the pixels are white as you can see and some of the pixels in between are black or grey"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1071.0,
+            "end": 1079.0,
+            "text": " And you can see the digits from this. Now what they have done is converted this image into a tabular data"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1079.0,
+            "end": 1092.0,
+            "text": " So you can see the total value of pixel 1, pixel 2, pixel 3, pixel 4, pixel 28, pixel 29, pixel 56"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1092.0,
+            "end": 1103.0,
+            "text": " So this pixel is divided in grid and the value of this pixel is here and the value of the last pixel is at the end"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1103.0,
+            "end": 1111.0,
+            "text": " So what they have done is they have broken every row, then they have put the second row here"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1111.0,
+            "end": 1117.0,
+            "text": " Then they have put the third row here and this is how they have converted an image into tabular data"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1117.0,
+            "end": 1125.0,
+            "text": " So every row is basically one image, I guess you understood till here"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1125.0,
+            "end": 1136.0,
+            "text": " Now this means that in this dataset there are 784 features, each pixel is a feature"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1136.0,
+            "end": 1142.0,
+            "text": " Now think about it, how big is the dimension, it is a 784 dimensional problem"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1142.0,
+            "end": 1147.0,
+            "text": " So obviously when you run machine learning algorithm on this, it will take a lot of time"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1147.0,
+            "end": 1154.0,
+            "text": " Because you are solving a 784 dimensional problem, but what if I don't consider all the pixels"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1154.0,
+            "end": 1158.0,
+            "text": " I will only consider those pixels which are really important and which are those pixels"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1158.0,
+            "end": 1164.0,
+            "text": " This is the center region, this region, because whenever there is a digit, it will be in this region"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1164.0,
+            "end": 1170.0,
+            "text": " This much region, these many pixels are not of much use to me"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1170.0,
+            "end": 1177.0,
+            "text": " So what happens in feature selection is that you extract the most important features from your given features"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1177.0,
+            "end": 1184.0,
+            "text": " Extract means you remove and remove the other not so important features"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1184.0,
+            "end": 1189.0,
+            "text": " This improves the performance of your machine learning model and speed as well"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1189.0,
+            "end": 1194.0,
+            "text": " Because you start working in less small dimensions, so this is also a very important technique"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1194.0,
+            "end": 1201.0,
+            "text": " We will spend 2-3 videos on this, there are many techniques like backward selection, forward elimination"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1201.0,
+            "end": 1204.0,
+            "text": " And many more techniques like this, we will see all of them one by one"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1204.0,
+            "end": 1211.0,
+            "text": " So that was feature selection, the last one is feature extraction, this one"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1211.0,
+            "end": 1226.0,
+            "text": " Feature extraction is the last thing and what happens in this is that you create completely new features from your given columns"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1226.0,
+            "end": 1231.0,
+            "text": " And this whole thing happens programmatically, this is not feature construction by the way"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1232.0,
+            "end": 1240.0,
+            "text": " If you notice here, I will give you a non-mathematical example and then a mathematical example"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1240.0,
+            "end": 1243.0,
+            "text": " So that you can understand the core idea of feature extraction"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1243.0,
+            "end": 1250.0,
+            "text": " So let's say you have real estate data, houses data and you have data like this"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1251.0,
+            "end": 1261.0,
+            "text": " Number of rooms, number of washrooms and then price"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1261.0,
+            "end": 1269.0,
+            "text": " Now if someone asks you to remove a column, which one will you remove?"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1269.0,
+            "end": 1276.0,
+            "text": " You can't remove any of these columns quickly because to govern the price of a house"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1276.0,
+            "end": 1283.0,
+            "text": " How many rooms and how many washrooms, both are very important inputs, think about it"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1283.0,
+            "end": 1293.0,
+            "text": " So if I go to a real estate agent and say that boss I have to remove one of these columns"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1293.0,
+            "end": 1298.0,
+            "text": " I have to keep only one column, so tell me which one should I remove and which one should I keep"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1298.0,
+            "end": 1303.0,
+            "text": " So he would say that why are you taking two columns, you take only one column"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1303.0,
+            "end": 1309.0,
+            "text": " Rather than taking rooms and washrooms, just take area in square feet"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1309.0,
+            "end": 1316.0,
+            "text": " Because at the end, rooms and washrooms together are increasing the square feet area of your flat"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1316.0,
+            "end": 1322.0,
+            "text": " So rather than going for two features, just go for one feature and that is your square feet area"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1322.0,
+            "end": 1326.0,
+            "text": " Your problem is also solved and you can also remove the price from it"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1326.0,
+            "end": 1329.0,
+            "text": " So this is an example of feature extraction"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1329.0,
+            "end": 1338.0,
+            "text": " If you see here, if you are told that this is my x and y axis"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1338.0,
+            "end": 1344.0,
+            "text": " Basically I have two input columns x and y, I have to remove one of them"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1344.0,
+            "end": 1348.0,
+            "text": " So which one should I remove? I don't understand"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1348.0,
+            "end": 1357.0,
+            "text": " So what I can do is, I can actually create a new sort of axis"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1357.0,
+            "end": 1365.0,
+            "text": " And then I will remove the data from that axis where my variance is reducing"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1365.0,
+            "end": 1372.0,
+            "text": " Actually if you ignore this part, if you ignore these dots, focus on these dots"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1372.0,
+            "end": 1380.0,
+            "text": " So now what you will do is, you will keep this new x dash and remove this y dash"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1380.0,
+            "end": 1385.0,
+            "text": " So in a way, what you do is, like I am giving an example of PCA"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1385.0,
+            "end": 1388.0,
+            "text": " This is a very famous feature extraction technique"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1388.0,
+            "end": 1398.0,
+            "text": " What it does is, it rotates your given axis or features in a high dimensional space"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1398.0,
+            "end": 1401.0,
+            "text": " It creates a completely new set of input features"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1401.0,
+            "end": 1407.0,
+            "text": " And then you can use them, you can use the most useful one or you can remove the less useful one"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1407.0,
+            "end": 1410.0,
+            "text": " This thing is called feature extraction"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1410.0,
+            "end": 1414.0,
+            "text": " Now if you find feature extraction confusing or difficult, it's ok"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1414.0,
+            "end": 1416.0,
+            "text": " We will discuss this in detail"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1416.0,
+            "end": 1425.0,
+            "text": " The whole idea is that instead of the given input features, you create completely new features"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1425.0,
+            "end": 1430.0,
+            "text": " And then let's say you had 5 features and you created 5 new features"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1430.0,
+            "end": 1435.0,
+            "text": " You use 2 of the most useful features out of those 5 and remove 3"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1435.0,
+            "end": 1441.0,
+            "text": " So in a way, you are reducing the features and not using the old features"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1441.0,
+            "end": 1443.0,
+            "text": " This is one such thing"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1443.0,
+            "end": 1451.0,
+            "text": " And the most important algorithms in this are PCA, LDA, Linear Discriminant Analysis, T-SNAE"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1451.0,
+            "end": 1454.0,
+            "text": " We will discuss all of this in detail later"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1454.0,
+            "end": 1458.0,
+            "text": " But at this point, I gave you a rough idea that you can use feature extraction"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1458.0,
+            "end": 1462.0,
+            "text": " Especially when you are dealing with high dimensional data"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1462.0,
+            "end": 1464.0,
+            "text": " Like I told you a while ago"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1464.0,
+            "end": 1466.0,
+            "text": " This MNIST dataset"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1466.0,
+            "end": 1471.0,
+            "text": " So guys, this is the chart and this is what we are going to do"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1471.0,
+            "end": 1475.0,
+            "text": " For the next probably 10-15 days"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1475.0,
+            "end": 1478.0,
+            "text": " I am going to focus on this a lot"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1478.0,
+            "end": 1481.0,
+            "text": " We will move to algorithms only after doing this"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1481.0,
+            "end": 1485.0,
+            "text": " So yeah, that's it for the video"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1485.0,
+            "end": 1487.0,
+            "text": " I hope you liked it"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1487.0,
+            "end": 1489.0,
+            "text": " And yeah, that's it"
+        },
+        {
+            "number": "5",
+            "title": "mp3",
+            "start": 1489.0,
+            "end": 1491.0,
+            "text": " Thanks for watching, bye"
+        }
+    ],
+    "text": " Hello guys, welcome to my YouTube channel. This is 100 days of machine learning and today is day 23 So if you are following the whole playlist then you must have noticed that we have covered 3 important topics In the first topic we discussed introduction about machine learning which is the first 5-8 videos After that we started data gathering and then we started EDA So till this point we have come so far that we are able to do basic level data analysis From today's video, next 10-15 videos we are going to discuss a very important topic It's called feature engineering. So in this video I will tell you all about feature engineering What are the various types of feature engineering and when should they be applied We will see all this in this video and then we will discuss all the techniques one by one in the next 10-15 videos So I will share the screen and we will start our discussion So guys let us first talk about the formal definition of feature engineering According to Wikipedia, feature engineering is the process of using domain knowledge to extract features from raw data. These features can be used to improve the performance of machine learning algorithms See it's a very simple thing. If you have data, it does not mean that you can give that data directly to machine learning algorithm You have to prepare the data for your machine learning model. Only then you get good results When you create such data from raw data, which your machine learning model will consume That process is called feature engineering. And trust me guys, you will see this everywhere Everyone will tell you that feature engineering is extremely important And it is something which is not exactly science. It means there is no exact process It's more of an art. I know you should know data structures and algorithms But there is a problem solving technique. It is different from one programmer to another Now that is an art. Every programmer has a different talent Similarly, if you talk about machine learning, every data scientist has a different approach to feature engineering So when you read about this on the internet or watch videos on YouTube You will see that different people are teaching different things It's because there is no single generalized thing in it So this is a grey area of machine learning. But trust me, it is extremely important In fact, it is said about feature engineering that if you create a bad algorithm with very good features Features means columns. And if you create a very powerful algorithm with bad features Then bad algorithm will perform better in comparison to good algorithm It is that important. And that is why we are going to spend 10-15 videos on this So I hope you understood what feature engineering is If you see the whole pipeline of machine learning, we have discussed this many times We were talking about machine learning life cycle. As soon as you get data After initial pre-processing, you do feature engineering work Here it is written feature extraction and engineering and feature scaling and selection You can call it feature engineering by grouping these two And then you move forward from here and model your data As in you give data to an algorithm and do the work ahead So this step is extremely important Now here in feature engineering, there are more sub-steps and types We will discuss those types first. So I have made a flow chart You will understand a good picture from that flow chart Because honestly when I was studying feature engineering for the first time I was not able to make a clear picture in my mind that what all things come under feature engineering So if you want to classify broadly that what all things come under feature engineering So these four things come. The first thing that comes under feature engineering It is called feature transformation. Means you have a feature, a column An input column and you are transforming it in any other form So that it performs better while training When you give data to the algorithm, then there are better results So feature transformation is the first step in feature engineering Now there are other things like missing value imputation, handling categorical features Outlier detection, feature scaling. We will discuss all these in a while Meanwhile moving on to the second sub-step, this is feature construction So sometimes there are no features available in your data You create them manually because you think that if these features are there Then better results will come. I will give you an example of this in a while After that comes feature selection. Means you are not giving all the features to the algorithm You are removing something which is not that important. This is called feature selection And the last one is feature extraction. From a given feature, extracting completely new features Programatically, not manually. We will discuss this too Now let's try to understand this chart properly Because what is in this chart is the topic of our next videos So let's start with the first thing, feature transformation As I told you, you have a column in a form But you think that form will not give the best performance in the algorithm So you are making changes in it. Now the nature of changes is very different I will tell you 3-4 things. So the first one is missing values So if you ever work with real world data, then you will realize that The data you have is missing some values. Now there can be any reason for this It can be that the users you were collecting from did not specify you Or there was some mistake in the data collection process. There can be any reason for missing values But this is a big problem. Why is it a big problem? Because your main library Scikit-learn does not accept those missing values While training the model. So what you have to do is Before training the model, you have to either remove those missing values Or you have to fill those missing values. So this becomes a very important step In fact, the first step of this entire feature engineering pipeline starts from here Now first of all, you fill the missing values. Now there are different ways to fill missing values Sometimes you remove the missing values. Because there are very less values missing So you remove it. There is no difference in removing such less data Sometimes there are a lot of values missing. So you say that you have to fill it Now there are different ways to fill it. Either you can replace it with mean Or you can replace it with median. If it is categorical data, then you can replace it with most frequent category And there are many other techniques to fill missing data. This is called imputation We will discuss this in 3-4 videos. I guess not 3-4 but minimum 2 videos We will study about every technique. Which technique is useful and when not useful We will study all this. But this is a very important aspect of feature engineering So this is the first thing. The second type of feature transformation is handling categorical values So if you look at the screen here, you have a dataset in which there is a column called animal And the values in it are categorical values. Dog, cat, sheep, horse, lion Now the problem with this kind of data is that your library is just working on numerical values And you have to convert it in numerical values. So you had data in one form But it is not acceptable. So you are transforming it into a different form And what is that different form? If you look at the right side, I have made 5 new columns And the first row was value dog. So I made 1 in dog column and 0 in all other columns Now this entire encoding 10000, this actually represents a dog So what I have done here, this technique is called one-hot encoding. We will study this later There will be a full video on this. Here we have converted a string variable into a numerical variable There are many more techniques like this. Sometimes you convert numerical values into categorical values Like age. Age is a numerical value right? But you need the ranges of age. 0-15 means child 15-30 means teenage, 30-45 means adult. You have to create groups like this This is called binning. This is also a way to transform features. There are many more such transformations The next very important transformation is outlier detection. So outlier you might know by now Sharma ji's son. A person who is very different from others. The class numbers are 50 and this person's numbers are 98-99 So this type of data is very risky and dangerous. I can show you an example of this If you notice here, we have pink colored dots. And I have fitted a linear regression line here Linear regression draws a line which is closest to all the points. Now if you notice here Since we had some points which were actually outliers, we had to consider these points and draw the line But obviously this is wrong. It should not be like this. Now if you remove these outliers Now my line will focus on this which is the actual data pattern and will draw a different line So there are certain algorithms which have a lot of impact if there are outliers in the data So if you are working with such algorithms, then it is your duty, it is your responsibility That you remove outliers before giving data to the algorithm. Now removing outliers is before detecting outliers And there are many principles and methods for that. And we will talk about outlier detection in detail in one or two videos So this is the third feature transformation technique. The fourth one is feature scaling So what is the trick of feature scaling? When you do all the feature transformation Then you are giving data to the ML model for training. But sometimes the scale of your input columns Is very different. Like if you see here on the screen, you have two input columns Actually you have three input columns. But if you focus on age and salary, then age is in the range of 100s Actually in the range of 10s and salary is in the range of 1000s. So if you are working on such an algorithm Which works on the process of finding the Euclidean distance between two points Like KNN, K nearest neighbor. So what will happen is that each point will have an age and salary Each point will have an age and salary. Now when you calculate the distance between them Since there is a big difference in the scale between these two, then when you put the root over of X2-X1 whole square Plus Y2-Y1 whole square, then this term will dominate a lot. The term of salary will dominate a lot And your age will not be able to control the behavior of your ML model. So this is not a good thing So what is done is that before giving data to an algorithm, you scale the features Scaling the features means you bring it in a given range. Generally that range is minus 1 to 1 Now there are different techniques here like min-max scaling, standardization, normalization, mean absolute scaling We will talk about all these techniques in detail in a future video. So this was the feature transformation stage Till now we have talked about this that you have data in one form and you are converting it in another form There are many more techniques like log transform, box-cox transform, there are many techniques And we will try to cover each one of them. I will do a detailed discussion here. I will spend around 10-15 videos So your feature engineering will be great, that is my guarantee. So you don't have to worry about that Now let's move on to this second thing. What is feature construction? So I can give you a good example of feature construction by using the titanic data set So in titanic data set, if you have noticed, there were two columns. One was sibling-spouse and one was parent-child By the way, what you do in feature construction is you create a completely new column Now how do you create? It depends on your domain knowledge, means how much you know about the data set Or it depends on your intuition or experience. It is very artistic, means someone will do it in a different way You will do it in a different way. There is no set method for this. Means there are methods but generally it is very intuition based So if you see here, then sibling-spouse tells how many siblings or spouses you are traveling with And parent-child tells how many parents and children you are traveling with So what you can do here or an experienced data scientist can say that these two are family So what I can do is I can actually add them up and I can create a new column by the name of family So for the first one, it will be 1 and for this one it will be 4. Rest all are 1 only So this is my number of family members traveling with me. Now what you can do with this is you can convert it into a categorical variable So you can say that if total family members are 0, then you will write alone, traveling alone If it is 4 from 0, then you will write traveling with small family and if it is more than 4, then you will say traveling with large family So what happened here is that I added my knowledge in two columns and made a new important column So there are many examples like this and it actually clicks in your mind when you work with data When you read a lot about it, then you get an idea that you should do something like this Now it varies from domain to domain, so you learn with experience, but this feature construction thing is extremely important There are different techniques like feature splitting, grouping, and rest you do it with your gut feeling So this was feature construction. Now next is feature selection. Feature selection as you can understand from the name You have many input columns and you are selecting some of them. Now I can give you a very good example of this This is a very good example of MNIST dataset. So MNIST dataset is a very famous dataset in machine learning Especially in deep learning, when you read convolutional neural network, then you will work a lot on this dataset So what is in this dataset? There is a photograph of these handwritten digits and we have around 50,000 images Now this image is a very low resolution image, it has a resolution of only 28x28 This means that in this image, there are 28 pixels in width and 28 pixels in height So if you see here, then in this image there are 28 multiplied by 28, that is 784 pixels And most of the pixels are white as you can see and some of the pixels in between are black or grey And you can see the digits from this. Now what they have done is converted this image into a tabular data So you can see the total value of pixel 1, pixel 2, pixel 3, pixel 4, pixel 28, pixel 29, pixel 56 So this pixel is divided in grid and the value of this pixel is here and the value of the last pixel is at the end So what they have done is they have broken every row, then they have put the second row here Then they have put the third row here and this is how they have converted an image into tabular data So every row is basically one image, I guess you understood till here Now this means that in this dataset there are 784 features, each pixel is a feature Now think about it, how big is the dimension, it is a 784 dimensional problem So obviously when you run machine learning algorithm on this, it will take a lot of time Because you are solving a 784 dimensional problem, but what if I don't consider all the pixels I will only consider those pixels which are really important and which are those pixels This is the center region, this region, because whenever there is a digit, it will be in this region This much region, these many pixels are not of much use to me So what happens in feature selection is that you extract the most important features from your given features Extract means you remove and remove the other not so important features This improves the performance of your machine learning model and speed as well Because you start working in less small dimensions, so this is also a very important technique We will spend 2-3 videos on this, there are many techniques like backward selection, forward elimination And many more techniques like this, we will see all of them one by one So that was feature selection, the last one is feature extraction, this one Feature extraction is the last thing and what happens in this is that you create completely new features from your given columns And this whole thing happens programmatically, this is not feature construction by the way If you notice here, I will give you a non-mathematical example and then a mathematical example So that you can understand the core idea of feature extraction So let's say you have real estate data, houses data and you have data like this Number of rooms, number of washrooms and then price Now if someone asks you to remove a column, which one will you remove? You can't remove any of these columns quickly because to govern the price of a house How many rooms and how many washrooms, both are very important inputs, think about it So if I go to a real estate agent and say that boss I have to remove one of these columns I have to keep only one column, so tell me which one should I remove and which one should I keep So he would say that why are you taking two columns, you take only one column Rather than taking rooms and washrooms, just take area in square feet Because at the end, rooms and washrooms together are increasing the square feet area of your flat So rather than going for two features, just go for one feature and that is your square feet area Your problem is also solved and you can also remove the price from it So this is an example of feature extraction If you see here, if you are told that this is my x and y axis Basically I have two input columns x and y, I have to remove one of them So which one should I remove? I don't understand So what I can do is, I can actually create a new sort of axis And then I will remove the data from that axis where my variance is reducing Actually if you ignore this part, if you ignore these dots, focus on these dots So now what you will do is, you will keep this new x dash and remove this y dash So in a way, what you do is, like I am giving an example of PCA This is a very famous feature extraction technique What it does is, it rotates your given axis or features in a high dimensional space It creates a completely new set of input features And then you can use them, you can use the most useful one or you can remove the less useful one This thing is called feature extraction Now if you find feature extraction confusing or difficult, it's ok We will discuss this in detail The whole idea is that instead of the given input features, you create completely new features And then let's say you had 5 features and you created 5 new features You use 2 of the most useful features out of those 5 and remove 3 So in a way, you are reducing the features and not using the old features This is one such thing And the most important algorithms in this are PCA, LDA, Linear Discriminant Analysis, T-SNAE We will discuss all of this in detail later But at this point, I gave you a rough idea that you can use feature extraction Especially when you are dealing with high dimensional data Like I told you a while ago This MNIST dataset So guys, this is the chart and this is what we are going to do For the next probably 10-15 days I am going to focus on this a lot We will move to algorithms only after doing this So yeah, that's it for the video I hope you liked it And yeah, that's it Thanks for watching, bye"
+}

@@ -1,0 +1,64 @@
+{
+    "chunks": [
+        {
+            "source": "pdf",
+            "pdf_name": "Unsupervised Learning Part-1.pdf",
+            "page": 1,
+            "text": "Learning Beyond Supervision\nIn many real-world machine learning applications, labeled data is limited or \nprohibitively expensive to obtain.\nHowever, large volumes of unlabeled data are usually readily available.\nTraditional supervised learning methods cannot fully exploit such data, leaving \nvaluable information untapped.\nUnsupervised learning addresses this fundamental limitation by learning \npatterns and structures without labels.\nSemi-supervised learning takes a hybrid approach, combining limited labeled \ndata with abundant unlabeled data to improve model performance.\nThese paradigms focus on structure discovery and representation learning \nrather than direct prediction, playing a crucial role in exploratory data analysis \nand modern ML pipelines.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Unsupervised Learning Part-1.pdf",
+            "page": 2,
+            "text": "CHAPTER 1\nThe Challenge of Data Labeling\nWhy Labeling is Difficult\nManual labeling of data requires significant time, financial \nresources, and specialized domain expertise.\nObtaining accurate labels is often infeasible at scale in domains \nlike medical imaging, natural language processing, and sensor \nnetworks.\nFor example, having clinical experts label millions of patient \nrecords in a healthcare dataset would take years and cost millions \nof dollars.\nHowever, the unlabeled data itself contains valuable statistical \npatterns waiting to be discovered.\nThe Opportunity in Unlabeled Data\nDespite lacking labels, unlabeled data still contains rich statistical \ninformation about underlying patterns and relationships.\nUnsupervised learning methods extract these patterns directly \nfrom raw data, helping us understand data distributions and \nhidden structures.\nMany modern machine learning pipelines initiate with \nunsupervised methods to explore data characteristics before \napplying supervised models.\nThis discovery-driven approach has become fundamental to \ncontemporary data science practice.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Unsupervised Learning Part-1.pdf",
+            "page": 3,
+            "text": "FOUNDATIONS\nFormal Definition of Unsupervised Learning\nInput Structure\nDatasets contain only input features with no target labels provided \nduring training\nData Representation\nEach data point is represented as a feature vector in \nmultidimensional space\nLearning Objective\nObjectives are defined internally to capture statistical regularities \nin the data\nDiscovery Goal\nTrue structure is unknown and must be inferred from observed \npatterns\nMathematical Representation\nThe unsupervised learning problem operates on a dataset:\nX = {x\n​, x\n​, … , x\n​}\n1\n2\nn\nEach \n is a feature vector, and no corresponding labels  are available.\nx\n​ ∈\ni\nRd\ny\n​i\nThe model must discover structure purely from the distribution of X.\nUnlike supervised learning, where performance is measured against known labels, evaluation in unsupervised learning is often indirect or \nqualitative.\nModels aim to produce clusters, latent representations, or density estimates that reveal meaningful patterns in the data.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Unsupervised Learning Part-1.pdf",
+            "page": 4,
+            "text": "Core Objectives of Unsupervised Learning\n01\nStructure Discovery\nThe primary objective is identifying natural \ngroupings and relationships within data\n02\nSimilarity Grouping\nModels attempt to group similar data points \nbased on feature space proximity\n03\nDimensionality Reduction\nReduce high-dimensional data while \npreserving essential information and variance\n04\nDistribution Estimation\nEstimate probability distributions to model data generation processes\n05\nAnomaly Detection\nIdentify outliers, rare events, or unusual patterns that deviate from the \nnorm\nThese objectives depend heavily on the specific learning task and application domain.\nUnlike supervised learning, there is no direct prediction error to minimize.\nInstead, optimization is guided by internal criteria such as similarity measures, reconstruction quality, or likelihood maximization.\nThe choice of objective fundamentally shapes what patterns the model will discover.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Unsupervised Learning Part-1.pdf",
+            "page": 5,
+            "text": "WORKFLOW\nThe Unsupervised Learning Pipeline\nUnderstanding the complete workflow helps practitioners apply unsupervised methods effectively in real-world scenarios.\nData Collection\nRaw data is collected from real-world sources such as sensors, databases, or web scraping\nPreprocessing\nData is cleaned, normalized, and transformed to handle missing values and outliers\nFeature Engineering\nFeatures may be scaled, transformed, or selected to improve algorithm performance\nAlgorithm Application\nAn unsupervised algorithm identifies patterns, clusters, or latent structures\nInterpretation\nResults are analyzed by domain experts to extract actionable insights\nThis iterative process supports exploratory analysis and hypothesis generation.\nUnlike supervised learning, where validation is straightforward, unsupervised learning requires careful interpretation and domain \nknowledge to assess whether discovered patterns are meaningful and actionable.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Unsupervised Learning Part-1.pdf",
+            "page": 6,
+            "text": "Major Tasks in Unsupervised Learning\n1\nClustering\nGroups similar data points together based on distance or \ndensity metrics\nK-means, hierarchical clustering\nDBSCAN, Gaussian mixtures\n2\nDimensionality Reduction\nSimplifies data representation while preserving key \ncharacteristics\nPCA, t-SNE, UMAP\nAutoencoders, manifold learning\n3\nDensity Estimation\nModels the probability distribution underlying the observed data\nKernel density estimation\nGaussian mixture models\n4\nAssociation Analysis\nDiscovers frequent patterns and relationships between \nvariables\nMarket basket analysis\nFrequent itemset mining\nEach task addresses a different learning goal and requires distinct \nmathematical formulations.\nThe choice of task depends on application needs and the type of \ninsights desired.\nClustering is often used for customer segmentation, while \ndimensionality reduction aids in visualization and feature \nextraction.\nDensity estimation supports anomaly detection, and association \nanalysis reveals hidden relationships in transactional data.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Unsupervised Learning Part-1.pdf",
+            "page": 7,
+            "text": "CHAPTER 2\nBridging Supervised and Unsupervised Learning\nSemi-supervised learning occupies the middle ground between supervised and unsupervised paradigms.\nIt leverages a small amount of labeled data alongside a large amount of unlabeled data, combining the strengths of both approaches.\nLimited Labeled Data\nA small set of labeled examples provides \ninitial guidance and anchors the learning \nprocess\nAbundant Unlabeled Data\nLarge volumes of unlabeled data reveal \nunderlying structure and improve \ngeneralization\nJoint Optimization\nBoth data types are used simultaneously \nduring training to enhance model \nperformance\nThis approach dramatically reduces dependence on expensive labeled datasets while maintaining the predictive power of supervised \nlearning.\nSemi-supervised methods have proven particularly effective in domains where labeling is costly but unlabeled data is plentiful, such as web \npage classification, speech recognition, and protein structure prediction.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Unsupervised Learning Part-1.pdf",
+            "page": 8,
+            "text": "FOUNDATIONS\nFormal Definition of Semi-Supervised Learning\nSemi-supervised learning operates on mixed datasets that combine the benefits of both labeled supervision and unsupervised structure \ndiscovery.\nDataset Composition\nThe complete dataset consists of two distinct components.\nD = D\n​ ∪\nl\nD\n​u\n represents the labeled subset, and \n represents the \nunlabeled subset, with \n.\nD\n​ =\nl\n{(x\n​, y\n​)}\n​\ni\ni\ni=1\nn\n​l\nD\n​ =\nu\n{x\n​}\n​\nj\nj=1\nn\n​u\nn\n​ ≫\nu\nn\n​l\nLearning Mechanism\nThe model learns from both subsets simultaneously, using labeled data for \nsupervised guidance.\nUnlabeled data constrains decision boundaries and reveals geometric structure.\nLearning objectives typically combine supervised loss terms with regularization \nterms derived from unlabeled data.\n100\nLabeled Samples\nSmall but informative\n10K\nUnlabeled Samples\nAbundant and structural\nThis formulation allows the model to leverage the geometric properties of the data distribution revealed by unlabeled samples.\nThis leads to improved prediction accuracy with minimal labeling cost.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Unsupervised Learning Part-1.pdf",
+            "page": 9,
+            "text": "Fundamental Assumptions in Semi-Supervised \nLearning\nSemi-supervised learning relies on critical structural assumptions about the data that justify using unlabeled samples to improve \nsupervised learning performance.\nSmoothness Assumption\nPoints that are close in the input space \nshould have similar output labels.\nThis assumption supports interpolation \nbetween labeled examples.\nCluster Assumption\nData naturally forms distinct clusters.\nDecision boundaries should pass through \nlow-density regions rather than splitting \nclusters.\nManifold Assumption\nHigh-dimensional data lies on or near a \nlow-dimensional manifold.\nSimilar points on the manifold should \nshare labels.\nCritical Consideration\nThese assumptions justify techniques like label propagation and consistency regularization.\nHowever, when assumptions are violated, semi-supervised learning can actually degrade performance below fully supervised \nbaselines.\nData geometry plays a critical role, and algorithm design must carefully account for these structural properties.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Unsupervised Learning Part-1.pdf",
+            "page": 10,
+            "text": "SUMMARY\nComparing Learning Paradigms\nUnderstanding the distinctions between supervised, unsupervised, and semi-supervised learning helps practitioners select the appropriate \napproach for their specific problem context.\nCriterion\nSupervised\nUnsupervised\nSemi-Supervised\nData Requirements\nFully labeled dataset\nOnly unlabeled data\nFew labels + many unlabeled\nPrimary Objective\nPredict target labels\nDiscover structure\nPredict using structure\nEvaluation Method\nAccuracy on test set\nInternal metrics\nAccuracy + consistency\nLabeling Cost\nVery high\nNone\nLow to moderate\nUse Cases\nClassification, regression\nClustering, exploration\nLimited labeled scenarios\nSupervised Learning\nInputs + Complete Labels\nUnsupervised Learning\nInputs Only, No Labels\nSemi-Supervised Learning\nFew Labels + Many Inputs\nChoosing the right paradigm is critical for project success.\nConsider labeling costs, available data volumes, and whether the goal is prediction or exploration.\nEach approach suits different scenarios and offers distinct advantages depending on resource constraints and problem requirements.\n"
+        }
+    ]
+}

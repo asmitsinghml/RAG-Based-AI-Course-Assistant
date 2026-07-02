@@ -1,0 +1,3099 @@
+{
+    "chunks": [
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 0.0,
+            "end": 2.8000000000000003,
+            "text": " Hello guys, welcome to my youtube channel"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 2.8000000000000003,
+            "end": 7.22,
+            "text": " In today's video we are going to discuss a very important feature of scikit learn"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 7.22,
+            "end": 9.22,
+            "text": " which is called column transformer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 9.22,
+            "end": 11.22,
+            "text": " so let's start our video"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 11.22,
+            "end": 14.56,
+            "text": " so guys till now whatever feature engineering we have done"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 14.56,
+            "end": 16.56,
+            "text": " whatever techniques we have seen"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 16.56,
+            "end": 20.52,
+            "text": " to encode categorical variable or feature scaling"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 20.52,
+            "end": 22.52,
+            "text": " or we will study imputing"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 22.52,
+            "end": 24.52,
+            "text": " handling missing values and all"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 24.52,
+            "end": 28.52,
+            "text": " so after doing all these things you will realize a problem"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 28.54,
+            "end": 30.54,
+            "text": " infact i have told in last video"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 30.54,
+            "end": 34.04,
+            "text": " what happens is that different columns in your data"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 34.04,
+            "end": 36.04,
+            "text": " they have different problems"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 36.04,
+            "end": 39.04,
+            "text": " means it may be that in some data there are missing values"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 39.04,
+            "end": 41.04,
+            "text": " you have to scale some other column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 41.04,
+            "end": 43.04,
+            "text": " some other column is categorical data"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 43.04,
+            "end": 47.04,
+            "text": " now handling all these different things is very difficult"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 47.04,
+            "end": 49.04,
+            "text": " because i will tell you"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 49.04,
+            "end": 51.04,
+            "text": " i will take an example"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 51.04,
+            "end": 53.04,
+            "text": " let's say we have age column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 53.04,
+            "end": 57.04,
+            "text": " in which we have customers data"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 57.06,
+            "end": 59.06,
+            "text": " 100 customers data"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 59.06,
+            "end": 62.06,
+            "text": " now in age 20 customers value is missing"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 62.06,
+            "end": 66.56,
+            "text": " then i have another column called city"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 66.56,
+            "end": 69.56,
+            "text": " i have another column called gender"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 69.56,
+            "end": 73.56,
+            "text": " i have another column called what was their review"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 73.56,
+            "end": 77.56,
+            "text": " now you can see here that age is numerical column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 77.56,
+            "end": 79.56,
+            "text": " city and gender"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 79.56,
+            "end": 86.06,
+            "text": " these are nominal categorical data"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 86.08,
+            "end": 89.08,
+            "text": " means there are categories but there is no order"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 89.08,
+            "end": 92.08,
+            "text": " and review will be good bad excellent"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 92.08,
+            "end": 95.08,
+            "text": " so this is your ordinal categorical data"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 95.08,
+            "end": 99.08,
+            "text": " so in this you have to put ordinal encoding"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 99.08,
+            "end": 103.08,
+            "text": " in these two you have to put OHE as in one hot encoding"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 103.08,
+            "end": 106.08,
+            "text": " and here you can put simple imputer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 106.08,
+            "end": 108.08,
+            "text": " to fill values"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 108.08,
+            "end": 110.08,
+            "text": " now what is the problem"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 110.08,
+            "end": 114.08,
+            "text": " that you have to apply different transformations on all these columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 114.1,
+            "end": 117.1,
+            "text": " now what will happen if you apply different transformation"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 117.1,
+            "end": 120.1,
+            "text": " three different numpy arrays will be made"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 120.1,
+            "end": 122.1,
+            "text": " one single for these two"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 122.1,
+            "end": 124.1,
+            "text": " big numpy array"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 124.1,
+            "end": 126.1,
+            "text": " and for this another numpy array"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 126.1,
+            "end": 128.1,
+            "text": " and then you have to join these three"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 128.1,
+            "end": 131.1,
+            "text": " and then you have to make another big numpy array"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 131.1,
+            "end": 133.1,
+            "text": " and this is too much of a trouble"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 133.1,
+            "end": 136.1,
+            "text": " means if you do this in machine learning"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 136.1,
+            "end": 138.1,
+            "text": " then you will realize that it is not efficient"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 138.1,
+            "end": 140.1,
+            "text": " so the solution for this is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 140.12,
+            "end": 142.12,
+            "text": " column transformer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 142.12,
+            "end": 144.12,
+            "text": " which we are going to study today"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 144.12,
+            "end": 147.12,
+            "text": " this is a new class"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 147.12,
+            "end": 149.12,
+            "text": " of scikit learn"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 149.12,
+            "end": 151.12,
+            "text": " by using this you can"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 151.12,
+            "end": 153.12,
+            "text": " make this whole work"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 153.12,
+            "end": 155.12,
+            "text": " from this data frame"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 155.12,
+            "end": 158.12,
+            "text": " you can make this numpy array in a single line of code"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 158.12,
+            "end": 160.12,
+            "text": " it's that easy"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 160.12,
+            "end": 162.12,
+            "text": " so today's video plan is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 162.12,
+            "end": 164.12,
+            "text": " that i will first"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 164.12,
+            "end": 166.12,
+            "text": " show you this whole problem"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 166.12,
+            "end": 168.12,
+            "text": " that how hectic this work is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 168.14000000000001,
+            "end": 170.14000000000001,
+            "text": " and then i will solve this problem"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 170.14000000000001,
+            "end": 172.14000000000001,
+            "text": " by using the"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 172.14000000000001,
+            "end": 174.14000000000001,
+            "text": " column transformer class"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 174.14000000000001,
+            "end": 176.14000000000001,
+            "text": " so let's start"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 179.14000000000001,
+            "end": 181.14000000000001,
+            "text": " so guys here i have"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 181.14000000000001,
+            "end": 183.14000000000001,
+            "text": " already written this code"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 183.14000000000001,
+            "end": 185.14000000000001,
+            "text": " i will write it in front of you"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 185.14000000000001,
+            "end": 187.14000000000001,
+            "text": " i have imported these libraries"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 187.14000000000001,
+            "end": 189.14000000000001,
+            "text": " according to my data"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 189.14000000000001,
+            "end": 191.14000000000001,
+            "text": " i have already imported some classes"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 191.14000000000001,
+            "end": 193.14000000000001,
+            "text": " in my data there is missing value in one column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 193.14000000000001,
+            "end": 195.14000000000001,
+            "text": " so i have imported simple computer class"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 195.14000000000001,
+            "end": 197.14000000000001,
+            "text": " and"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 197.16,
+            "end": 199.16,
+            "text": " one hot encoder"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 199.16,
+            "end": 201.16,
+            "text": " and ordinal encoder"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 201.16,
+            "end": 203.16,
+            "text": " i have already imported"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 203.16,
+            "end": 205.16,
+            "text": " now i will show you a data set"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 205.16,
+            "end": 207.16,
+            "text": " i have made this data set"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 207.16,
+            "end": 209.16,
+            "text": " so first of all"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 209.16,
+            "end": 211.16,
+            "text": " don't take it seriously"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 211.16,
+            "end": 213.16,
+            "text": " this data set is about"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 213.16,
+            "end": 215.16,
+            "text": " covid patients"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 215.16,
+            "end": 217.16,
+            "text": " i have 100 patients data"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 217.16,
+            "end": 219.16,
+            "text": " and what is the data"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 219.16,
+            "end": 221.16,
+            "text": " this is 6 columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 221.16,
+            "end": 223.16,
+            "text": " so age is of patient"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 223.16,
+            "end": 225.16,
+            "text": " gender is of patient"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 225.18,
+            "end": 227.18,
+            "text": " fever"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 227.18,
+            "end": 229.18,
+            "text": " when he went to doctor"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 229.18,
+            "end": 231.18,
+            "text": " how is his cough"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 231.18,
+            "end": 233.18,
+            "text": " means coughing"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 233.18,
+            "end": 235.18,
+            "text": " mild or strong"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 235.18,
+            "end": 237.18,
+            "text": " these are two values"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 237.18,
+            "end": 239.18,
+            "text": " and which cities are there"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 239.18,
+            "end": 241.18,
+            "text": " i will show you"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 241.18,
+            "end": 243.18,
+            "text": " so here"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 243.18,
+            "end": 245.18,
+            "text": " if i show you"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 245.18,
+            "end": 247.18,
+            "text": " df"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 247.18,
+            "end": 249.18,
+            "text": " your cough"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 249.18,
+            "end": 251.18,
+            "text": " column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 251.18,
+            "end": 253.18,
+            "text": " value"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 253.20000000000002,
+            "end": 255.20000000000002,
+            "text": " value"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 255.20000000000002,
+            "end": 257.2,
+            "text": " you will see"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 257.2,
+            "end": 259.2,
+            "text": " 62 patients"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 259.2,
+            "end": 261.2,
+            "text": " mild coughing"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 261.2,
+            "end": 263.2,
+            "text": " and 38 strong"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 263.2,
+            "end": 265.2,
+            "text": " and if i show you"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 265.2,
+            "end": 267.2,
+            "text": " same thing on city column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 267.2,
+            "end": 269.2,
+            "text": " you will see"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 269.2,
+            "end": 271.2,
+            "text": " 4 cities"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 271.2,
+            "end": 273.2,
+            "text": " kolkata, bangalore, delhi and mumbai"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 273.2,
+            "end": 275.2,
+            "text": " now if we talk"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 275.2,
+            "end": 277.2,
+            "text": " quickly"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 277.2,
+            "end": 279.2,
+            "text": " age is my numerical column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 279.2,
+            "end": 281.2,
+            "text": " similarly fever is my numerical column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 281.21999999999997,
+            "end": 283.21999999999997,
+            "text": " gender"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 283.21999999999997,
+            "end": 285.21999999999997,
+            "text": " cough"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 285.21999999999997,
+            "end": 287.21999999999997,
+            "text": " city is categorical column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 287.21999999999997,
+            "end": 289.21999999999997,
+            "text": " gender and city"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 289.21999999999997,
+            "end": 291.21999999999997,
+            "text": " are nominal categorical"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 291.21999999999997,
+            "end": 293.21999999999997,
+            "text": " variables"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 293.21999999999997,
+            "end": 295.21999999999997,
+            "text": " here i will have to ignore"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 295.21999999999997,
+            "end": 297.21999999999997,
+            "text": " this sound"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 297.21999999999997,
+            "end": 299.21999999999997,
+            "text": " so gender"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 299.21999999999997,
+            "end": 301.21999999999997,
+            "text": " cough"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 301.21999999999997,
+            "end": 303.21999999999997,
+            "text": " not cough actually"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 303.21999999999997,
+            "end": 305.21999999999997,
+            "text": " gender i got distracted i am sorry"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 305.21999999999997,
+            "end": 307.21999999999997,
+            "text": " gender and city"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 307.21999999999997,
+            "end": 309.21999999999997,
+            "text": " are nominal categorical variables"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 309.24,
+            "end": 311.24,
+            "text": " here you will put"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 311.24,
+            "end": 313.24,
+            "text": " one hot encoding"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 313.24,
+            "end": 315.24,
+            "text": " and cough"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 315.24,
+            "end": 317.24,
+            "text": " mild or strong"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 317.24,
+            "end": 319.24,
+            "text": " this is ordinal categorical data"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 319.24,
+            "end": 321.24,
+            "text": " here you will put ordinal encoding"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 321.24,
+            "end": 323.24,
+            "text": " now here is another problem"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 323.24,
+            "end": 325.24,
+            "text": " fever has missing values"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 325.24,
+            "end": 327.24,
+            "text": " i will quickly show you"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 327.24,
+            "end": 329.24,
+            "text": " if i"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 329.24,
+            "end": 331.24,
+            "text": " df.isnull"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 331.24,
+            "end": 333.24,
+            "text": " sum"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 333.24,
+            "end": 335.24,
+            "text": " so you can see"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 335.24,
+            "end": 337.24,
+            "text": " out of 100"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 337.26,
+            "end": 339.26,
+            "text": " 10 values are missing"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 339.26,
+            "end": 341.26,
+            "text": " in fever column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 341.26,
+            "end": 343.26,
+            "text": " so what pre processing i have to do"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 343.26,
+            "end": 345.26,
+            "text": " i don't have to do any pre processing on age"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 345.26,
+            "end": 347.26,
+            "text": " this column is perfect"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 347.26,
+            "end": 349.26,
+            "text": " i could have done scaling on gender"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 349.26,
+            "end": 351.26,
+            "text": " but that is not my concern today"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 351.26,
+            "end": 353.26,
+            "text": " i will work on this tomorrow"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 353.26,
+            "end": 355.26,
+            "text": " when i will teach you scikit learn pipeline"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 355.26,
+            "end": 357.26,
+            "text": " but we will not work on age"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 357.26,
+            "end": 359.26,
+            "text": " on gender"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 359.26,
+            "end": 361.26,
+            "text": " we will put"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 361.26,
+            "end": 363.26,
+            "text": " one hot encoding"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 363.26,
+            "end": 365.26,
+            "text": " on fever we will put simple imputer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 365.28,
+            "end": 367.28,
+            "text": " on cough we will put"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 367.28,
+            "end": 369.28,
+            "text": " one hot encoding"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 369.28,
+            "end": 371.28,
+            "text": " ordinal encoding"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 371.28,
+            "end": 373.28,
+            "text": " and city we will put one hot encoding"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 373.28,
+            "end": 375.28,
+            "text": " for this video"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 375.28,
+            "end": 377.28,
+            "text": " i am not working on label"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 377.28,
+            "end": 379.28,
+            "text": " you know what to do"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 379.28,
+            "end": 381.28,
+            "text": " you have to put label encoder"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 381.28,
+            "end": 383.28,
+            "text": " first of all"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 383.28,
+            "end": 385.28,
+            "text": " you have to do"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 385.28,
+            "end": 387.28,
+            "text": " split train test"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 387.28,
+            "end": 389.28,
+            "text": " in x i have all columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 389.28,
+            "end": 391.28,
+            "text": " except has covid"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 391.28,
+            "end": 393.28,
+            "text": " and in y"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 393.29999999999995,
+            "end": 395.29999999999995,
+            "text": " i have only has covid"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 395.29999999999995,
+            "end": 397.29999999999995,
+            "text": " so i can quickly show you"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 397.29999999999995,
+            "end": 399.29999999999995,
+            "text": " if i show you x train"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 399.29999999999995,
+            "end": 401.29999999999995,
+            "text": " then it looks like this"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 401.29999999999995,
+            "end": 403.29999999999995,
+            "text": " this is my x train"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 403.29999999999995,
+            "end": 405.29999999999995,
+            "text": " these are my 5 columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 405.29999999999995,
+            "end": 407.29999999999995,
+            "text": " now see"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 407.29999999999995,
+            "end": 409.29999999999995,
+            "text": " i am dividing video in 2 parts"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 409.29999999999995,
+            "end": 411.29999999999995,
+            "text": " one is common life"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 411.29999999999995,
+            "end": 413.29999999999995,
+            "text": " if you don't know how to use column transformer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 413.29999999999995,
+            "end": 415.29999999999995,
+            "text": " then what will you do like poor"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 415.29999999999995,
+            "end": 417.29999999999995,
+            "text": " and"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 417.29999999999995,
+            "end": 419.29999999999995,
+            "text": " second is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 419.29999999999995,
+            "end": 421.29999999999995,
+            "text": " mentor life"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 421.32,
+            "end": 423.32,
+            "text": " if you know how to use column transformer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 423.32,
+            "end": 425.32,
+            "text": " then your life will be easy"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 425.32,
+            "end": 427.32,
+            "text": " so first we will see"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 427.32,
+            "end": 429.32,
+            "text": " what all we have to do in common life"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 429.32,
+            "end": 431.32,
+            "text": " in common life it is very simple"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 431.32,
+            "end": 433.32,
+            "text": " first you have fever column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 433.32,
+            "end": 435.32,
+            "text": " i will first"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 435.32,
+            "end": 437.32,
+            "text": " impute missing values"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 437.32,
+            "end": 439.32,
+            "text": " of fever column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 439.32,
+            "end": 441.32,
+            "text": " for that i have written this code"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 441.32,
+            "end": 443.32,
+            "text": " i have made simple imputer class object"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 443.32,
+            "end": 445.32,
+            "text": " si and i have"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 445.32,
+            "end": 447.32,
+            "text": " transformed si.transform"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 447.32,
+            "end": 449.32,
+            "text": " from x train only fever column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 449.34,
+            "end": 451.34,
+            "text": " and whatever value i got"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 451.34,
+            "end": 453.34,
+            "text": " x train fever"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 453.34,
+            "end": 455.34,
+            "text": " infact i will show you"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 455.34,
+            "end": 457.34,
+            "text": " how it is looking"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 457.34,
+            "end": 459.34,
+            "text": " this is x train fever"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 459.34,
+            "end": 461.34,
+            "text": " basically it is whole column and there is no missing value"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 461.34,
+            "end": 463.34,
+            "text": " all missing values"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 463.34,
+            "end": 465.34,
+            "text": " in data"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 465.34,
+            "end": 467.34,
+            "text": " are replaced by data mean"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 467.34,
+            "end": 469.34,
+            "text": " so again"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 469.34,
+            "end": 471.34,
+            "text": " now we are not concerned"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 471.34,
+            "end": 473.34,
+            "text": " and if i show you shape"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 473.34,
+            "end": 475.34,
+            "text": " so this is 80,1"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 475.34,
+            "end": 477.34,
+            "text": " 100 data was there"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 477.35999999999996,
+            "end": 479.35999999999996,
+            "text": " so 80 went to train"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 479.35999999999996,
+            "end": 481.35999999999996,
+            "text": " and since we are working on"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 481.35999999999996,
+            "end": 483.35999999999996,
+            "text": " only one column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 483.35999999999996,
+            "end": 485.35999999999996,
+            "text": " so resultant is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 485.35999999999996,
+            "end": 487.35999999999996,
+            "text": " 80,1"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 487.35999999999996,
+            "end": 489.35999999999996,
+            "text": " so this is fever"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 489.35999999999996,
+            "end": 491.35999999999996,
+            "text": " handle next is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 491.35999999999996,
+            "end": 493.35999999999996,
+            "text": " ordinal encoding of cuff column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 493.35999999999996,
+            "end": 495.35999999999996,
+            "text": " mild strong"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 495.35999999999996,
+            "end": 497.35999999999996,
+            "text": " so oe"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 497.35999999999996,
+            "end": 499.35999999999996,
+            "text": " i have made ordinal encoder"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 499.35999999999996,
+            "end": 501.35999999999996,
+            "text": " categories i have specified"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 501.35999999999996,
+            "end": 503.35999999999996,
+            "text": " mild to small value and strong to big value"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 503.35999999999996,
+            "end": 505.35999999999996,
+            "text": " you know this"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 505.38,
+            "end": 507.38,
+            "text": " so i have transformed oe.fit"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 507.38,
+            "end": 509.38,
+            "text": " on both x test and x train"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 509.38,
+            "end": 511.38,
+            "text": " and data in x train"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 511.38,
+            "end": 513.38,
+            "text": " i have called it x train underscore cuff"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 513.38,
+            "end": 515.38,
+            "text": " and that is this data"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 515.38,
+            "end": 517.38,
+            "text": " you can see"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 517.38,
+            "end": 519.38,
+            "text": " so how much will be the shape of this"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 519.38,
+            "end": 521.38,
+            "text": " same"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 521.38,
+            "end": 523.38,
+            "text": " 80,1 80 rows 1 column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 523.38,
+            "end": 525.38,
+            "text": " because we are working on only one column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 525.38,
+            "end": 527.38,
+            "text": " next is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 527.38,
+            "end": 529.38,
+            "text": " i have put one hot encoding"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 529.38,
+            "end": 531.38,
+            "text": " on gender and city"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 531.38,
+            "end": 533.38,
+            "text": " gender has two categories"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 533.4,
+            "end": 535.4,
+            "text": " city has four categories"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 537.4,
+            "end": 539.4,
+            "text": " so if we put one hot encoding"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 539.4,
+            "end": 541.4,
+            "text": " and for multicollinearity"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 541.4,
+            "end": 543.4,
+            "text": " we remove first column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 543.4,
+            "end": 545.4,
+            "text": " so gender will get one column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 545.4,
+            "end": 547.4,
+            "text": " and city will get three columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 547.4,
+            "end": 549.4,
+            "text": " so total four columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 549.4,
+            "end": 551.4,
+            "text": " should come here"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 551.4,
+            "end": 553.4,
+            "text": " i have done same thing"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 553.4,
+            "end": 555.4,
+            "text": " oe.fit transform"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 555.4,
+            "end": 557.4,
+            "text": " and this time i have given two columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 557.4,
+            "end": 559.4,
+            "text": " and whatever i got by flipping"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 559.4,
+            "end": 561.4,
+            "text": " i have stored in this array"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 561.42,
+            "end": 563.42,
+            "text": " this one is of gender"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 563.42,
+            "end": 565.42,
+            "text": " and this three is of city"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 565.42,
+            "end": 567.42,
+            "text": " so if we remove its shape"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 567.42,
+            "end": 569.42,
+            "text": " so it is 80,4"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 569.42,
+            "end": 571.42,
+            "text": " till here everything is fine"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 571.42,
+            "end": 573.42,
+            "text": " now one last thing"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 573.42,
+            "end": 575.42,
+            "text": " now what i am going to do"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 575.42,
+            "end": 577.42,
+            "text": " i am going to concatenate all these"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 577.42,
+            "end": 579.42,
+            "text": " so what i have done is i have separated this age"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 579.42,
+            "end": 581.42,
+            "text": " so how i have separated age"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 581.42,
+            "end": 583.42,
+            "text": " by writing this code"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 583.42,
+            "end": 585.42,
+            "text": " from x train i have dropped"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 585.42,
+            "end": 587.42,
+            "text": " all the other columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 587.42,
+            "end": 589.42,
+            "text": " and extracted the value of age"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 589.4399999999999,
+            "end": 591.4399999999999,
+            "text": " and here is my age"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 591.4399999999999,
+            "end": 593.4399999999999,
+            "text": " here are all the age"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 593.4399999999999,
+            "end": 595.4399999999999,
+            "text": " and what will be the shape of this"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 595.4399999999999,
+            "end": 597.4399999999999,
+            "text": " one"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 597.4399999999999,
+            "end": 599.4399999999999,
+            "text": " now in last what i have"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 599.4399999999999,
+            "end": 601.4399999999999,
+            "text": " all the columns are here"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 601.4399999999999,
+            "end": 603.4399999999999,
+            "text": " i have called np.concatenate"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 603.4399999999999,
+            "end": 605.4399999999999,
+            "text": " and added all"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 605.4399999999999,
+            "end": 607.4399999999999,
+            "text": " i have added age first"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 607.4399999999999,
+            "end": 609.4399999999999,
+            "text": " then fever, then gender and city"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 609.4399999999999,
+            "end": 611.4399999999999,
+            "text": " and then cuff"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 611.4399999999999,
+            "end": 613.4399999999999,
+            "text": " so if you count then you will know"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 613.4399999999999,
+            "end": 615.4399999999999,
+            "text": " one, one, one and four"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 615.4399999999999,
+            "end": 617.4399999999999,
+            "text": " total seven columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 617.46,
+            "end": 619.46,
+            "text": " and by running this code"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 619.46,
+            "end": 621.46,
+            "text": " see x train transformed"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 621.46,
+            "end": 623.46,
+            "text": " is here"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 625.46,
+            "end": 627.46,
+            "text": " this is my x train transformed"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 627.46,
+            "end": 629.46,
+            "text": " ok"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 629.46,
+            "end": 631.46,
+            "text": " i hope you are understanding this"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 631.46,
+            "end": 633.46,
+            "text": " one more thing if you notice"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 633.46,
+            "end": 635.46,
+            "text": " i have applied everything on test"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 635.46,
+            "end": 637.46,
+            "text": " for this"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 637.46,
+            "end": 639.46,
+            "text": " i have not said to explain"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 639.46,
+            "end": 641.46,
+            "text": " but you do both the work together"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 641.46,
+            "end": 643.46,
+            "text": " but you can see how hectic it was"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 643.46,
+            "end": 645.46,
+            "text": " these are just four columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 645.48,
+            "end": 647.48,
+            "text": " imagine if you have more"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 647.48,
+            "end": 649.48,
+            "text": " if you work with 50 columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 649.48,
+            "end": 651.48,
+            "text": " then how much time you would have lost"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 651.48,
+            "end": 653.48,
+            "text": " now lets see meddos life"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 653.48,
+            "end": 655.48,
+            "text": " if you know about"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 655.48,
+            "end": 657.48,
+            "text": " column transformer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 657.48,
+            "end": 659.48,
+            "text": " then how you can do this in one single line"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 659.48,
+            "end": 661.48,
+            "text": " so first of all you have to do"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 661.48,
+            "end": 663.48,
+            "text": " from sklearn.compose"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 663.48,
+            "end": 665.48,
+            "text": " import column transformer class"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 665.48,
+            "end": 667.48,
+            "text": " and make an object of this"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 667.48,
+            "end": 669.48,
+            "text": " by saying transformer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 669.48,
+            "end": 671.48,
+            "text": " you can say anything"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 671.48,
+            "end": 673.48,
+            "text": " and then you call column transformer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 673.5,
+            "end": 675.5,
+            "text": " and here you"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 675.5,
+            "end": 677.5,
+            "text": " pass two things"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 677.5,
+            "end": 679.5,
+            "text": " one is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 679.5,
+            "end": 681.5,
+            "text": " list of transformers"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 681.5,
+            "end": 683.5,
+            "text": " and second is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 683.5,
+            "end": 685.5,
+            "text": " remainder"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 685.5,
+            "end": 687.5,
+            "text": " sometimes it will happen that you will not apply"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 687.5,
+            "end": 689.5,
+            "text": " transformation on all columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 689.5,
+            "end": 691.5,
+            "text": " so what to do with the remaining columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 691.5,
+            "end": 693.5,
+            "text": " there are two options"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 693.5,
+            "end": 695.5,
+            "text": " either drop or leave it"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 695.5,
+            "end": 697.5,
+            "text": " so there are two options here"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 697.5,
+            "end": 699.5,
+            "text": " drop or pass through"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 699.52,
+            "end": 701.52,
+            "text": " pass through"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 703.52,
+            "end": 705.52,
+            "text": " pass through means no one will"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 705.52,
+            "end": 707.52,
+            "text": " disturb that column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 707.52,
+            "end": 709.52,
+            "text": " here age column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 709.52,
+            "end": 711.52,
+            "text": " we are not applying any transformation"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 711.52,
+            "end": 713.52,
+            "text": " so it will leave it as it is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 713.52,
+            "end": 715.52,
+            "text": " if I had written drop there then age column would have left"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 715.52,
+            "end": 717.52,
+            "text": " now here"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 717.52,
+            "end": 719.52,
+            "text": " I have to pass transformers"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 719.52,
+            "end": 721.52,
+            "text": " so the transformers you pass"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 721.52,
+            "end": 723.52,
+            "text": " you pass it inside tuple"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 723.52,
+            "end": 725.52,
+            "text": " and since I have to apply three different"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 725.52,
+            "end": 727.52,
+            "text": " transformers one is for computer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 727.54,
+            "end": 729.54,
+            "text": " one is for ordinal encoding"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 729.54,
+            "end": 731.54,
+            "text": " and one is for one hot encoding"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 731.54,
+            "end": 733.54,
+            "text": " I am passing three tuples here"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 733.54,
+            "end": 735.54,
+            "text": " like this"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 735.54,
+            "end": 737.54,
+            "text": " I am passing these three tuples"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 737.54,
+            "end": 739.54,
+            "text": " inside this list"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 739.54,
+            "end": 741.54,
+            "text": " now you send three things inside every tuple"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 741.54,
+            "end": 743.54,
+            "text": " first is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 743.54,
+            "end": 745.54,
+            "text": " transformer name"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 745.54,
+            "end": 747.54,
+            "text": " so I named it tnf1"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 747.54,
+            "end": 749.54,
+            "text": " second one I named"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 749.54,
+            "end": 751.54,
+            "text": " tnf2"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 751.54,
+            "end": 753.54,
+            "text": " and third one I named"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 753.54,
+            "end": 755.54,
+            "text": " tnf3"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 755.56,
+            "end": 757.56,
+            "text": " so the first thing you pass"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 757.56,
+            "end": 759.56,
+            "text": " is that transformer object"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 759.56,
+            "end": 761.56,
+            "text": " so first I am sending"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 761.56,
+            "end": 763.56,
+            "text": " simple imputer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 763.56,
+            "end": 765.56,
+            "text": " and then third thing you send"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 765.56,
+            "end": 767.56,
+            "text": " is a list of columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 767.56,
+            "end": 769.56,
+            "text": " which column you want to apply"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 769.56,
+            "end": 771.56,
+            "text": " like this simple transformer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 771.56,
+            "end": 773.56,
+            "text": " I want to apply on fever column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 773.56,
+            "end": 775.56,
+            "text": " similarly"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 775.56,
+            "end": 777.56,
+            "text": " if I talk about second one"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 777.56,
+            "end": 779.56,
+            "text": " so I am telling ordinal"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 779.56,
+            "end": 781.56,
+            "text": " encoder"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 781.56,
+            "end": 783.56,
+            "text": " categories"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 783.5799999999999,
+            "end": 785.5799999999999,
+            "text": " mild"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 785.5799999999999,
+            "end": 787.5799999999999,
+            "text": " and strong"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 787.5799999999999,
+            "end": 789.5799999999999,
+            "text": " and which column I am applying"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 789.5799999999999,
+            "end": 791.5799999999999,
+            "text": " this I am applying"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 791.5799999999999,
+            "end": 793.5799999999999,
+            "text": " on cough column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 793.5799999999999,
+            "end": 795.5799999999999,
+            "text": " same"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 795.5799999999999,
+            "end": 797.5799999999999,
+            "text": " in third one"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 797.5799999999999,
+            "end": 799.5799999999999,
+            "text": " I have to give"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 799.5799999999999,
+            "end": 801.5799999999999,
+            "text": " one hot encoder"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 801.5799999999999,
+            "end": 803.5799999999999,
+            "text": " I don't want sparse array"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 803.5799999999999,
+            "end": 805.5799999999999,
+            "text": " and I have to drop"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 805.5799999999999,
+            "end": 807.5799999999999,
+            "text": " first"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 807.5799999999999,
+            "end": 809.5799999999999,
+            "text": " and here"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 809.5799999999999,
+            "end": 811.5799999999999,
+            "text": " I am passing two columns"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 811.6,
+            "end": 813.6,
+            "text": " first is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 813.6,
+            "end": 815.6,
+            "text": " gender"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 815.6,
+            "end": 817.6,
+            "text": " and second one is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 817.6,
+            "end": 819.6,
+            "text": " city and that's it guys"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 819.6,
+            "end": 821.6,
+            "text": " this is my transformer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 821.6,
+            "end": 823.6,
+            "text": " this is my transformer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 823.6,
+            "end": 825.6,
+            "text": " I run this"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 825.6,
+            "end": 827.6,
+            "text": " now we have to write"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 829.6,
+            "end": 831.6,
+            "text": " transformer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 831.6,
+            "end": 833.6,
+            "text": " object dot fit"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 833.6,
+            "end": 835.6,
+            "text": " transform"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 835.6,
+            "end": 837.6,
+            "text": " and here I will pass"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 837.6,
+            "end": 839.6,
+            "text": " x train as it is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 839.62,
+            "end": 841.62,
+            "text": " as I run"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 841.62,
+            "end": 843.62,
+            "text": " error"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 843.62,
+            "end": 845.62,
+            "text": " fever"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 845.62,
+            "end": 847.62,
+            "text": " it says fever"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 847.62,
+            "end": 849.62,
+            "text": " there is no column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 851.62,
+            "end": 853.62,
+            "text": " but fever has column"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 853.62,
+            "end": 855.62,
+            "text": " my bad"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 855.62,
+            "end": 857.62,
+            "text": " here f is small"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 857.62,
+            "end": 859.62,
+            "text": " I will quickly check"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 859.62,
+            "end": 861.62,
+            "text": " everything is fine or not"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 861.62,
+            "end": 863.62,
+            "text": " everything is small"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 863.62,
+            "end": 865.62,
+            "text": " my bad guys I will just replace"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 865.62,
+            "end": 867.62,
+            "text": " everything"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 867.64,
+            "end": 869.64,
+            "text": " with lower case"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 869.64,
+            "end": 871.64,
+            "text": " this is my transformer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 871.64,
+            "end": 873.64,
+            "text": " and"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 873.64,
+            "end": 875.64,
+            "text": " this is my transformation"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 875.64,
+            "end": 877.64,
+            "text": " and if I take out its shape"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 877.64,
+            "end": 879.64,
+            "text": " 80"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 879.64,
+            "end": 881.64,
+            "text": " comma 7"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 881.64,
+            "end": 883.64,
+            "text": " exactly after that much hard work"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 883.64,
+            "end": 885.64,
+            "text": " I got it here"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 885.64,
+            "end": 887.64,
+            "text": " and same work you can do"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 887.64,
+            "end": 889.64,
+            "text": " you can write here"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 889.64,
+            "end": 891.64,
+            "text": " transformer dot"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 891.64,
+            "end": 893.64,
+            "text": " transform"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 893.64,
+            "end": 895.64,
+            "text": " and here you will pass"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 895.66,
+            "end": 897.66,
+            "text": " and if you take out its shape"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 897.66,
+            "end": 899.66,
+            "text": " this is"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 899.66,
+            "end": 901.66,
+            "text": " 20 comma 7"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 901.66,
+            "end": 903.66,
+            "text": " and that's it guys"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 903.66,
+            "end": 905.66,
+            "text": " this one line code"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 905.66,
+            "end": 907.66,
+            "text": " can change your life"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 907.66,
+            "end": 909.66,
+            "text": " I am joking"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 909.66,
+            "end": 911.66,
+            "text": " but it is very important"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 911.66,
+            "end": 913.66,
+            "text": " since this feature came in scikit learn"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 913.66,
+            "end": 915.66,
+            "text": " it became very easy to work"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 915.66,
+            "end": 917.66,
+            "text": " and there is one more feature"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 917.66,
+            "end": 919.66,
+            "text": " which we will cover in next video"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 919.66,
+            "end": 921.66,
+            "text": " it is called scikit learn pipeline"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 921.66,
+            "end": 923.66,
+            "text": " if you use both features"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 923.68,
+            "end": 925.68,
+            "text": " it becomes very easy"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 925.68,
+            "end": 927.68,
+            "text": " so that's it"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 927.68,
+            "end": 929.68,
+            "text": " I just wanted to show you how column transformer"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 929.68,
+            "end": 931.68,
+            "text": " works"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 931.68,
+            "end": 933.68,
+            "text": " you can do one thing"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 933.68,
+            "end": 935.68,
+            "text": " pick up any dataset and practice"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 935.68,
+            "end": 937.68,
+            "text": " on it"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 937.68,
+            "end": 939.68,
+            "text": " so I hope you like the video"
+        },
+        {
+            "number": "10",
+            "title": "mp3",
+            "start": 939.68,
+            "end": 941.68,
+            "text": " thanks for watching bye"
+        }
+    ],
+    "text": " Hello guys, welcome to my youtube channel In today's video we are going to discuss a very important feature of scikit learn which is called column transformer so let's start our video so guys till now whatever feature engineering we have done whatever techniques we have seen to encode categorical variable or feature scaling or we will study imputing handling missing values and all so after doing all these things you will realize a problem infact i have told in last video what happens is that different columns in your data they have different problems means it may be that in some data there are missing values you have to scale some other column some other column is categorical data now handling all these different things is very difficult because i will tell you i will take an example let's say we have age column in which we have customers data 100 customers data now in age 20 customers value is missing then i have another column called city i have another column called gender i have another column called what was their review now you can see here that age is numerical column city and gender these are nominal categorical data means there are categories but there is no order and review will be good bad excellent so this is your ordinal categorical data so in this you have to put ordinal encoding in these two you have to put OHE as in one hot encoding and here you can put simple imputer to fill values now what is the problem that you have to apply different transformations on all these columns now what will happen if you apply different transformation three different numpy arrays will be made one single for these two big numpy array and for this another numpy array and then you have to join these three and then you have to make another big numpy array and this is too much of a trouble means if you do this in machine learning then you will realize that it is not efficient so the solution for this is column transformer which we are going to study today this is a new class of scikit learn by using this you can make this whole work from this data frame you can make this numpy array in a single line of code it's that easy so today's video plan is that i will first show you this whole problem that how hectic this work is and then i will solve this problem by using the column transformer class so let's start so guys here i have already written this code i will write it in front of you i have imported these libraries according to my data i have already imported some classes in my data there is missing value in one column so i have imported simple computer class and one hot encoder and ordinal encoder i have already imported now i will show you a data set i have made this data set so first of all don't take it seriously this data set is about covid patients i have 100 patients data and what is the data this is 6 columns so age is of patient gender is of patient fever when he went to doctor how is his cough means coughing mild or strong these are two values and which cities are there i will show you so here if i show you df your cough column value value you will see 62 patients mild coughing and 38 strong and if i show you same thing on city column you will see 4 cities kolkata, bangalore, delhi and mumbai now if we talk quickly age is my numerical column similarly fever is my numerical column gender cough city is categorical column gender and city are nominal categorical variables here i will have to ignore this sound so gender cough not cough actually gender i got distracted i am sorry gender and city are nominal categorical variables here you will put one hot encoding and cough mild or strong this is ordinal categorical data here you will put ordinal encoding now here is another problem fever has missing values i will quickly show you if i df.isnull sum so you can see out of 100 10 values are missing in fever column so what pre processing i have to do i don't have to do any pre processing on age this column is perfect i could have done scaling on gender but that is not my concern today i will work on this tomorrow when i will teach you scikit learn pipeline but we will not work on age on gender we will put one hot encoding on fever we will put simple imputer on cough we will put one hot encoding ordinal encoding and city we will put one hot encoding for this video i am not working on label you know what to do you have to put label encoder first of all you have to do split train test in x i have all columns except has covid and in y i have only has covid so i can quickly show you if i show you x train then it looks like this this is my x train these are my 5 columns now see i am dividing video in 2 parts one is common life if you don't know how to use column transformer then what will you do like poor and second is mentor life if you know how to use column transformer then your life will be easy so first we will see what all we have to do in common life in common life it is very simple first you have fever column i will first impute missing values of fever column for that i have written this code i have made simple imputer class object si and i have transformed si.transform from x train only fever column and whatever value i got x train fever infact i will show you how it is looking this is x train fever basically it is whole column and there is no missing value all missing values in data are replaced by data mean so again now we are not concerned and if i show you shape so this is 80,1 100 data was there so 80 went to train and since we are working on only one column so resultant is 80,1 so this is fever handle next is ordinal encoding of cuff column mild strong so oe i have made ordinal encoder categories i have specified mild to small value and strong to big value you know this so i have transformed oe.fit on both x test and x train and data in x train i have called it x train underscore cuff and that is this data you can see so how much will be the shape of this same 80,1 80 rows 1 column because we are working on only one column next is i have put one hot encoding on gender and city gender has two categories city has four categories so if we put one hot encoding and for multicollinearity we remove first column so gender will get one column and city will get three columns so total four columns should come here i have done same thing oe.fit transform and this time i have given two columns and whatever i got by flipping i have stored in this array this one is of gender and this three is of city so if we remove its shape so it is 80,4 till here everything is fine now one last thing now what i am going to do i am going to concatenate all these so what i have done is i have separated this age so how i have separated age by writing this code from x train i have dropped all the other columns and extracted the value of age and here is my age here are all the age and what will be the shape of this one now in last what i have all the columns are here i have called np.concatenate and added all i have added age first then fever, then gender and city and then cuff so if you count then you will know one, one, one and four total seven columns and by running this code see x train transformed is here this is my x train transformed ok i hope you are understanding this one more thing if you notice i have applied everything on test for this i have not said to explain but you do both the work together but you can see how hectic it was these are just four columns imagine if you have more if you work with 50 columns then how much time you would have lost now lets see meddos life if you know about column transformer then how you can do this in one single line so first of all you have to do from sklearn.compose import column transformer class and make an object of this by saying transformer you can say anything and then you call column transformer and here you pass two things one is list of transformers and second is remainder sometimes it will happen that you will not apply transformation on all columns so what to do with the remaining columns there are two options either drop or leave it so there are two options here drop or pass through pass through pass through means no one will disturb that column here age column we are not applying any transformation so it will leave it as it is if I had written drop there then age column would have left now here I have to pass transformers so the transformers you pass you pass it inside tuple and since I have to apply three different transformers one is for computer one is for ordinal encoding and one is for one hot encoding I am passing three tuples here like this I am passing these three tuples inside this list now you send three things inside every tuple first is transformer name so I named it tnf1 second one I named tnf2 and third one I named tnf3 so the first thing you pass is that transformer object so first I am sending simple imputer and then third thing you send is a list of columns which column you want to apply like this simple transformer I want to apply on fever column similarly if I talk about second one so I am telling ordinal encoder categories mild and strong and which column I am applying this I am applying on cough column same in third one I have to give one hot encoder I don't want sparse array and I have to drop first and here I am passing two columns first is gender and second one is city and that's it guys this is my transformer this is my transformer I run this now we have to write transformer object dot fit transform and here I will pass x train as it is as I run error fever it says fever there is no column but fever has column my bad here f is small I will quickly check everything is fine or not everything is small my bad guys I will just replace everything with lower case this is my transformer and this is my transformation and if I take out its shape 80 comma 7 exactly after that much hard work I got it here and same work you can do you can write here transformer dot transform and here you will pass and if you take out its shape this is 20 comma 7 and that's it guys this one line code can change your life I am joking but it is very important since this feature came in scikit learn it became very easy to work and there is one more feature which we will cover in next video it is called scikit learn pipeline if you use both features it becomes very easy so that's it I just wanted to show you how column transformer works you can do one thing pick up any dataset and practice on it so I hope you like the video thanks for watching bye"
+}

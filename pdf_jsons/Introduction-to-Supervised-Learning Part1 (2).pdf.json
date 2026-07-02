@@ -1,0 +1,64 @@
+{
+    "chunks": [
+        {
+            "source": "pdf",
+            "pdf_name": "Introduction-to-Supervised-Learning Part1 (2).pdf",
+            "page": 1,
+            "text": "Introduction to Supervised \nLearning\nSupervised learning is a foundational machine learning paradigm where models \nare trained using labeled data. In this approach, each training example contains \nboth input features and the corresponding known output, allowing the learning \nprocess to be guided by correct examples provided during training.\nThe core objective is to learn a mapping function from inputs to outputs that \ngeneralizes well to unseen data. This emphasis on prediction accuracy and error \nminimization forms the theoretical foundation of predictive modeling, \nunderpinning many real-world intelligent systems we interact with daily.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Introduction-to-Supervised-Learning Part1 (2).pdf",
+            "page": 2,
+            "text": "Labeled Data Representation\nA supervised learning dataset consists of multiple labeled examples, where \neach example is represented as an ordered pair of input and output. Input \ndata is typically represented as a feature vector, while output data \nrepresents the desired prediction or class label.\nLabeled data enables direct measurement of prediction error, making it \npossible to quantify how well our model is performing. The quality of labels \ndirectly affects learning performance4incorrect labels introduce bias into \nthe model, while large and diverse labeled datasets improve generalization \ncapabilities.\nDataset Structure\nEach training example pairs an input with its \nknown output, forming the foundation for \nsupervised learning.\nD = {(x\n , y\n ), (x\n , y\n ), & , (x\n , y\n )}\n1\n1\n2\n2\nn\nn\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Introduction-to-Supervised-Learning Part1 (2).pdf",
+            "page": 3,
+            "text": "Formal Definition of Supervised Learning\nSupervised learning aims to learn a function that maps inputs to outputs. The input space is denoted by \n, while the output space is denoted by \n. The learned function is represented as \n.\nX\nY\nf : X ³ Y\n01\nUnknown True Mapping\nThe true mapping function exists but is \nunknown and must be approximated from \ndata.\n02\nHypothesis Formation\nThe approximation based on labeled training \nsamples is called a hypothesis.\n03\nHypothesis Space Selection\nThe hypothesis is selected from a predefined \nhypothesis space that defines possible \nsolutions.\ny = f(x)\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Introduction-to-Supervised-Learning Part1 (2).pdf",
+            "page": 4,
+            "text": "Learning Objective and Loss Function\nSupervised learning is fundamentally framed as an optimization problem, where the goal is to minimize prediction error on training data. This \nerror is measured using a loss function, which quantifies the difference between predicted and actual outputs.\nLoss Function Properties\nMeasures prediction accuracy\nDiffers based on problem type\nRegression uses continuous loss\nClassification uses discrete loss\nThe learning algorithm minimizes average loss over all samples, guiding the model toward better predictions. Continuous outputs typically use \nregression loss functions like mean squared error, while discrete outputs use classification loss functions like cross-entropy.\n \n \n L(y\n , f\n (x\n ))\n»\nmin n\n1\ni=1\n3\nn\ni\n»\ni\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Introduction-to-Supervised-Learning Part1 (2).pdf",
+            "page": 5,
+            "text": "Scope and Applications of Supervised Learning\nSupervised learning is widely used across engineering and science disciplines, applicable whenever historical labeled data is available to train \npredictive models.\nMedical Diagnosis\nClassification models predict \ndiseases from patient symptoms \nand test results.\nFinancial Risk Scoring\nInstitutions use supervised \nlearning for credit scoring and \nfraud detection.\nImage Recognition\nSystems identify objects, faces, \nand patterns in visual data with \nhigh accuracy.\nSpeech Recognition\nModels convert spoken language \nto text using labeled audio \ndatasets.\nAdditional applications include spam detection for email filtering and predictive maintenance systems that forecast equipment failures before \nthey occur.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Introduction-to-Supervised-Learning Part1 (2).pdf",
+            "page": 6,
+            "text": "Learning Paradigm and Data Splitting\nSupervised learning follows a structured training paradigm where data is carefully divided into training, validation, and test sets. This \nseparation is crucial for developing models that generalize well to new data.\nTraining Set\nUsed to learn model parameters through iterative optimization.\nValidation Set\nUsed for model tuning and hyperparameter selection during development.\nTest Set\nEvaluates final model performance on completely unseen data.\nThis separation prevents biased evaluation and overfitting. Improper splitting can lead to overly optimistic performance estimates that don't \nreflect real-world behavior. Proper data partitioning significantly improves the reliability and trustworthiness of experimental results.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Introduction-to-Supervised-Learning Part1 (2).pdf",
+            "page": 7,
+            "text": "Feature Representation in Supervised Learning\nFeatures are measurable attributes extracted from raw data that serve as inputs to \nmachine learning models. These features are represented numerically as feature \nvectors, forming the basis for mathematical computation and pattern recognition.\nGood feature representation dramatically improves learning accuracy, while poor \nfeatures degrade model performance regardless of algorithm sophistication. \nFeature scaling ensures numerical stability during optimization, preventing \nfeatures with larger magnitudes from dominating the learning process.\nFeature engineering transforms raw data into useful inputs through domain \nknowledge and creativity. However, high-dimensional features increase \ncomputational cost and may introduce noise, making feature selection an \nimportant step in reducing redundancy and improving model efficiency.\nFeature Vector Structure\nx = [x\n , x\n , x\n , & , x\n ]\n1\n2\n3\nn\nEach element represents a distinct attribute \nof the input data.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Introduction-to-Supervised-Learning Part1 (2).pdf",
+            "page": 8,
+            "text": "Hypothesis Space Concept\nThe hypothesis space defines all possible functions a model can learn, fundamentally determining its learning capacity and flexibility. This \nspace depends entirely on the chosen learning algorithm and its architectural constraints.\nSimple Models\nLimited hypothesis spaces may lead to underfitting, unable to capture data complexity.\nModerate Models\nBalanced hypothesis spaces achieve optimal trade-off between bias and variance.\nComplex Models\nLarge hypothesis spaces risk overfitting, memorizing noise instead \nof patterns.\nLinear models have limited hypothesis spaces, restricting them to linear relationships. Complex models like deep neural networks have vast \nhypothesis spaces, capable of approximating any continuous function. Proper hypothesis selection balances bias and variance through careful \nmodel selection and validation.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Introduction-to-Supervised-Learning Part1 (2).pdf",
+            "page": 9,
+            "text": "Statistical Nature of Supervised Learning\nSupervised learning is fundamentally a statistical process. Training data is assumed to be sampled from an underlying probability distribution \nthat is unknown but fixed. Models must estimate patterns from these finite samples, making learning an exercise in statistical estimation \nunder uncertainty.\nKey Statistical Concepts\nData represents samples from unknown distribution\nNoise is inherent in real-world observations\nFinite samples introduce estimation uncertainty\nOverfitting results from fitting to sampling noise\nLoss minimization on training data approximates the true expected risk, but they are not equivalent.\nExpected Risk =à Training Risk\nGeneralization4the ability to perform well on unseen data4depends critically on how representative the training data is of the true \nunderlying distribution.\n"
+        },
+        {
+            "source": "pdf",
+            "pdf_name": "Introduction-to-Supervised-Learning Part1 (2).pdf",
+            "page": 10,
+            "text": "Supervised Learning Workflow\nThe supervised learning process follows a systematic workflow from data collection through deployment, ensuring robust and reliable \npredictive models.\n1\nLabeled Data Collection\nGather high-quality training examples with accurate labels from relevant sources.\n2\nFeature Engineering\nTransform raw data into meaningful numerical representations through preprocessing.\n3\nModel Training\nTrain the model using optimization algorithms to minimize prediction error.\n4\nLoss Minimization\nIteratively adjust model parameters to reduce loss on training data.\n5\nValidation Evaluation\nAssess model performance on validation data to guide improvements.\n6\nHyperparameter Tuning\nOptimize model configuration based on validation results for better performance.\n7\nFinal Testing\nMeasure generalization ability on held-out test data for unbiased evaluation.\n8\nModel Deployment\nDeploy the trained model into production for real-world prediction tasks.\n"
+        }
+    ]
+}

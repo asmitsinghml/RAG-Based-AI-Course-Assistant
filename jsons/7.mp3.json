@@ -1,0 +1,4415 @@
+{
+    "chunks": [
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 0.0,
+            "end": 3.0,
+            "text": " Hello guys, welcome to my youtube channel"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 3.0,
+            "end": 8.0,
+            "text": " In this video we are going to discuss about another feature scaling technique called normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 8.0,
+            "end": 14.0,
+            "text": " So in last video we saw standardization and we also discussed why feature scaling is important"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 14.0,
+            "end": 20.0,
+            "text": " And now in today's video we will see second technique which is called normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 20.0,
+            "end": 23.0,
+            "text": " and we will also discuss about its types"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 23.0,
+            "end": 27.0,
+            "text": " and through a code example we will make whatever we have studied concrete"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 27.0,
+            "end": 29.0,
+            "text": " So let's start this video"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 29.0,
+            "end": 33.0,
+            "text": " So let's first go through the formal definition of normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 33.0,
+            "end": 35.0,
+            "text": " It is written here"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 35.0,
+            "end": 41.0,
+            "text": " Normalization is a technique often applied as a part of data preparation for machine learning"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 41.0,
+            "end": 48.0,
+            "text": " The goal of normalization is to change the values of numeric columns in the dataset to use a common scale"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 48.0,
+            "end": 53.0,
+            "text": " without distorting differences in the ranges of values or losing information"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 53.0,
+            "end": 58.0,
+            "text": " So in simple terms, if you are working with a dataset"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 58.0,
+            "end": 63.0,
+            "text": " Let's say you are working with height and weight in your input column and you have to predict"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 63.0,
+            "end": 66.0,
+            "text": " Let's say that person will buy sports equipment or not"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 66.0,
+            "end": 69.0,
+            "text": " You have some such dataset"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 69.0,
+            "end": 71.0,
+            "text": " Now what is the weight of weights?"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 71.0,
+            "end": 76.0,
+            "text": " Weight is a numerical quantity which has two things in any numerical quantity"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 76.0,
+            "end": 78.0,
+            "text": " One is magnitude and the other is units"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 78.0,
+            "end": 82.0,
+            "text": " So weight will also have a magnitude and a unit"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 82.0,
+            "end": 86.0,
+            "text": " Unit can be anything like grams, kilograms, pounds"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 86.0,
+            "end": 92.0,
+            "text": " So in machine learning literature it is said that if you are dealing with numerical quantities"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 92.0,
+            "end": 95.0,
+            "text": " So it's always a good idea to eliminate units"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 95.0,
+            "end": 101.0,
+            "text": " Because if you work with units then it's a problem"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 101.0,
+            "end": 106.0,
+            "text": " So it's better to bring things on a common scale and then apply machine learning algorithm on it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 106.0,
+            "end": 108.0,
+            "text": " You will always get better results"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 108.0,
+            "end": 111.0,
+            "text": " And that is the whole idea behind normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 111.0,
+            "end": 116.0,
+            "text": " To eliminate the unit just keep the magnitude that too on a common scale"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 116.0,
+            "end": 119.0,
+            "text": " I hope you are understanding this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 119.0,
+            "end": 122.0,
+            "text": " Now comes the question what are the types of normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 122.0,
+            "end": 126.0,
+            "text": " So if you talk in terms of normal machine learning"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 126.0,
+            "end": 129.0,
+            "text": " Like the way you do day to day machine learning"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 129.0,
+            "end": 133.0,
+            "text": " So the most famous technique is Min-Max scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 133.0,
+            "end": 137.0,
+            "text": " Min-Max scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 137.0,
+            "end": 142.0,
+            "text": " In fact sometimes people casually call it normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 142.0,
+            "end": 145.0,
+            "text": " Means if you are being told to do normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 145.0,
+            "end": 148.0,
+            "text": " Then you have to understand that Min-Max scaling is being told"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 148.0,
+            "end": 152.0,
+            "text": " But apart from this there are many other scaling techniques"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 152.0,
+            "end": 154.0,
+            "text": " There are many normalization techniques"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 154.0,
+            "end": 156.0,
+            "text": " One is mean normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 156.0,
+            "end": 159.0,
+            "text": " Mean normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 159.0,
+            "end": 162.0,
+            "text": " Which we will study"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 162.0,
+            "end": 169.0,
+            "text": " And the other is Max absolute scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 169.0,
+            "end": 174.0,
+            "text": " And the other is robust scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 174.0,
+            "end": 178.0,
+            "text": " We will cover these four in this video"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 178.0,
+            "end": 180.0,
+            "text": " Apart from this there are many other techniques"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 180.0,
+            "end": 182.0,
+            "text": " If you go to the documentation of scikit learn"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 182.0,
+            "end": 185.0,
+            "text": " You will find many other transformations"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 185.0,
+            "end": 187.0,
+            "text": " Which you can read"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 187.0,
+            "end": 190.0,
+            "text": " But we will focus on these four techniques"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 190.0,
+            "end": 194.0,
+            "text": " And we will focus on Min-Max scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 194.0,
+            "end": 196.0,
+            "text": " Because if you are doing normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 196.0,
+            "end": 199.0,
+            "text": " Then you will do 90% of Min-Max scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 199.0,
+            "end": 202.0,
+            "text": " So let's start with Min-Max scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 202.0,
+            "end": 204.0,
+            "text": " Let's take its intuition"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 204.0,
+            "end": 206.0,
+            "text": " When it is useful, what is the formula"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 206.0,
+            "end": 208.0,
+            "text": " We will see all this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 208.0,
+            "end": 214.0,
+            "text": " Let's say you have a numerical column in your dataset"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 214.0,
+            "end": 217.0,
+            "text": " And here the weights are in kgs"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 217.0,
+            "end": 226.0,
+            "text": " So 130, 67, 81, 61, 32, 54"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 226.0,
+            "end": 231.0,
+            "text": " Let's say you have 100 weights"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 231.0,
+            "end": 237.0,
+            "text": " Now if someone tells you that you have to normalize it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 237.0,
+            "end": 242.0,
+            "text": " Or in simpler terms"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 242.0,
+            "end": 246.0,
+            "text": " That you have to apply Min-Max scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 246.0,
+            "end": 249.0,
+            "text": " Then it is very simple"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 249.0,
+            "end": 252.0,
+            "text": " You just have to apply a formula on every number"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 252.0,
+            "end": 255.0,
+            "text": " On every number of this distribution"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 255.0,
+            "end": 257.0,
+            "text": " You apply a simple formula"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 257.0,
+            "end": 262.0,
+            "text": " That the transformed value will be equal to"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 262.0,
+            "end": 266.0,
+            "text": " Here we represent it with dash"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 266.0,
+            "end": 268.0,
+            "text": " The transformed value will be"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 268.0,
+            "end": 276.0,
+            "text": " Original value minus the minimum value of the distribution"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 276.0,
+            "end": 282.0,
+            "text": " Divided by maximum value minus minimum value"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 282.0,
+            "end": 284.0,
+            "text": " This is the formula"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 284.0,
+            "end": 286.0,
+            "text": " So basically you have to know two things"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 286.0,
+            "end": 288.0,
+            "text": " From this 100 numbers"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 288.0,
+            "end": 290.0,
+            "text": " What is the minimum value"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 290.0,
+            "end": 292.0,
+            "text": " You can find it out"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 292.0,
+            "end": 294.0,
+            "text": " For example, here it is 32"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 294.0,
+            "end": 298.0,
+            "text": " And the maximum value is 130"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 298.0,
+            "end": 301.0,
+            "text": " Now what you have to do"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 301.0,
+            "end": 303.0,
+            "text": " Let's say you have to convert 130"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 303.0,
+            "end": 305.0,
+            "text": " So how will it be"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 305.0,
+            "end": 308.0,
+            "text": " 130 minus minimum 32"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 308.0,
+            "end": 312.0,
+            "text": " Divided by 130 minus 32"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 312.0,
+            "end": 314.0,
+            "text": " One came"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 314.0,
+            "end": 316.0,
+            "text": " Let's say you have to do this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 316.0,
+            "end": 320.0,
+            "text": " So it will be 67 minus 32"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 320.0,
+            "end": 324.0,
+            "text": " Divided by 130 minus 32"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 324.0,
+            "end": 327.0,
+            "text": " So that is how you do Min-Max scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 327.0,
+            "end": 329.0,
+            "text": " It is a simple formula"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 329.0,
+            "end": 330.0,
+            "text": " You just have to do this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 330.0,
+            "end": 332.0,
+            "text": " Now if you notice a few observations"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 332.0,
+            "end": 334.0,
+            "text": " You will understand after seeing"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 334.0,
+            "end": 337.0,
+            "text": " That when you apply this transformation"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 337.0,
+            "end": 339.0,
+            "text": " The new distribution you will get"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 339.0,
+            "end": 341.0,
+            "text": " The scaled distribution you will get"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 341.0,
+            "end": 344.0,
+            "text": " Its range will be between 0 to 1"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 344.0,
+            "end": 346.0,
+            "text": " You will not be able to go out of it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 346.0,
+            "end": 348.0,
+            "text": " Because think about it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 348.0,
+            "end": 350.0,
+            "text": " When will Xi be the smallest"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 350.0,
+            "end": 352.0,
+            "text": " In case of Xmin"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 352.0,
+            "end": 356.0,
+            "text": " In case of Xmin, Xi dash will be 0"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 356.0,
+            "end": 358.0,
+            "text": " And when will it be the biggest"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 358.0,
+            "end": 360.0,
+            "text": " Here Xmax will be"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 360.0,
+            "end": 362.0,
+            "text": " And in case of Xmax, this and this will cancel out"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 362.0,
+            "end": 364.0,
+            "text": " And it will be 1"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 364.0,
+            "end": 366.0,
+            "text": " So basically for maximum value of Xi"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 366.0,
+            "end": 368.0,
+            "text": " It is 1 and for minimum value of Xi"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 368.0,
+            "end": 370.0,
+            "text": " It is 0"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 370.0,
+            "end": 372.0,
+            "text": " That is why whenever you apply Min-Max scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 372.0,
+            "end": 374.0,
+            "text": " The output you will get"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 374.0,
+            "end": 376.0,
+            "text": " The distribution you will get"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 376.0,
+            "end": 378.0,
+            "text": " It will be scaled between 0 to 1"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 378.0,
+            "end": 380.0,
+            "text": " Always"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 380.0,
+            "end": 382.0,
+            "text": " That is the bottom line"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 382.0,
+            "end": 384.0,
+            "text": " If you want to see its geometrical intuition"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 384.0,
+            "end": 386.0,
+            "text": " What is happening exactly"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 386.0,
+            "end": 388.0,
+            "text": " I can show you that"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 388.0,
+            "end": 390.0,
+            "text": " It is a very simple formula"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 390.0,
+            "end": 392.0,
+            "text": " Assume you have two quantities"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 392.0,
+            "end": 394.0,
+            "text": " Weight and height"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 394.0,
+            "end": 396.0,
+            "text": " Initially your data is looking like this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 396.0,
+            "end": 398.0,
+            "text": " Height is in cm"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 398.0,
+            "end": 400.0,
+            "text": " And weight is in kg"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 400.0,
+            "end": 402.0,
+            "text": " So here is W"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 402.0,
+            "end": 404.0,
+            "text": " Here is H"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 404.0,
+            "end": 406.0,
+            "text": " And your data is like this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 406.0,
+            "end": 408.0,
+            "text": " All your customers"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 408.0,
+            "end": 410.0,
+            "text": " Or whatever"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 410.0,
+            "end": 412.0,
+            "text": " Is like this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 412.0,
+            "end": 414.0,
+            "text": " Now when you apply Min-Max scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 414.0,
+            "end": 416.0,
+            "text": " On this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 416.0,
+            "end": 418.0,
+            "text": " The transformation that happens"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 418.0,
+            "end": 420.0,
+            "text": " I hope you are understanding"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 420.0,
+            "end": 422.0,
+            "text": " Here nothing is coming on 0"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 422.0,
+            "end": 424.0,
+            "text": " You are not talking about mean"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 424.0,
+            "end": 426.0,
+            "text": " You are just taking this whole thing"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 426.0,
+            "end": 428.0,
+            "text": " And this whole thing"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 428.0,
+            "end": 430.0,
+            "text": " Between 0 to 1"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 430.0,
+            "end": 432.0,
+            "text": " Squish it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 432.0,
+            "end": 434.0,
+            "text": " So on the scale of weight"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 434.0,
+            "end": 436.0,
+            "text": " Here is 1"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 436.0,
+            "end": 438.0,
+            "text": " And on the scale of height"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 438.0,
+            "end": 440.0,
+            "text": " Here is 1"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 440.0,
+            "end": 442.0,
+            "text": " So whatever is the distribution of your data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 442.0,
+            "end": 444.0,
+            "text": " Whatever it is"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 444.0,
+            "end": 446.0,
+            "text": " You are taking this whole thing"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 446.0,
+            "end": 448.0,
+            "text": " And putting it in this box"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 448.0,
+            "end": 450.0,
+            "text": " So geometrical intuition is this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " Of Min-Max scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 452.0,
+            "end": 454.0,
+            "text": " That you are"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 454.0,
+            "end": 456.0,
+            "text": " Putting this thing"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 456.0,
+            "end": 458.0,
+            "text": " In unit rectangle or square"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 458.0,
+            "end": 460.0,
+            "text": " If this was 3D data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 460.0,
+            "end": 462.0,
+            "text": " If this was 3D data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 462.0,
+            "end": 464.0,
+            "text": " Then you are actually"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 464.0,
+            "end": 466.0,
+            "text": " In unit cube"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 466.0,
+            "end": 468.0,
+            "text": " Squishing the whole data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 468.0,
+            "end": 470.0,
+            "text": " If this was in more dimension"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 470.0,
+            "end": 472.0,
+            "text": " Then you are squishing the whole data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 472.0,
+            "end": 474.0,
+            "text": " In unit hyper cube"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 474.0,
+            "end": 476.0,
+            "text": " If it is small"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 476.0,
+            "end": 478.0,
+            "text": " Then you are expanding"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 478.0,
+            "end": 480.0,
+            "text": " Which is very less"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 480.0,
+            "end": 482.0,
+            "text": " Mostly you squish it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 482.0,
+            "end": 484.0,
+            "text": " Compress it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 484.0,
+            "end": 486.0,
+            "text": " So that"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 486.0,
+            "end": 488.0,
+            "text": " In unit hyper cube"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 488.0,
+            "end": 490.0,
+            "text": " The whole structure fits"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 490.0,
+            "end": 492.0,
+            "text": " That is the geometrical intuition behind"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 492.0,
+            "end": 494.0,
+            "text": " Normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 494.0,
+            "end": 496.0,
+            "text": " Now"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 496.0,
+            "end": 498.0,
+            "text": " We will do one thing"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 498.0,
+            "end": 500.0,
+            "text": " We have an actual"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 500.0,
+            "end": 502.0,
+            "text": " Wine data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 502.0,
+            "end": 504.0,
+            "text": " Which i downloaded from Kaggle"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 504.0,
+            "end": 506.0,
+            "text": " I don't remember where i downloaded"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 506.0,
+            "end": 508.0,
+            "text": " You will get all this in my github repo"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 508.0,
+            "end": 510.0,
+            "text": " There we will"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 510.0,
+            "end": 512.0,
+            "text": " Apply normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 512.0,
+            "end": 514.0,
+            "text": " And see"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 514.0,
+            "end": 516.0,
+            "text": " How the whole thing is working"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 516.0,
+            "end": 518.0,
+            "text": " So if i go to"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 518.0,
+            "end": 520.0,
+            "text": " My browser"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 520.0,
+            "end": 522.0,
+            "text": " I have already created a notebook"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 522.0,
+            "end": 524.0,
+            "text": " I will just go through the code"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 524.0,
+            "end": 526.0,
+            "text": " I have imported libraries"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 526.0,
+            "end": 528.0,
+            "text": " This is my wine data.csv"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 528.0,
+            "end": 530.0,
+            "text": " There were many columns in this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 530.0,
+            "end": 532.0,
+            "text": " I am taking 3 columns"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 532.0,
+            "end": 534.0,
+            "text": " And their name is class label alcohol"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 534.0,
+            "end": 536.0,
+            "text": " Malic acid"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 536.0,
+            "end": 538.0,
+            "text": " So these are input and output"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 538.0,
+            "end": 540.0,
+            "text": " Alcohol"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 540.0,
+            "end": 542.0,
+            "text": " Is looking bigger"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 542.0,
+            "end": 544.0,
+            "text": " In comparison to malic acid"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 544.0,
+            "end": 546.0,
+            "text": " And after that"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 546.0,
+            "end": 548.0,
+            "text": " What we did"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 548.0,
+            "end": 550.0,
+            "text": " We"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 550.0,
+            "end": 552.0,
+            "text": " Just one second"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 552.0,
+            "end": 554.0,
+            "text": " After that"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 554.0,
+            "end": 556.0,
+            "text": " I just"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 556.0,
+            "end": 558.0,
+            "text": " Want to show you"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 558.0,
+            "end": 560.0,
+            "text": " If you plot dist plot at this point"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 560.0,
+            "end": 562.0,
+            "text": " Pdf plot of alcohol"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 562.0,
+            "end": 564.0,
+            "text": " Column"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 564.0,
+            "end": 566.0,
+            "text": " So this is a bimodal distribution"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 566.0,
+            "end": 568.0,
+            "text": " Which is"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 568.0,
+            "end": 570.0,
+            "text": " Looking like normal"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 570.0,
+            "end": 572.0,
+            "text": " And this is malic acid distribution"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 572.0,
+            "end": 574.0,
+            "text": " This is it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 574.0,
+            "end": 576.0,
+            "text": " And"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 576.0,
+            "end": 578.0,
+            "text": " I plotted a scatter plot"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 578.0,
+            "end": 580.0,
+            "text": " 2D scatter plot"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 580.0,
+            "end": 582.0,
+            "text": " Where on x axis is alcohol"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 582.0,
+            "end": 584.0,
+            "text": " On y axis is malic acid"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 584.0,
+            "end": 586.0,
+            "text": " And my class labels"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 586.0,
+            "end": 588.0,
+            "text": " Are 3 different classes"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 588.0,
+            "end": 590.0,
+            "text": " So you can see them in 3 different colors"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 590.0,
+            "end": 592.0,
+            "text": " Here"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 592.0,
+            "end": 594.0,
+            "text": " I just wanted to show you"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 594.0,
+            "end": 596.0,
+            "text": " That this is our data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 596.0,
+            "end": 598.0,
+            "text": " Now we are starting from here"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 598.0,
+            "end": 600.0,
+            "text": " First of all you have to remember"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 600.0,
+            "end": 602.0,
+            "text": " That you do scaling of any kind"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 602.0,
+            "end": 604.0,
+            "text": " You have to first do a train test split"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 604.0,
+            "end": 606.0,
+            "text": " So I did the same here"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 606.0,
+            "end": 608.0,
+            "text": " I did train test split"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 608.0,
+            "end": 610.0,
+            "text": " And after doing train test split these are my shapes"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 610.0,
+            "end": 612.0,
+            "text": " Of x train and x test"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 612.0,
+            "end": 614.0,
+            "text": " After that I did"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 614.0,
+            "end": 616.0,
+            "text": " I imported minmax scalar class from scikit learn"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 616.0,
+            "end": 618.0,
+            "text": " I imported minmax scalar class"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 618.0,
+            "end": 620.0,
+            "text": " And"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 620.0,
+            "end": 622.0,
+            "text": " I made an object of it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 622.0,
+            "end": 624.0,
+            "text": " I fit it on training data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 624.0,
+            "end": 626.0,
+            "text": " I told you in last video"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 626.0,
+            "end": 628.0,
+            "text": " That after doing train test split"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 628.0,
+            "end": 630.0,
+            "text": " You will do it on training data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 630.0,
+            "end": 632.0,
+            "text": " But you will do transform on training and test"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 632.0,
+            "end": 634.0,
+            "text": " That is how you do it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 634.0,
+            "end": 636.0,
+            "text": " So you don't have to forget this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 636.0,
+            "end": 638.0,
+            "text": " And then I"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 638.0,
+            "end": 640.0,
+            "text": " Transformed both train data and test data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 640.0,
+            "end": 642.0,
+            "text": " Whatever I learned"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 642.0,
+            "end": 644.0,
+            "text": " Now what I learned in this step when I fit it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 644.0,
+            "end": 646.0,
+            "text": " Minimum value and maximum value"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 646.0,
+            "end": 648.0,
+            "text": " I just took out 2 things"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 648.0,
+            "end": 650.0,
+            "text": " Of my distribution"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 650.0,
+            "end": 652.0,
+            "text": " Of both distributions"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 652.0,
+            "end": 654.0,
+            "text": " And after that you might know"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 654.0,
+            "end": 656.0,
+            "text": " When you use scikit learn classes"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 656.0,
+            "end": 658.0,
+            "text": " It converts your data frame"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 658.0,
+            "end": 660.0,
+            "text": " Into numpy array"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 660.0,
+            "end": 662.0,
+            "text": " So to handle that problem"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 662.0,
+            "end": 664.0,
+            "text": " I converted that numpy array"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 664.0,
+            "end": 666.0,
+            "text": " Into data frame"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 666.0,
+            "end": 668.0,
+            "text": " And here I have described the old data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 668.0,
+            "end": 670.0,
+            "text": " So you can see"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 670.0,
+            "end": 672.0,
+            "text": " In old data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 672.0,
+            "end": 674.0,
+            "text": " Minimum value was 11"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 674.0,
+            "end": 676.0,
+            "text": " Maximum value was 14.8"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 676.0,
+            "end": 678.0,
+            "text": " Malic acid was 0.9 and 5.6"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 678.0,
+            "end": 680.0,
+            "text": " Now obviously when you"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 680.0,
+            "end": 682.0,
+            "text": " Do minmax scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 682.0,
+            "end": 684.0,
+            "text": " You know that both quantities"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 684.0,
+            "end": 686.0,
+            "text": " Minimum value will be 0"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 686.0,
+            "end": 688.0,
+            "text": " And maximum value will be 1"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 688.0,
+            "end": 690.0,
+            "text": " You can see that in data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 690.0,
+            "end": 692.0,
+            "text": " Alcohol's minimum value is 0"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 692.0,
+            "end": 694.0,
+            "text": " Alcohol's value is 0"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 694.0,
+            "end": 696.0,
+            "text": " And malic acid's value is 0"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 696.0,
+            "end": 698.0,
+            "text": " And both maximum value"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 698.0,
+            "end": 700.0,
+            "text": " Is also 1"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 700.0,
+            "end": 702.0,
+            "text": " Mean and standard deviation"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 702.0,
+            "end": 704.0,
+            "text": " Will behave differently"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 704.0,
+            "end": 706.0,
+            "text": " We can't guarantee that"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 706.0,
+            "end": 708.0,
+            "text": " We can only guarantee min and max"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 708.0,
+            "end": 710.0,
+            "text": " So I hope you understood this transformation"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 710.0,
+            "end": 712.0,
+            "text": " And then what I did"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 712.0,
+            "end": 714.0,
+            "text": " In the last video"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 714.0,
+            "end": 716.0,
+            "text": " I plotted the old data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 716.0,
+            "end": 718.0,
+            "text": " Before scaling and after scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 718.0,
+            "end": 720.0,
+            "text": " Scatter plot again"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 720.0,
+            "end": 722.0,
+            "text": " And you can see"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 722.0,
+            "end": 724.0,
+            "text": " There is no difference"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 724.0,
+            "end": 726.0,
+            "text": " This scatter plot is exactly the same"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 726.0,
+            "end": 728.0,
+            "text": " Scatter plot"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 728.0,
+            "end": 730.0,
+            "text": " You will notice here"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 730.0,
+            "end": 732.0,
+            "text": " That your scale"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 732.0,
+            "end": 734.0,
+            "text": " You are compressing the data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 734.0,
+            "end": 736.0,
+            "text": " Inside a unit rectangle"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 736.0,
+            "end": 738.0,
+            "text": " Here you can see"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 738.0,
+            "end": 740.0,
+            "text": " Retaining the original shape of the data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 740.0,
+            "end": 742.0,
+            "text": " You are in a unit rectangle"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 742.0,
+            "end": 744.0,
+            "text": " Because it is 2D"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 744.0,
+            "end": 746.0,
+            "text": " You are squishing it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 746.0,
+            "end": 748.0,
+            "text": " There is no other change"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 748.0,
+            "end": 750.0,
+            "text": " The representation of the data is almost the same"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 750.0,
+            "end": 752.0,
+            "text": " If you notice"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 752.0,
+            "end": 754.0,
+            "text": " It's almost same"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 754.0,
+            "end": 756.0,
+            "text": " I can't see any difference"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 756.0,
+            "end": 758.0,
+            "text": " Maybe in some distributions"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 758.0,
+            "end": 760.0,
+            "text": " If it is not that normal"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 760.0,
+            "end": 762.0,
+            "text": " Then there can be some changes"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 762.0,
+            "end": 764.0,
+            "text": " Here I will recommend you"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 764.0,
+            "end": 766.0,
+            "text": " Generate some different distributions"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 766.0,
+            "end": 768.0,
+            "text": " And try scaling on it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 768.0,
+            "end": 770.0,
+            "text": " Then your observation will build"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 770.0,
+            "end": 772.0,
+            "text": " But mostly"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 772.0,
+            "end": 774.0,
+            "text": " The form of the data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 774.0,
+            "end": 776.0,
+            "text": " Can be retained by min and max scaler"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 776.0,
+            "end": 778.0,
+            "text": " After that we did one more thing"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 778.0,
+            "end": 780.0,
+            "text": " I showed you"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 780.0,
+            "end": 782.0,
+            "text": " That before scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 782.0,
+            "end": 784.0,
+            "text": " I plotted both the quantities"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 784.0,
+            "end": 786.0,
+            "text": " You can see here"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 786.0,
+            "end": 788.0,
+            "text": " Malic acid was less"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 788.0,
+            "end": 790.0,
+            "text": " From 0 to 6"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 790.0,
+            "end": 792.0,
+            "text": " And alcohol"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 792.0,
+            "end": 794.0,
+            "text": " Was in 10 to 16 range"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 794.0,
+            "end": 796.0,
+            "text": " And this benefit of scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 796.0,
+            "end": 798.0,
+            "text": " Min and max scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 798.0,
+            "end": 800.0,
+            "text": " Both are in the same range"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 800.0,
+            "end": 802.0,
+            "text": " Between 0 to 1"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 802.0,
+            "end": 804.0,
+            "text": " You can notice here"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 804.0,
+            "end": 806.0,
+            "text": " It's going negative"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 806.0,
+            "end": 808.0,
+            "text": " Because we are plotting KDE plot"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 808.0,
+            "end": 810.0,
+            "text": " KDE plot takes inference"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 810.0,
+            "end": 812.0,
+            "text": " Inference is"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 812.0,
+            "end": 814.0,
+            "text": " In the statistics"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 814.0,
+            "end": 816.0,
+            "text": " You don't have to be worried about that"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 816.0,
+            "end": 818.0,
+            "text": " Just think that you brought both the quantities"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 818.0,
+            "end": 820.0,
+            "text": " Between 0 and 1"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 820.0,
+            "end": 822.0,
+            "text": " And because of that both are working on the same scale"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 822.0,
+            "end": 824.0,
+            "text": " Which is actually good"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 824.0,
+            "end": 826.0,
+            "text": " So"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 826.0,
+            "end": 828.0,
+            "text": " In the last step"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 828.0,
+            "end": 830.0,
+            "text": " I showed you the distributions individually"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 830.0,
+            "end": 832.0,
+            "text": " This is the distribution of alcohol"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 832.0,
+            "end": 834.0,
+            "text": " Before scaling and after scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 834.0,
+            "end": 836.0,
+            "text": " I don't see any change"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 836.0,
+            "end": 838.0,
+            "text": " Apart from the scale"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 838.0,
+            "end": 840.0,
+            "text": " Same with malic acid"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 840.0,
+            "end": 842.0,
+            "text": " I don't see any change in distribution"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 842.0,
+            "end": 844.0,
+            "text": " Apart from the fact"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 844.0,
+            "end": 846.0,
+            "text": " That scales have changed"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 846.0,
+            "end": 848.0,
+            "text": " Distribution shape is exactly the same"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 848.0,
+            "end": 850.0,
+            "text": " But here"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 850.0,
+            "end": 852.0,
+            "text": " Distribution shape can change"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 852.0,
+            "end": 854.0,
+            "text": " You have to keep this in mind"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 854.0,
+            "end": 856.0,
+            "text": " Some distributions can change"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 856.0,
+            "end": 858.0,
+            "text": " It's not at all necessary that shape will be maintained"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 858.0,
+            "end": 860.0,
+            "text": " So"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 860.0,
+            "end": 862.0,
+            "text": " This is the thing"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 862.0,
+            "end": 864.0,
+            "text": " Here in outlier there is a problem"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 864.0,
+            "end": 866.0,
+            "text": " In outlier"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 866.0,
+            "end": 868.0,
+            "text": " Since you are squishing in the range of 0 to 1"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 868.0,
+            "end": 870.0,
+            "text": " So the impact of outlier"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 870.0,
+            "end": 872.0,
+            "text": " Is squished"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 872.0,
+            "end": 874.0,
+            "text": " So that is a bad thing"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 874.0,
+            "end": 876.0,
+            "text": " Otherwise for other things"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 876.0,
+            "end": 878.0,
+            "text": " Min and max scaling is all fine"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 878.0,
+            "end": 880.0,
+            "text": " Now what I will do"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 880.0,
+            "end": 882.0,
+            "text": " I will quickly show you"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 882.0,
+            "end": 884.0,
+            "text": " T more normalization techniques"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 884.0,
+            "end": 886.0,
+            "text": " We are not doing a deep discussion in these"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 886.0,
+            "end": 888.0,
+            "text": " I will just tell you the formula"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 888.0,
+            "end": 890.0,
+            "text": " And I will tell you the use case"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 890.0,
+            "end": 892.0,
+            "text": " Where you can use these normalization techniques"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 892.0,
+            "end": 894.0,
+            "text": " And that's it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 894.0,
+            "end": 896.0,
+            "text": " Rest you can try it yourself"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 896.0,
+            "end": 898.0,
+            "text": " You will get classes in scikit learn"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 898.0,
+            "end": 900.0,
+            "text": " So"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 900.0,
+            "end": 902.0,
+            "text": " One more technique is"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 902.0,
+            "end": 904.0,
+            "text": " Mean normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 904.0,
+            "end": 906.0,
+            "text": " What happens in mean normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 906.0,
+            "end": 908.0,
+            "text": " If you have a numerical quantity"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 908.0,
+            "end": 910.0,
+            "text": " Which has numbers"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 910.0,
+            "end": 912.0,
+            "text": " And if you want to"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 912.0,
+            "end": 914.0,
+            "text": " Normalize it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 914.0,
+            "end": 916.0,
+            "text": " Using mean normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 916.0,
+            "end": 918.0,
+            "text": " So the formula here is"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 918.0,
+            "end": 920.0,
+            "text": " Xi dash"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 920.0,
+            "end": 922.0,
+            "text": " Is equal to"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 922.0,
+            "end": 924.0,
+            "text": " Xi minus"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 924.0,
+            "end": 926.0,
+            "text": " X mean"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 926.0,
+            "end": 928.0,
+            "text": " Divided by"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 928.0,
+            "end": 930.0,
+            "text": " X max"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 930.0,
+            "end": 932.0,
+            "text": " Minus x min"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 932.0,
+            "end": 934.0,
+            "text": " So here"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 934.0,
+            "end": 936.0,
+            "text": " You are doing mean centering"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 936.0,
+            "end": 938.0,
+            "text": " Like you do in standardization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 938.0,
+            "end": 940.0,
+            "text": " You are doing mean centering"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 940.0,
+            "end": 942.0,
+            "text": " Means"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 942.0,
+            "end": 944.0,
+            "text": " Wherever your data is"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 944.0,
+            "end": 946.0,
+            "text": " If it is at this place"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 946.0,
+            "end": 948.0,
+            "text": " You are bringing it here"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 948.0,
+            "end": 950.0,
+            "text": " You are doing this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 950.0,
+            "end": 952.0,
+            "text": " You are bringing it over here"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 952.0,
+            "end": 954.0,
+            "text": " So this is the step"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 954.0,
+            "end": 956.0,
+            "text": " And then you are scaling it in this range"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 956.0,
+            "end": 958.0,
+            "text": " This range"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 958.0,
+            "end": 960.0,
+            "text": " And this will give you values in the range of minus 1 to 1"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 960.0,
+            "end": 962.0,
+            "text": " You can try"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 962.0,
+            "end": 964.0,
+            "text": " If your"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 964.0,
+            "end": 966.0,
+            "text": " Value is less than mean"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 966.0,
+            "end": 968.0,
+            "text": " If the value is"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 968.0,
+            "end": 970.0,
+            "text": " Less than mean"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 970.0,
+            "end": 972.0,
+            "text": " You will get negative number"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 972.0,
+            "end": 974.0,
+            "text": " If the value is more than mean"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 974.0,
+            "end": 976.0,
+            "text": " You will get positive number"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 976.0,
+            "end": 978.0,
+            "text": " That's it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 978.0,
+            "end": 980.0,
+            "text": " This is used very rarely"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 980.0,
+            "end": 982.0,
+            "text": " In fact in scikit learn"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 982.0,
+            "end": 984.0,
+            "text": " There is no class for this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 984.0,
+            "end": 986.0,
+            "text": " You will have to write code yourself"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 986.0,
+            "end": 988.0,
+            "text": " There is no support in scikit learn"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 988.0,
+            "end": 990.0,
+            "text": " You use it very rarely"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 990.0,
+            "end": 992.0,
+            "text": " And it is said"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 992.0,
+            "end": 994.0,
+            "text": " In those algorithms"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 994.0,
+            "end": 996.0,
+            "text": " Where you need centered data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 996.0,
+            "end": 998.0,
+            "text": " Centered data is needed"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 998.0,
+            "end": 1000.0,
+            "text": " But then generally"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1000.0,
+            "end": 1002.0,
+            "text": " People use standardization instead of this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1002.0,
+            "end": 1004.0,
+            "text": " So this is used"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1004.0,
+            "end": 1006.0,
+            "text": " Very rarely"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1006.0,
+            "end": 1008.0,
+            "text": " But since I had to tell you"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1008.0,
+            "end": 1010.0,
+            "text": " So this was mean normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1010.0,
+            "end": 1012.0,
+            "text": " Let's discuss one more variant"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1012.0,
+            "end": 1014.0,
+            "text": " Max absolute scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1014.0,
+            "end": 1016.0,
+            "text": " This is a little interesting"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1016.0,
+            "end": 1018.0,
+            "text": " If you have a distribution here"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1018.0,
+            "end": 1020.0,
+            "text": " Let's say weight"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1020.0,
+            "end": 1022.0,
+            "text": " Numbers are like this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1022.0,
+            "end": 1024.0,
+            "text": " And you have to scale it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1024.0,
+            "end": 1026.0,
+            "text": " So its formula is"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1026.0,
+            "end": 1028.0,
+            "text": " Xi dash is equal to"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1028.0,
+            "end": 1030.0,
+            "text": " Xi divided by"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1030.0,
+            "end": 1032.0,
+            "text": " Absolute value of"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1032.0,
+            "end": 1034.0,
+            "text": " X max"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1034.0,
+            "end": 1036.0,
+            "text": " This is"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1036.0,
+            "end": 1038.0,
+            "text": " Mean"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1038.0,
+            "end": 1040.0,
+            "text": " I am sorry max absolute"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1040.0,
+            "end": 1042.0,
+            "text": " Scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1042.0,
+            "end": 1044.0,
+            "text": " Original value"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1044.0,
+            "end": 1046.0,
+            "text": " You are dividing it by this value"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1046.0,
+            "end": 1048.0,
+            "text": " That's it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1048.0,
+            "end": 1050.0,
+            "text": " And there is a class for this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1050.0,
+            "end": 1052.0,
+            "text": " In scikit learn"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1052.0,
+            "end": 1054.0,
+            "text": " Max abs"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1054.0,
+            "end": 1056.0,
+            "text": " Scalar"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1056.0,
+            "end": 1058.0,
+            "text": " Which you directly utilize in scikit learn"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1058.0,
+            "end": 1060.0,
+            "text": " Where is it used"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1060.0,
+            "end": 1062.0,
+            "text": " It is said"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1062.0,
+            "end": 1064.0,
+            "text": " It is useful"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1064.0,
+            "end": 1066.0,
+            "text": " Where you have sparse"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1066.0,
+            "end": 1068.0,
+            "text": " Data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1068.0,
+            "end": 1070.0,
+            "text": " Sparse data means"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1070.0,
+            "end": 1072.0,
+            "text": " Data which has a lot of zeros"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1072.0,
+            "end": 1074.0,
+            "text": " If you have such data where there are a lot of zeros"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1074.0,
+            "end": 1076.0,
+            "text": " Then you can use"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1076.0,
+            "end": 1078.0,
+            "text": " Max absolute scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1078.0,
+            "end": 1080.0,
+            "text": " And"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1080.0,
+            "end": 1082.0,
+            "text": " Apart from that it is not used much"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1082.0,
+            "end": 1084.0,
+            "text": " Personally I have never used it much"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1084.0,
+            "end": 1086.0,
+            "text": " But"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1086.0,
+            "end": 1088.0,
+            "text": " Where ever I have read it was written"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1088.0,
+            "end": 1090.0,
+            "text": " If there are more zeros"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1090.0,
+            "end": 1092.0,
+            "text": " If you are dealing with sparse matrix"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1092.0,
+            "end": 1094.0,
+            "text": " Basically if there are a lot of zeros in your input matrix"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1094.0,
+            "end": 1096.0,
+            "text": " Then you should go for max absolute"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1096.0,
+            "end": 1098.0,
+            "text": " Scaling, I have not used it much"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1098.0,
+            "end": 1100.0,
+            "text": " What I have used is"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1100.0,
+            "end": 1102.0,
+            "text": " Robust scaling, the next one"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1102.0,
+            "end": 1104.0,
+            "text": " This one is very interesting"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1104.0,
+            "end": 1106.0,
+            "text": " It is useful many times"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1106.0,
+            "end": 1108.0,
+            "text": " First of all I will tell you what is robust scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1108.0,
+            "end": 1110.0,
+            "text": " Again you have any distribution"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1110.0,
+            "end": 1112.0,
+            "text": " Numerical"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1112.0,
+            "end": 1114.0,
+            "text": " If you want to scale it with robust scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1114.0,
+            "end": 1116.0,
+            "text": " Then"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1116.0,
+            "end": 1118.0,
+            "text": " In this case"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1118.0,
+            "end": 1120.0,
+            "text": " The formula of xi dash is"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1120.0,
+            "end": 1122.0,
+            "text": " xi minus"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1122.0,
+            "end": 1124.0,
+            "text": " x median"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1124.0,
+            "end": 1126.0,
+            "text": " Divided by"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1126.0,
+            "end": 1128.0,
+            "text": " Iqr"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1128.0,
+            "end": 1130.0,
+            "text": " What is Iqr, interquartile range"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1130.0,
+            "end": 1132.0,
+            "text": " You can write it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1132.0,
+            "end": 1134.0,
+            "text": " 25th percentile value"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1134.0,
+            "end": 1136.0,
+            "text": " Minus"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1136.0,
+            "end": 1138.0,
+            "text": " 25th percentile value"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1138.0,
+            "end": 1140.0,
+            "text": " This is Iqr"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1140.0,
+            "end": 1142.0,
+            "text": " So this is your"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1142.0,
+            "end": 1144.0,
+            "text": " Robust scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1144.0,
+            "end": 1146.0,
+            "text": " You will get direct class of this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1146.0,
+            "end": 1148.0,
+            "text": " In sklearn"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1148.0,
+            "end": 1150.0,
+            "text": " This is called robust scalar class"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1150.0,
+            "end": 1152.0,
+            "text": " You will get all this in sklearn pre processing module"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1152.0,
+            "end": 1154.0,
+            "text": " And"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1154.0,
+            "end": 1156.0,
+            "text": " The biggest feature of this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1156.0,
+            "end": 1158.0,
+            "text": " Is that it is robust"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1158.0,
+            "end": 1160.0,
+            "text": " First"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1160.0,
+            "end": 1162.0,
+            "text": " To"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1162.0,
+            "end": 1164.0,
+            "text": " Outliers"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1164.0,
+            "end": 1166.0,
+            "text": " If your data has outliers"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1166.0,
+            "end": 1168.0,
+            "text": " Then you should try this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1168.0,
+            "end": 1170.0,
+            "text": " Scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1170.0,
+            "end": 1172.0,
+            "text": " I am not saying that it will perform best"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1172.0,
+            "end": 1174.0,
+            "text": " But it generally performs well"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1174.0,
+            "end": 1176.0,
+            "text": " If your data has got a lot of outliers"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1176.0,
+            "end": 1178.0,
+            "text": " So"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1178.0,
+            "end": 1180.0,
+            "text": " You can try this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1180.0,
+            "end": 1182.0,
+            "text": " If your data has outliers"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1182.0,
+            "end": 1184.0,
+            "text": " Try this once"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1184.0,
+            "end": 1186.0,
+            "text": " See this is all about experimentation"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1186.0,
+            "end": 1188.0,
+            "text": " These are basically tools"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1188.0,
+            "end": 1190.0,
+            "text": " You can't tell from the beginning"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1190.0,
+            "end": 1192.0,
+            "text": " Which will perform better"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1192.0,
+            "end": 1194.0,
+            "text": " There is a set of problems"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1194.0,
+            "end": 1196.0,
+            "text": " On which one performs well"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1196.0,
+            "end": 1198.0,
+            "text": " And other one performs less"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1198.0,
+            "end": 1200.0,
+            "text": " But you have a tabular data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1200.0,
+            "end": 1202.0,
+            "text": " You can't tell that min max will perform well"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1202.0,
+            "end": 1204.0,
+            "text": " Or max absolute will perform well"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1204.0,
+            "end": 1206.0,
+            "text": " You have to do all this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1206.0,
+            "end": 1208.0,
+            "text": " Machine learning is all about performing experimentation"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1208.0,
+            "end": 1210.0,
+            "text": " The more you perform experimentation"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1210.0,
+            "end": 1212.0,
+            "text": " The more you get knowledge"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1212.0,
+            "end": 1214.0,
+            "text": " About the field"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1214.0,
+            "end": 1216.0,
+            "text": " The last thing that I will discuss before closing the video"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1216.0,
+            "end": 1218.0,
+            "text": " Is normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1218.0,
+            "end": 1220.0,
+            "text": " Versus standardization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1220.0,
+            "end": 1222.0,
+            "text": " This is very confusing for many people"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1222.0,
+            "end": 1224.0,
+            "text": " So I will give you some"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1224.0,
+            "end": 1226.0,
+            "text": " Personal practical tips"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1226.0,
+            "end": 1228.0,
+            "text": " When you should use it"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1228.0,
+            "end": 1230.0,
+            "text": " I always say that"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1230.0,
+            "end": 1232.0,
+            "text": " You should"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1232.0,
+            "end": 1234.0,
+            "text": " Understand first"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1234.0,
+            "end": 1236.0,
+            "text": " What kind of algorithm you are working with"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1236.0,
+            "end": 1238.0,
+            "text": " What kind of data you are working with"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1238.0,
+            "end": 1240.0,
+            "text": " And the first question you should ask"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1240.0,
+            "end": 1242.0,
+            "text": " Is"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1242.0,
+            "end": 1244.0,
+            "text": " Feature"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1244.0,
+            "end": 1246.0,
+            "text": " Scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1248.0,
+            "end": 1250.0,
+            "text": " Required"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1250.0,
+            "end": 1252.0,
+            "text": " You should answer this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1252.0,
+            "end": 1254.0,
+            "text": " You don't have to do it unnecessarily"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1254.0,
+            "end": 1256.0,
+            "text": " If you are working with decision trees"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1256.0,
+            "end": 1258.0,
+            "text": " Then you don't have to do feature scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1258.0,
+            "end": 1260.0,
+            "text": " The first question should be clear"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1260.0,
+            "end": 1262.0,
+            "text": " Do I want to do feature scaling or not"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1262.0,
+            "end": 1264.0,
+            "text": " And you will understand this knowledge"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1264.0,
+            "end": 1266.0,
+            "text": " When you will study"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1266.0,
+            "end": 1268.0,
+            "text": " All the algorithms"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1268.0,
+            "end": 1270.0,
+            "text": " You should know the internal working"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1270.0,
+            "end": 1272.0,
+            "text": " To understand this"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1272.0,
+            "end": 1274.0,
+            "text": " Do I need scaling or not"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1274.0,
+            "end": 1276.0,
+            "text": " This is the first point"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1276.0,
+            "end": 1278.0,
+            "text": " Second point"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1278.0,
+            "end": 1280.0,
+            "text": " If you are sure that you want to do scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1280.0,
+            "end": 1282.0,
+            "text": " Then do you want to do standardization or normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1282.0,
+            "end": 1284.0,
+            "text": " Here I will tell you a practical tip"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1284.0,
+            "end": 1286.0,
+            "text": " Most of the problems"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1286.0,
+            "end": 1288.0,
+            "text": " Will be solved"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1288.0,
+            "end": 1290.0,
+            "text": " Using standardization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1290.0,
+            "end": 1292.0,
+            "text": " Mostly you get better results"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1292.0,
+            "end": 1294.0,
+            "text": " In standardization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1294.0,
+            "end": 1296.0,
+            "text": " That is why standard scaler class is used the most"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1296.0,
+            "end": 1298.0,
+            "text": " Trust me"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1298.0,
+            "end": 1300.0,
+            "text": " Where is normalization used"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1300.0,
+            "end": 1302.0,
+            "text": " If you talk about min max"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1304.0,
+            "end": 1306.0,
+            "text": " Min max scaler is used the most"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1306.0,
+            "end": 1308.0,
+            "text": " When you already know"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1308.0,
+            "end": 1310.0,
+            "text": " Minimum and maximum value of given quantity"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1310.0,
+            "end": 1312.0,
+            "text": " Like I will tell you"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1312.0,
+            "end": 1314.0,
+            "text": " An example"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1314.0,
+            "end": 1316.0,
+            "text": " Image processing"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1316.0,
+            "end": 1318.0,
+            "text": " When I was working on CNN"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1318.0,
+            "end": 1320.0,
+            "text": " Convolutional neural network"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1320.0,
+            "end": 1322.0,
+            "text": " We used to run algorithms on images"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1322.0,
+            "end": 1324.0,
+            "text": " And in images"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1324.0,
+            "end": 1326.0,
+            "text": " There were color channels"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1326.0,
+            "end": 1328.0,
+            "text": " And every color channel value"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1328.0,
+            "end": 1330.0,
+            "text": " Was minimum 0 and maximum 255"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1330.0,
+            "end": 1332.0,
+            "text": " And guess what"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1332.0,
+            "end": 1334.0,
+            "text": " When you will work on CNN"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1334.0,
+            "end": 1336.0,
+            "text": " You will realize"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1336.0,
+            "end": 1338.0,
+            "text": " Everyone uses min max scaler"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1338.0,
+            "end": 1340.0,
+            "text": " To do scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1340.0,
+            "end": 1342.0,
+            "text": " So one very good tip is"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1342.0,
+            "end": 1344.0,
+            "text": " If you already know"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1344.0,
+            "end": 1346.0,
+            "text": " That your numerical quantity value"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1346.0,
+            "end": 1348.0,
+            "text": " Will be in this box"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1348.0,
+            "end": 1350.0,
+            "text": " This is the minimum and this is the maximum"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1350.0,
+            "end": 1352.0,
+            "text": " Use min max scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1352.0,
+            "end": 1354.0,
+            "text": " When you don't have any idea"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1354.0,
+            "end": 1356.0,
+            "text": " When you know outliers"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1356.0,
+            "end": 1358.0,
+            "text": " Use robust scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1358.0,
+            "end": 1360.0,
+            "text": " When you know sparse matrix"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1360.0,
+            "end": 1362.0,
+            "text": " Use max absolute scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1362.0,
+            "end": 1364.0,
+            "text": " These are some general tips"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1364.0,
+            "end": 1366.0,
+            "text": " But if you are a beginner"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1366.0,
+            "end": 1368.0,
+            "text": " And you don't have any idea"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1368.0,
+            "end": 1370.0,
+            "text": " Then use all of them"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1370.0,
+            "end": 1372.0,
+            "text": " It will take some time"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1372.0,
+            "end": 1374.0,
+            "text": " Your machine will calculate"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1374.0,
+            "end": 1376.0,
+            "text": " Your understanding will develop"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1376.0,
+            "end": 1378.0,
+            "text": " That I had this data and this algorithm"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1378.0,
+            "end": 1380.0,
+            "text": " This scaling worked the best"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1380.0,
+            "end": 1382.0,
+            "text": " And that knowledge will stick in your mind"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1382.0,
+            "end": 1384.0,
+            "text": " And will help you in future"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1384.0,
+            "end": 1386.0,
+            "text": " When you will work on real world data"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1386.0,
+            "end": 1388.0,
+            "text": " In some company"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1388.0,
+            "end": 1390.0,
+            "text": " So this was the discussion"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1390.0,
+            "end": 1392.0,
+            "text": " About normalization"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1392.0,
+            "end": 1394.0,
+            "text": " I hope you understood"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1394.0,
+            "end": 1396.0,
+            "text": " We are studying this much in feature scaling"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1396.0,
+            "end": 1398.0,
+            "text": " And now we are gradually moving forward"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1398.0,
+            "end": 1400.0,
+            "text": " To other feature transformation"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1400.0,
+            "end": 1402.0,
+            "text": " Techniques and after that"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1402.0,
+            "end": 1404.0,
+            "text": " We will move on to other feature engineering"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1404.0,
+            "end": 1406.0,
+            "text": " Techniques so I hope"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1406.0,
+            "end": 1408.0,
+            "text": " You like the video"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1408.0,
+            "end": 1410.0,
+            "text": " If so guys please consider subscribing"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1410.0,
+            "end": 1412.0,
+            "text": " Thank you for watching"
+        },
+        {
+            "number": "7",
+            "title": "mp3",
+            "start": 1412.0,
+            "end": 1414.0,
+            "text": " Bye"
+        }
+    ],
+    "text": " Hello guys, welcome to my youtube channel In this video we are going to discuss about another feature scaling technique called normalization So in last video we saw standardization and we also discussed why feature scaling is important And now in today's video we will see second technique which is called normalization and we will also discuss about its types and through a code example we will make whatever we have studied concrete So let's start this video So let's first go through the formal definition of normalization It is written here Normalization is a technique often applied as a part of data preparation for machine learning The goal of normalization is to change the values of numeric columns in the dataset to use a common scale without distorting differences in the ranges of values or losing information So in simple terms, if you are working with a dataset Let's say you are working with height and weight in your input column and you have to predict Let's say that person will buy sports equipment or not You have some such dataset Now what is the weight of weights? Weight is a numerical quantity which has two things in any numerical quantity One is magnitude and the other is units So weight will also have a magnitude and a unit Unit can be anything like grams, kilograms, pounds So in machine learning literature it is said that if you are dealing with numerical quantities So it's always a good idea to eliminate units Because if you work with units then it's a problem So it's better to bring things on a common scale and then apply machine learning algorithm on it You will always get better results And that is the whole idea behind normalization To eliminate the unit just keep the magnitude that too on a common scale I hope you are understanding this Now comes the question what are the types of normalization So if you talk in terms of normal machine learning Like the way you do day to day machine learning So the most famous technique is Min-Max scaling Min-Max scaling In fact sometimes people casually call it normalization Means if you are being told to do normalization Then you have to understand that Min-Max scaling is being told But apart from this there are many other scaling techniques There are many normalization techniques One is mean normalization Mean normalization Which we will study And the other is Max absolute scaling And the other is robust scaling We will cover these four in this video Apart from this there are many other techniques If you go to the documentation of scikit learn You will find many other transformations Which you can read But we will focus on these four techniques And we will focus on Min-Max scaling Because if you are doing normalization Then you will do 90% of Min-Max scaling So let's start with Min-Max scaling Let's take its intuition When it is useful, what is the formula We will see all this Let's say you have a numerical column in your dataset And here the weights are in kgs So 130, 67, 81, 61, 32, 54 Let's say you have 100 weights Now if someone tells you that you have to normalize it Or in simpler terms That you have to apply Min-Max scaling Then it is very simple You just have to apply a formula on every number On every number of this distribution You apply a simple formula That the transformed value will be equal to Here we represent it with dash The transformed value will be Original value minus the minimum value of the distribution Divided by maximum value minus minimum value This is the formula So basically you have to know two things From this 100 numbers What is the minimum value You can find it out For example, here it is 32 And the maximum value is 130 Now what you have to do Let's say you have to convert 130 So how will it be 130 minus minimum 32 Divided by 130 minus 32 One came Let's say you have to do this So it will be 67 minus 32 Divided by 130 minus 32 So that is how you do Min-Max scaling It is a simple formula You just have to do this Now if you notice a few observations You will understand after seeing That when you apply this transformation The new distribution you will get The scaled distribution you will get Its range will be between 0 to 1 You will not be able to go out of it Because think about it When will Xi be the smallest In case of Xmin In case of Xmin, Xi dash will be 0 And when will it be the biggest Here Xmax will be And in case of Xmax, this and this will cancel out And it will be 1 So basically for maximum value of Xi It is 1 and for minimum value of Xi It is 0 That is why whenever you apply Min-Max scaling The output you will get The distribution you will get It will be scaled between 0 to 1 Always That is the bottom line If you want to see its geometrical intuition What is happening exactly I can show you that It is a very simple formula Assume you have two quantities Weight and height Initially your data is looking like this Height is in cm And weight is in kg So here is W Here is H And your data is like this All your customers Or whatever Is like this Now when you apply Min-Max scaling On this The transformation that happens I hope you are understanding Here nothing is coming on 0 You are not talking about mean You are just taking this whole thing And this whole thing Between 0 to 1 Squish it So on the scale of weight Here is 1 And on the scale of height Here is 1 So whatever is the distribution of your data Whatever it is You are taking this whole thing And putting it in this box So geometrical intuition is this Of Min-Max scaling That you are Putting this thing In unit rectangle or square If this was 3D data If this was 3D data Then you are actually In unit cube Squishing the whole data If this was in more dimension Then you are squishing the whole data In unit hyper cube If it is small Then you are expanding Which is very less Mostly you squish it Compress it So that In unit hyper cube The whole structure fits That is the geometrical intuition behind Normalization Now We will do one thing We have an actual Wine data Which i downloaded from Kaggle I don't remember where i downloaded You will get all this in my github repo There we will Apply normalization And see How the whole thing is working So if i go to My browser I have already created a notebook I will just go through the code I have imported libraries This is my wine data.csv There were many columns in this I am taking 3 columns And their name is class label alcohol Malic acid So these are input and output Alcohol Is looking bigger In comparison to malic acid And after that What we did We Just one second After that I just Want to show you If you plot dist plot at this point Pdf plot of alcohol Column So this is a bimodal distribution Which is Looking like normal And this is malic acid distribution This is it And I plotted a scatter plot 2D scatter plot Where on x axis is alcohol On y axis is malic acid And my class labels Are 3 different classes So you can see them in 3 different colors Here I just wanted to show you That this is our data Now we are starting from here First of all you have to remember That you do scaling of any kind You have to first do a train test split So I did the same here I did train test split And after doing train test split these are my shapes Of x train and x test After that I did I imported minmax scalar class from scikit learn I imported minmax scalar class And I made an object of it I fit it on training data I told you in last video That after doing train test split You will do it on training data But you will do transform on training and test That is how you do it So you don't have to forget this And then I Transformed both train data and test data Whatever I learned Now what I learned in this step when I fit it Minimum value and maximum value I just took out 2 things Of my distribution Of both distributions And after that you might know When you use scikit learn classes It converts your data frame Into numpy array So to handle that problem I converted that numpy array Into data frame And here I have described the old data So you can see In old data Minimum value was 11 Maximum value was 14.8 Malic acid was 0.9 and 5.6 Now obviously when you Do minmax scaling You know that both quantities Minimum value will be 0 And maximum value will be 1 You can see that in data Alcohol's minimum value is 0 Alcohol's value is 0 And malic acid's value is 0 And both maximum value Is also 1 Mean and standard deviation Will behave differently We can't guarantee that We can only guarantee min and max So I hope you understood this transformation And then what I did In the last video I plotted the old data Before scaling and after scaling Scatter plot again And you can see There is no difference This scatter plot is exactly the same Scatter plot You will notice here That your scale You are compressing the data Inside a unit rectangle Here you can see Retaining the original shape of the data You are in a unit rectangle Because it is 2D You are squishing it There is no other change The representation of the data is almost the same If you notice It's almost same I can't see any difference Maybe in some distributions If it is not that normal Then there can be some changes Here I will recommend you Generate some different distributions And try scaling on it Then your observation will build But mostly The form of the data Can be retained by min and max scaler After that we did one more thing I showed you That before scaling I plotted both the quantities You can see here Malic acid was less From 0 to 6 And alcohol Was in 10 to 16 range And this benefit of scaling Min and max scaling Both are in the same range Between 0 to 1 You can notice here It's going negative Because we are plotting KDE plot KDE plot takes inference Inference is In the statistics You don't have to be worried about that Just think that you brought both the quantities Between 0 and 1 And because of that both are working on the same scale Which is actually good So In the last step I showed you the distributions individually This is the distribution of alcohol Before scaling and after scaling I don't see any change Apart from the scale Same with malic acid I don't see any change in distribution Apart from the fact That scales have changed Distribution shape is exactly the same But here Distribution shape can change You have to keep this in mind Some distributions can change It's not at all necessary that shape will be maintained So This is the thing Here in outlier there is a problem In outlier Since you are squishing in the range of 0 to 1 So the impact of outlier Is squished So that is a bad thing Otherwise for other things Min and max scaling is all fine Now what I will do I will quickly show you T more normalization techniques We are not doing a deep discussion in these I will just tell you the formula And I will tell you the use case Where you can use these normalization techniques And that's it Rest you can try it yourself You will get classes in scikit learn So One more technique is Mean normalization What happens in mean normalization If you have a numerical quantity Which has numbers And if you want to Normalize it Using mean normalization So the formula here is Xi dash Is equal to Xi minus X mean Divided by X max Minus x min So here You are doing mean centering Like you do in standardization You are doing mean centering Means Wherever your data is If it is at this place You are bringing it here You are doing this You are bringing it over here So this is the step And then you are scaling it in this range This range And this will give you values in the range of minus 1 to 1 You can try If your Value is less than mean If the value is Less than mean You will get negative number If the value is more than mean You will get positive number That's it This is used very rarely In fact in scikit learn There is no class for this You will have to write code yourself There is no support in scikit learn You use it very rarely And it is said In those algorithms Where you need centered data Centered data is needed But then generally People use standardization instead of this So this is used Very rarely But since I had to tell you So this was mean normalization Let's discuss one more variant Max absolute scaling This is a little interesting If you have a distribution here Let's say weight Numbers are like this And you have to scale it So its formula is Xi dash is equal to Xi divided by Absolute value of X max This is Mean I am sorry max absolute Scaling Original value You are dividing it by this value That's it And there is a class for this In scikit learn Max abs Scalar Which you directly utilize in scikit learn Where is it used It is said It is useful Where you have sparse Data Sparse data means Data which has a lot of zeros If you have such data where there are a lot of zeros Then you can use Max absolute scaling And Apart from that it is not used much Personally I have never used it much But Where ever I have read it was written If there are more zeros If you are dealing with sparse matrix Basically if there are a lot of zeros in your input matrix Then you should go for max absolute Scaling, I have not used it much What I have used is Robust scaling, the next one This one is very interesting It is useful many times First of all I will tell you what is robust scaling Again you have any distribution Numerical If you want to scale it with robust scaling Then In this case The formula of xi dash is xi minus x median Divided by Iqr What is Iqr, interquartile range You can write it 25th percentile value Minus 25th percentile value This is Iqr So this is your Robust scaling You will get direct class of this In sklearn This is called robust scalar class You will get all this in sklearn pre processing module And The biggest feature of this Is that it is robust First To Outliers If your data has outliers Then you should try this Scaling I am not saying that it will perform best But it generally performs well If your data has got a lot of outliers So You can try this If your data has outliers Try this once See this is all about experimentation These are basically tools You can't tell from the beginning Which will perform better There is a set of problems On which one performs well And other one performs less But you have a tabular data You can't tell that min max will perform well Or max absolute will perform well You have to do all this Machine learning is all about performing experimentation The more you perform experimentation The more you get knowledge About the field The last thing that I will discuss before closing the video Is normalization Versus standardization This is very confusing for many people So I will give you some Personal practical tips When you should use it I always say that You should Understand first What kind of algorithm you are working with What kind of data you are working with And the first question you should ask Is Feature Scaling Required You should answer this You don't have to do it unnecessarily If you are working with decision trees Then you don't have to do feature scaling The first question should be clear Do I want to do feature scaling or not And you will understand this knowledge When you will study All the algorithms You should know the internal working To understand this Do I need scaling or not This is the first point Second point If you are sure that you want to do scaling Then do you want to do standardization or normalization Here I will tell you a practical tip Most of the problems Will be solved Using standardization Mostly you get better results In standardization That is why standard scaler class is used the most Trust me Where is normalization used If you talk about min max Min max scaler is used the most When you already know Minimum and maximum value of given quantity Like I will tell you An example Image processing When I was working on CNN Convolutional neural network We used to run algorithms on images And in images There were color channels And every color channel value Was minimum 0 and maximum 255 And guess what When you will work on CNN You will realize Everyone uses min max scaler To do scaling So one very good tip is If you already know That your numerical quantity value Will be in this box This is the minimum and this is the maximum Use min max scaling When you don't have any idea When you know outliers Use robust scaling When you know sparse matrix Use max absolute scaling These are some general tips But if you are a beginner And you don't have any idea Then use all of them It will take some time Your machine will calculate Your understanding will develop That I had this data and this algorithm This scaling worked the best And that knowledge will stick in your mind And will help you in future When you will work on real world data In some company So this was the discussion About normalization I hope you understood We are studying this much in feature scaling And now we are gradually moving forward To other feature transformation Techniques and after that We will move on to other feature engineering Techniques so I hope You like the video If so guys please consider subscribing Thank you for watching Bye"
+}

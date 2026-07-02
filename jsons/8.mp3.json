@@ -1,0 +1,3288 @@
+{
+    "chunks": [
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 0.0,
+            "end": 3.0,
+            "text": " Hello guys, welcome to my youtube channel"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 3.0,
+            "end": 6.0,
+            "text": " In this video we are going to start a new topic"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 6.0,
+            "end": 9.0,
+            "text": " We will learn how to encode categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 9.0,
+            "end": 14.0,
+            "text": " So we were doing feature engineering and we saw different things"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 14.0,
+            "end": 17.0,
+            "text": " We were focusing on feature transformation"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 17.0,
+            "end": 21.0,
+            "text": " We did feature scaling and now we will do a very important thing"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 21.0,
+            "end": 25.0,
+            "text": " Which you have to do in almost every machine learning problem"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 25.0,
+            "end": 28.0,
+            "text": " That is how to encode categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 28.0,
+            "end": 32.0,
+            "text": " So I will divide this entire content into two videos"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 32.0,
+            "end": 35.0,
+            "text": " Let's see what we are going to do in this video"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 35.0,
+            "end": 38.0,
+            "text": " So just to give you some perspective"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 38.0,
+            "end": 44.0,
+            "text": " Currently we are focusing on feature engineering"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 44.0,
+            "end": 49.0,
+            "text": " And there are different sub types of feature engineering"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 49.0,
+            "end": 57.0,
+            "text": " And the most important one is feature transformation"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 57.0,
+            "end": 63.0,
+            "text": " And in feature transformation you do many things"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 63.0,
+            "end": 66.0,
+            "text": " Like feature scaling which we have already done"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 66.0,
+            "end": 79.0,
+            "text": " And the second one that we are going to do today is encoding categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 79.0,
+            "end": 82.0,
+            "text": " So we are going to focus on this part"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 82.0,
+            "end": 84.0,
+            "text": " And trust me guys it's extremely important"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 84.0,
+            "end": 89.0,
+            "text": " So let's first understand what is this whole thing"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 89.0,
+            "end": 92.0,
+            "text": " So if you already know about data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 92.0,
+            "end": 94.0,
+            "text": " We have already discussed"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 94.0,
+            "end": 97.0,
+            "text": " Data is majorly divided into two types"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 97.0,
+            "end": 102.0,
+            "text": " One is numerical data and second is categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 102.0,
+            "end": 105.0,
+            "text": " So numerical data is something like basically numbers"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 105.0,
+            "end": 109.0,
+            "text": " Age, weight, height these are all numerical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 109.0,
+            "end": 113.0,
+            "text": " Categorical data is where there are categories"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 113.0,
+            "end": 119.0,
+            "text": " Like gender, nationality, school branch, college branch"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 119.0,
+            "end": 122.0,
+            "text": " These are all categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 122.0,
+            "end": 127.0,
+            "text": " Now there are two types in categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 127.0,
+            "end": 129.0,
+            "text": " There are two categories"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 129.0,
+            "end": 134.0,
+            "text": " One is nominal categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 134.0,
+            "end": 139.0,
+            "text": " And one is ordinal categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 139.0,
+            "end": 142.0,
+            "text": " So what is nominal data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 142.0,
+            "end": 148.0,
+            "text": " Where there is no relationship or order between categories"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 148.0,
+            "end": 150.0,
+            "text": " I will give you one example"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 150.0,
+            "end": 155.0,
+            "text": " A good example of nominal data is your state"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 155.0,
+            "end": 159.0,
+            "text": " It could be anything"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 159.0,
+            "end": 162.0,
+            "text": " It could be West Bengal, Karnataka, Maharashtra"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 162.0,
+            "end": 164.0,
+            "text": " Now there is no order"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 164.0,
+            "end": 168.0,
+            "text": " You cannot say that Maharashtra's value is greater than West Bengal or Karnataka"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 168.0,
+            "end": 171.0,
+            "text": " Each one of them is equal"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 171.0,
+            "end": 173.0,
+            "text": " So this kind of data is nominal data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 173.0,
+            "end": 176.0,
+            "text": " One more example could be your engineering branch"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 176.0,
+            "end": 181.0,
+            "text": " You cannot say that one branch's value is greater than another"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 181.0,
+            "end": 185.0,
+            "text": " So this kind of data is known as nominal data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 185.0,
+            "end": 189.0,
+            "text": " Ordinal data is categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 189.0,
+            "end": 193.0,
+            "text": " Where there is a relationship or order between categories"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 193.0,
+            "end": 195.0,
+            "text": " I will give you one example"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 195.0,
+            "end": 200.0,
+            "text": " Like your marks in high school"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 200.0,
+            "end": 204.0,
+            "text": " Distinction, first class, second class, third class"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 204.0,
+            "end": 207.0,
+            "text": " Now you know that the person who has distinction"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 207.0,
+            "end": 212.0,
+            "text": " That category is better than first class"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 212.0,
+            "end": 214.0,
+            "text": " First class is better than second class"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 214.0,
+            "end": 218.0,
+            "text": " Similarly you can say that if you are giving a review"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 218.0,
+            "end": 220.0,
+            "text": " Then you are giving excellent in review"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 220.0,
+            "end": 224.0,
+            "text": " Or you are giving good or bad"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 224.0,
+            "end": 227.0,
+            "text": " So excellent is higher than good"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 227.0,
+            "end": 229.0,
+            "text": " And good is higher than bad"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 229.0,
+            "end": 234.0,
+            "text": " So this intelligence or ordering in data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 234.0,
+            "end": 237.0,
+            "text": " You will get it in ordinal"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 237.0,
+            "end": 241.0,
+            "text": " So now let's talk about how to encode categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 241.0,
+            "end": 245.0,
+            "text": " The problem is that your categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 245.0,
+            "end": 247.0,
+            "text": " Mostly stays in the form of strings"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 247.0,
+            "end": 251.0,
+            "text": " And machine learning algorithms expect numbers"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 251.0,
+            "end": 254.0,
+            "text": " So as a machine learning engineer, as a data scientist"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 254.0,
+            "end": 257.0,
+            "text": " It's your duty to convert those categories into numbers"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 257.0,
+            "end": 260.0,
+            "text": " Now there are many ways to convert into numbers"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 260.0,
+            "end": 263.0,
+            "text": " There are many encoding techniques"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 263.0,
+            "end": 266.0,
+            "text": " But we will study two most popular techniques"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 266.0,
+            "end": 271.0,
+            "text": " One technique is called ordinal encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 271.0,
+            "end": 274.0,
+            "text": " Which we are going to study in today's video"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 274.0,
+            "end": 277.0,
+            "text": " And ordinal encoding is understood by the name"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 277.0,
+            "end": 280.0,
+            "text": " What kind of categorical data will be used"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 280.0,
+            "end": 282.0,
+            "text": " On ordinal data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 282.0,
+            "end": 287.0,
+            "text": " And the second one is called one-hot encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 287.0,
+            "end": 292.0,
+            "text": " And this is applied on nominal data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 292.0,
+            "end": 297.0,
+            "text": " So today's video will be all about ordinal encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 297.0,
+            "end": 301.0,
+            "text": " Which means we will focus on ordinal categorical variables"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 301.0,
+            "end": 306.0,
+            "text": " And tomorrow's video will be focused on nominal data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 306.0,
+            "end": 310.0,
+            "text": " And we will focus on this technique called one-hot encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 310.0,
+            "end": 313.0,
+            "text": " One more thing, we will learn one more thing today"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 313.0,
+            "end": 315.0,
+            "text": " Which is called label encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 315.0,
+            "end": 317.0,
+            "text": " We are going to learn this today"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 317.0,
+            "end": 322.0,
+            "text": " This thing is actually quite similar to ordinal encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 322.0,
+            "end": 324.0,
+            "text": " It's very similar, there is just a small difference"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 324.0,
+            "end": 326.0,
+            "text": " And that you have to tell"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 326.0,
+            "end": 329.0,
+            "text": " So let's quickly discuss what is label encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 329.0,
+            "end": 334.0,
+            "text": " So you should know one thing about ordinal encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 335.0,
+            "end": 339.0,
+            "text": " If you have any data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 339.0,
+            "end": 343.0,
+            "text": " So you have input columns in data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 343.0,
+            "end": 345.0,
+            "text": " And you have a y output column"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 345.0,
+            "end": 348.0,
+            "text": " So whenever you have an input column"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 348.0,
+            "end": 350.0,
+            "text": " You collectively call it x"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 350.0,
+            "end": 354.0,
+            "text": " So whenever you have any column in x"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 354.0,
+            "end": 356.0,
+            "text": " Which has ordinal categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 356.0,
+            "end": 360.0,
+            "text": " So you will apply ordinal encoder there"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 361.0,
+            "end": 368.0,
+            "text": " But if your target variable y is categorical"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 368.0,
+            "end": 372.0,
+            "text": " Like it happens in classification problem"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 372.0,
+            "end": 377.0,
+            "text": " So in classification problem, your output variable y is categorical"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 377.0,
+            "end": 380.0,
+            "text": " You can take anything, email spam classifier"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 380.0,
+            "end": 382.0,
+            "text": " Or customer churn"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 382.0,
+            "end": 384.0,
+            "text": " You can take any example"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 384.0,
+            "end": 386.0,
+            "text": " Whether it will rain today or not"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 386.0,
+            "end": 387.0,
+            "text": " Whether there will be placement or not"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 387.0,
+            "end": 389.0,
+            "text": " If you are solving any such problem"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 389.0,
+            "end": 392.0,
+            "text": " So the output there is going to be categorical"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 392.0,
+            "end": 396.0,
+            "text": " So you don't use ordinal encoding here"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 396.0,
+            "end": 399.0,
+            "text": " There is a different class in scikit-learn"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 399.0,
+            "end": 401.0,
+            "text": " Which is called label encoder"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 401.0,
+            "end": 406.0,
+            "text": " It does the same work as ordinal encoder"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 406.0,
+            "end": 412.0,
+            "text": " But this thing is specially designed for output labels"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 412.0,
+            "end": 414.0,
+            "text": " That's why its name is also label encoder"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 414.0,
+            "end": 416.0,
+            "text": " And the work of ordinal encoder is"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 416.0,
+            "end": 419.0,
+            "text": " If there are columns in input data x"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 419.0,
+            "end": 423.0,
+            "text": " Which you can encode to number"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 423.0,
+            "end": 425.0,
+            "text": " There you use ordinal encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 425.0,
+            "end": 427.0,
+            "text": " This is the major difference"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 427.0,
+            "end": 430.0,
+            "text": " Now if you talk about how ordinal encoding works"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 430.0,
+            "end": 432.0,
+            "text": " So we will see that quickly"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 432.0,
+            "end": 435.0,
+            "text": " Assume that there is a column in your data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 435.0,
+            "end": 438.0,
+            "text": " And that column is called education"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 438.0,
+            "end": 445.0,
+            "text": " And in education, the values you have are like this"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 445.0,
+            "end": 450.0,
+            "text": " High school, undergraduate, post graduate"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " And there are many values like this"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 452.0,
+            "end": 459.0,
+            "text": " Now what you have to do is"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 459.0,
+            "end": 462.0,
+            "text": " Transform this column into numerical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 462.0,
+            "end": 465.0,
+            "text": " Now first of all you will see that"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 465.0,
+            "end": 467.0,
+            "text": " This is categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 467.0,
+            "end": 468.0,
+            "text": " Clearly we can understand"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 468.0,
+            "end": 470.0,
+            "text": " But is it ordinal or nominal"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 470.0,
+            "end": 472.0,
+            "text": " If it was nominal"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 473.0,
+            "end": 476.0,
+            "text": " Then you would have used one hot encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 476.0,
+            "end": 479.0,
+            "text": " But you can see that"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 479.0,
+            "end": 483.0,
+            "text": " Obviously post graduation is greater than under graduation"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 483.0,
+            "end": 486.0,
+            "text": " And under graduation is greater than high school"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 486.0,
+            "end": 488.0,
+            "text": " So this is ordinal data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 488.0,
+            "end": 489.0,
+            "text": " There is an ordering"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 489.0,
+            "end": 491.0,
+            "text": " So now you don't have to do anything"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 491.0,
+            "end": 492.0,
+            "text": " You just have to specify that"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 492.0,
+            "end": 494.0,
+            "text": " Give the most value to PG"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 494.0,
+            "end": 498.0,
+            "text": " Give less value to undergraduate"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 498.0,
+            "end": 500.0,
+            "text": " And give the least value to high school"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 500.0,
+            "end": 502.0,
+            "text": " You just have to tell this"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 502.0,
+            "end": 505.0,
+            "text": " And automatically your ordinal encoding class"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 505.0,
+            "end": 508.0,
+            "text": " Of scikit learn will do this internally"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 508.0,
+            "end": 510.0,
+            "text": " You can do this yourself"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 510.0,
+            "end": 514.0,
+            "text": " It's just that this class works very well with the flow of scikit learn"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 514.0,
+            "end": 516.0,
+            "text": " So here will come 0"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 516.0,
+            "end": 517.0,
+            "text": " Here will come 1"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 517.0,
+            "end": 518.0,
+            "text": " Here will come 2"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 518.0,
+            "end": 523.0,
+            "text": " 2, 1, 0 and 2"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 523.0,
+            "end": 526.0,
+            "text": " And this is your column transform"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 526.0,
+            "end": 528.0,
+            "text": " And that's it"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 528.0,
+            "end": 529.0,
+            "text": " There is nothing special here"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 529.0,
+            "end": 531.0,
+            "text": " Just understand this concept"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 531.0,
+            "end": 535.0,
+            "text": " Ordinal encoding class works on ordinal categorical data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 535.0,
+            "end": 537.0,
+            "text": " And you have to tell"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 537.0,
+            "end": 539.0,
+            "text": " What is the order"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 539.0,
+            "end": 540.0,
+            "text": " Obviously it can't understand itself"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 540.0,
+            "end": 541.0,
+            "text": " How will it understand"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 541.0,
+            "end": 542.0,
+            "text": " It doesn't understand data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 542.0,
+            "end": 543.0,
+            "text": " You tell"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 543.0,
+            "end": 545.0,
+            "text": " So now what I will do is"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 545.0,
+            "end": 547.0,
+            "text": " I will quickly show you one example"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 547.0,
+            "end": 549.0,
+            "text": " Where I have a data set"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 549.0,
+            "end": 552.0,
+            "text": " There are some ordinal categorical columns"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 552.0,
+            "end": 555.0,
+            "text": " I will run this code for you"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 555.0,
+            "end": 556.0,
+            "text": " It's a very simple code of scikit learn"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 556.0,
+            "end": 559.0,
+            "text": " And I will show you the label encoding there"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 559.0,
+            "end": 562.0,
+            "text": " So I will just switch my window"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 562.0,
+            "end": 564.0,
+            "text": " To this notebook"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 564.0,
+            "end": 566.0,
+            "text": " This is the notebook"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 566.0,
+            "end": 568.0,
+            "text": " So I will quickly run these codes"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 568.0,
+            "end": 570.0,
+            "text": " So I have this data guys"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 570.0,
+            "end": 573.0,
+            "text": " Where I have customer's data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 573.0,
+            "end": 576.0,
+            "text": " Customer's age, gender"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 576.0,
+            "end": 578.0,
+            "text": " And their review"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 578.0,
+            "end": 579.0,
+            "text": " On a particular product"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 579.0,
+            "end": 580.0,
+            "text": " I have their review"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 580.0,
+            "end": 583.0,
+            "text": " I also know how far they have studied"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 583.0,
+            "end": 584.0,
+            "text": " And then"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 584.0,
+            "end": 586.0,
+            "text": " What is this purchased column telling"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 586.0,
+            "end": 588.0,
+            "text": " When they bought a product"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 588.0,
+            "end": 591.0,
+            "text": " So I have recommended them some other products"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 591.0,
+            "end": 595.0,
+            "text": " So did they buy any product from those recommended products"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 595.0,
+            "end": 597.0,
+            "text": " Here yes and no"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 597.0,
+            "end": 600.0,
+            "text": " So if I run it again"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 600.0,
+            "end": 601.0,
+            "text": " So you can see"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 601.0,
+            "end": 603.0,
+            "text": " I have customer's age"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 603.0,
+            "end": 604.0,
+            "text": " 98"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 604.0,
+            "end": 605.0,
+            "text": " Female"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 605.0,
+            "end": 606.0,
+            "text": " Review said good"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 606.0,
+            "end": 608.0,
+            "text": " Education is under graduate"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 608.0,
+            "end": 610.0,
+            "text": " And he bought a recommended product"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 610.0,
+            "end": 612.0,
+            "text": " So I have this data set"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 612.0,
+            "end": 613.0,
+            "text": " Now what I have to do"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 613.0,
+            "end": 615.0,
+            "text": " I can clearly see here"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 615.0,
+            "end": 616.0,
+            "text": " That this is categorical"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 616.0,
+            "end": 618.0,
+            "text": " Gender is a categorical column"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 618.0,
+            "end": 619.0,
+            "text": " Review is a categorical column"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 619.0,
+            "end": 621.0,
+            "text": " Education is also a categorical column"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 621.0,
+            "end": 624.0,
+            "text": " And even my target column"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 624.0,
+            "end": 626.0,
+            "text": " Y is also categorical"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 626.0,
+            "end": 628.0,
+            "text": " Means this is a classification problem"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 628.0,
+            "end": 629.0,
+            "text": " Now what I have to do"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 629.0,
+            "end": 631.0,
+            "text": " Is to transform all these categorical columns"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 631.0,
+            "end": 633.0,
+            "text": " And convert them into numbers"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 633.0,
+            "end": 634.0,
+            "text": " There is only one problem"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 634.0,
+            "end": 635.0,
+            "text": " First of all let's identify"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 635.0,
+            "end": 639.0,
+            "text": " Which column is which kind of categorical variable"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 639.0,
+            "end": 640.0,
+            "text": " If you talk about gender"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 640.0,
+            "end": 642.0,
+            "text": " Gender value will be male or female"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 642.0,
+            "end": 643.0,
+            "text": " Obviously you will check"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 643.0,
+            "end": 644.0,
+            "text": " But it is known from common sense"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 644.0,
+            "end": 646.0,
+            "text": " That it will be male or female"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 646.0,
+            "end": 647.0,
+            "text": " Here you can see"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 647.0,
+            "end": 649.0,
+            "text": " That no order can be there"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 649.0,
+            "end": 651.0,
+            "text": " So this is a nominal categorical variable"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 651.0,
+            "end": 653.0,
+            "text": " We are not talking about age"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 653.0,
+            "end": 654.0,
+            "text": " Because it is a numerical column"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 654.0,
+            "end": 655.0,
+            "text": " If you talk about review"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 655.0,
+            "end": 656.0,
+            "text": " So there are three values here"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 656.0,
+            "end": 658.0,
+            "text": " I know I checked"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 658.0,
+            "end": 660.0,
+            "text": " Good, average and poor"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 660.0,
+            "end": 662.0,
+            "text": " These are three categories"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 662.0,
+            "end": 665.0,
+            "text": " So here this is an ordinal categorical variable"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 665.0,
+            "end": 667.0,
+            "text": " Because there is an order"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 667.0,
+            "end": 668.0,
+            "text": " Same goes with education"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 668.0,
+            "end": 670.0,
+            "text": " UG, PG and here is school education"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 670.0,
+            "end": 673.0,
+            "text": " And purchased yes or no"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 673.0,
+            "end": 676.0,
+            "text": " This is also a nominal categorical variable"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 676.0,
+            "end": 678.0,
+            "text": " Now what I have to do"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 678.0,
+            "end": 682.0,
+            "text": " I have to put one hot encoder on this one"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 682.0,
+            "end": 686.0,
+            "text": " And put ordinal encoder on both of them"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 686.0,
+            "end": 689.0,
+            "text": " And put label encoder on this one"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 689.0,
+            "end": 691.0,
+            "text": " But now the problem is"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 691.0,
+            "end": 693.0,
+            "text": " That we have to teach one hot encoder"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 693.0,
+            "end": 695.0,
+            "text": " And if we had taught"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 695.0,
+            "end": 696.0,
+            "text": " Then it is a very crooked work"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 696.0,
+            "end": 697.0,
+            "text": " Why is it crooked"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 697.0,
+            "end": 698.0,
+            "text": " Because what you have to do"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 698.0,
+            "end": 700.0,
+            "text": " You have to separate this column"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 700.0,
+            "end": 701.0,
+            "text": " Gender"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 701.0,
+            "end": 703.0,
+            "text": " And put one hot encoding on it"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 703.0,
+            "end": 705.0,
+            "text": " These two have to be separated"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 705.0,
+            "end": 706.0,
+            "text": " Review and education"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 706.0,
+            "end": 708.0,
+            "text": " And ordinal encoding on them"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 708.0,
+            "end": 710.0,
+            "text": " And then both have to be joined"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 710.0,
+            "end": 711.0,
+            "text": " It is a very hectic work"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 711.0,
+            "end": 713.0,
+            "text": " To avoid this, in scikit learn"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 713.0,
+            "end": 715.0,
+            "text": " There is a class called column transformer"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 715.0,
+            "end": 717.0,
+            "text": " Which I have not taught you yet"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 717.0,
+            "end": 720.0,
+            "text": " I will tell you column transformer in the next video"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 720.0,
+            "end": 722.0,
+            "text": " And there we will do"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 722.0,
+            "end": 724.0,
+            "text": " That we will have different data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 724.0,
+            "end": 726.0,
+            "text": " And we will create different pipelines"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 726.0,
+            "end": 727.0,
+            "text": " And through column transformer"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 727.0,
+            "end": 729.0,
+            "text": " We will do all this in one step"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 729.0,
+            "end": 730.0,
+            "text": " But it is not possible now"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 730.0,
+            "end": 732.0,
+            "text": " So what I am doing for this video"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 732.0,
+            "end": 735.0,
+            "text": " I will just ignore age and gender"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 735.0,
+            "end": 737.0,
+            "text": " I am ignoring both these columns"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 737.0,
+            "end": 739.0,
+            "text": " I will keep review and education"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 739.0,
+            "end": 741.0,
+            "text": " And I will keep purchased"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 741.0,
+            "end": 743.0,
+            "text": " Now I will show you"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 743.0,
+            "end": 745.0,
+            "text": " Ordinal encoding on review and education"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 745.0,
+            "end": 749.0,
+            "text": " And I will put label encoding on purchased"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 749.0,
+            "end": 751.0,
+            "text": " This is the goal"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 751.0,
+            "end": 753.0,
+            "text": " So I have done the same here"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 753.0,
+            "end": 756.0,
+            "text": " I have simply extracted this"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 756.0,
+            "end": 758.0,
+            "text": " And now this is my data frame"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 758.0,
+            "end": 761.0,
+            "text": " Now we start our work"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 761.0,
+            "end": 764.0,
+            "text": " So first of all what you have to do"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 764.0,
+            "end": 769.0,
+            "text": " Whenever you do any such transformation"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 769.0,
+            "end": 771.0,
+            "text": " I have always told you"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 771.0,
+            "end": 773.0,
+            "text": " The first thing that you do is"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 773.0,
+            "end": 775.0,
+            "text": " You do train test split"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 775.0,
+            "end": 776.0,
+            "text": " You have to do train test split"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 776.0,
+            "end": 779.0,
+            "text": " You learn to transform on train"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 779.0,
+            "end": 782.0,
+            "text": " And apply on both train and test"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 782.0,
+            "end": 784.0,
+            "text": " So I am doing one thing"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 784.0,
+            "end": 789.0,
+            "text": " I am writing sklearn.modelselection"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 789.0,
+            "end": 791.0,
+            "text": " Selection"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 791.0,
+            "end": 798.0,
+            "text": " I will import train test split"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 798.0,
+            "end": 801.0,
+            "text": " I am creating all my variables quickly"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 801.0,
+            "end": 804.0,
+            "text": " X test y test"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 804.0,
+            "end": 807.0,
+            "text": " Sorry first it should be y train"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 807.0,
+            "end": 809.0,
+            "text": " And then y test"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 809.0,
+            "end": 814.0,
+            "text": " y test is equal to train test split"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 814.0,
+            "end": 822.0,
+            "text": " Here I am passing my df.ilog"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 822.0,
+            "end": 826.0,
+            "text": " All rows from column 0 to 2"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 826.0,
+            "end": 829.0,
+            "text": " And I am passing my y"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 829.0,
+            "end": 832.0,
+            "text": " df.ilog"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 832.0,
+            "end": 835.0,
+            "text": " All rows last column"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 835.0,
+            "end": 838.0,
+            "text": " Test size I am keeping"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 838.0,
+            "end": 841.0,
+            "text": " To be equal to 0.2"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 841.0,
+            "end": 843.0,
+            "text": " And that's it"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 843.0,
+            "end": 845.0,
+            "text": " This is run"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 845.0,
+            "end": 847.0,
+            "text": " And now I have x train and y train"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 847.0,
+            "end": 850.0,
+            "text": " I will quickly show you how my x train is looking"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 850.0,
+            "end": 852.0,
+            "text": " So this is my x train guys"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 852.0,
+            "end": 854.0,
+            "text": " This is my x train"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 854.0,
+            "end": 857.0,
+            "text": " The first value is good"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 857.0,
+            "end": 859.0,
+            "text": " And undergraduate"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 859.0,
+            "end": 861.0,
+            "text": " Now what we will do"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 861.0,
+            "end": 863.0,
+            "text": " First of all we will"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 863.0,
+            "end": 865.0,
+            "text": " Import ordinal encoder from"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 865.0,
+            "end": 867.0,
+            "text": " Xcode.preprocessing"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 867.0,
+            "end": 869.0,
+            "text": " Import this class"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 869.0,
+            "end": 871.0,
+            "text": " And I will just cut this one"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 871.0,
+            "end": 873.0,
+            "text": " And now what you will do"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 873.0,
+            "end": 879.0,
+            "text": " You will make an object of ordinal encoder class"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 879.0,
+            "end": 883.0,
+            "text": " And while making an object of ordinal encoder class"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 883.0,
+            "end": 885.0,
+            "text": " You pass a parameter"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 885.0,
+            "end": 887.0,
+            "text": " By saying categories"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 887.0,
+            "end": 889.0,
+            "text": " Which is going to be a list"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 889.0,
+            "end": 891.0,
+            "text": " And in this list"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 891.0,
+            "end": 893.0,
+            "text": " You pass a list"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 893.0,
+            "end": 895.0,
+            "text": " How much list you pass"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 895.0,
+            "end": 897.0,
+            "text": " How much categorical data you have to transform"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 897.0,
+            "end": 899.0,
+            "text": " Here are two columns"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 899.0,
+            "end": 901.0,
+            "text": " One is review and one is education"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 901.0,
+            "end": 903.0,
+            "text": " So for both"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 903.0,
+            "end": 905.0,
+            "text": " I am telling the order"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 905.0,
+            "end": 907.0,
+            "text": " Which is to give order to ordinal data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 907.0,
+            "end": 909.0,
+            "text": " I am telling that"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 909.0,
+            "end": 911.0,
+            "text": " In review, the worst is poor"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 911.0,
+            "end": 913.0,
+            "text": " Better than that is average"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 913.0,
+            "end": 915.0,
+            "text": " And best is good"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 915.0,
+            "end": 917.0,
+            "text": " So when you are doing transformation"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 917.0,
+            "end": 919.0,
+            "text": " Just make sure to give good the most value"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 919.0,
+            "end": 921.0,
+            "text": " And give the least value to poor"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 921.0,
+            "end": 923.0,
+            "text": " And similarly I am passing one more list"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 923.0,
+            "end": 925.0,
+            "text": " For education"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 925.0,
+            "end": 927.0,
+            "text": " So I am saying that give least value to school"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 927.0,
+            "end": 929.0,
+            "text": " And give most value to PG"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 929.0,
+            "end": 931.0,
+            "text": " If I would not have given this"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 931.0,
+            "end": 933.0,
+            "text": " If I would not have given this value of categories"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 933.0,
+            "end": 935.0,
+            "text": " Then poor, average and good"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 935.0,
+            "end": 937.0,
+            "text": " Means the review"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 937.0,
+            "end": 939.0,
+            "text": " Would have been decided randomly"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 939.0,
+            "end": 941.0,
+            "text": " It is possible that poor"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 941.0,
+            "end": 943.0,
+            "text": " Would have got a bigger number"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 943.0,
+            "end": 945.0,
+            "text": " And excellent or good"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 945.0,
+            "end": 947.0,
+            "text": " Would have got a lesser number"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 947.0,
+            "end": 949.0,
+            "text": " So this could have been random"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 949.0,
+            "end": 951.0,
+            "text": " But I don't want that"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 951.0,
+            "end": 953.0,
+            "text": " I want to create proper categories"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 953.0,
+            "end": 955.0,
+            "text": " So that is why I have passed this categories"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 955.0,
+            "end": 957.0,
+            "text": " Value"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 957.0,
+            "end": 959.0,
+            "text": " This is optional but generally when you work with ordinal values"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 959.0,
+            "end": 961.0,
+            "text": " Then you do this"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 961.0,
+            "end": 963.0,
+            "text": " So I am running this"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 963.0,
+            "end": 965.0,
+            "text": " Now see again what I was saying"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 965.0,
+            "end": 967.0,
+            "text": " You fit on train"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 967.0,
+            "end": 969.0,
+            "text": " And transform on train and test"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 969.0,
+            "end": 971.0,
+            "text": " So I wrote oe.fit"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 971.0,
+            "end": 973.0,
+            "text": " Like this"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 973.0,
+            "end": 975.0,
+            "text": " And now what I am doing"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 975.0,
+            "end": 977.0,
+            "text": " I am transforming"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 977.0,
+            "end": 979.0,
+            "text": " X test"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 979.0,
+            "end": 981.0,
+            "text": " And X train both"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 983.0,
+            "end": 985.0,
+            "text": " Like this"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 985.0,
+            "end": 987.0,
+            "text": " Done"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 987.0,
+            "end": 989.0,
+            "text": " Both are transformed"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 989.0,
+            "end": 991.0,
+            "text": " And this is our X train"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 991.0,
+            "end": 993.0,
+            "text": " So you can see the first value is 2 and 1"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 993.0,
+            "end": 995.0,
+            "text": " Why is it 2 and 1"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 995.0,
+            "end": 997.0,
+            "text": " Because if you go up"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 997.0,
+            "end": 999.0,
+            "text": " So review was good"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 999.0,
+            "end": 1001.0,
+            "text": " Good got the most value 2"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1001.0,
+            "end": 1003.0,
+            "text": " And here 1 came"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1003.0,
+            "end": 1005.0,
+            "text": " So if you see"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1005.0,
+            "end": 1007.0,
+            "text": " Average"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1007.0,
+            "end": 1009.0,
+            "text": " Average should be 1"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1009.0,
+            "end": 1011.0,
+            "text": " And school should be 0"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1011.0,
+            "end": 1013.0,
+            "text": " So value of second should be 1 and 0"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1013.0,
+            "end": 1015.0,
+            "text": " You can see that"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1015.0,
+            "end": 1017.0,
+            "text": " You can check it by yourself"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1017.0,
+            "end": 1019.0,
+            "text": " What I said is exactly the same"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1019.0,
+            "end": 1021.0,
+            "text": " And that's it"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1021.0,
+            "end": 1023.0,
+            "text": " You just have to do this much in ordinal encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1023.0,
+            "end": 1025.0,
+            "text": " Now we are doing one last thing"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1025.0,
+            "end": 1027.0,
+            "text": " And that is"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1027.0,
+            "end": 1029.0,
+            "text": " You can run this"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1029.0,
+            "end": 1031.0,
+            "text": " You have some attributes"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1031.0,
+            "end": 1033.0,
+            "text": " If you run categories"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1033.0,
+            "end": 1035.0,
+            "text": " You will see these are the categories"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1035.0,
+            "end": 1037.0,
+            "text": " Between two columns"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1037.0,
+            "end": 1039.0,
+            "text": " I will just remove this column"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1039.0,
+            "end": 1041.0,
+            "text": " Now I have to do one last thing"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1041.0,
+            "end": 1043.0,
+            "text": " That is my output column"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1043.0,
+            "end": 1045.0,
+            "text": " Purchased"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1045.0,
+            "end": 1047.0,
+            "text": " I will encode it by label"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1047.0,
+            "end": 1049.0,
+            "text": " So if you go to label encoding class"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1049.0,
+            "end": 1051.0,
+            "text": " People have written explicitly"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1051.0,
+            "end": 1053.0,
+            "text": " Many people do mistake"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1053.0,
+            "end": 1055.0,
+            "text": " Even I used to do"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1055.0,
+            "end": 1057.0,
+            "text": " I used to use label encoder for input columns"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1057.0,
+            "end": 1059.0,
+            "text": " In fact there are some videos on my channel"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1059.0,
+            "end": 1061.0,
+            "text": " But I realized this one year ago"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1061.0,
+            "end": 1063.0,
+            "text": " When I saw their documentation"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1063.0,
+            "end": 1065.0,
+            "text": " After that I don't make this mistake"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1065.0,
+            "end": 1067.0,
+            "text": " That I use label encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1067.0,
+            "end": 1069.0,
+            "text": " Instead of ordinal encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1069.0,
+            "end": 1071.0,
+            "text": " Label encoding is explicitly"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1071.0,
+            "end": 1073.0,
+            "text": " It is said that you have to use it"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1073.0,
+            "end": 1075.0,
+            "text": " When you are working on output column"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1075.0,
+            "end": 1077.0,
+            "text": " See it is written here"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1077.0,
+            "end": 1079.0,
+            "text": " Encode target labels with values between 0 and n classes"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1079.0,
+            "end": 1081.0,
+            "text": " Minus 1"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1081.0,
+            "end": 1083.0,
+            "text": " All classes from 0 to 2"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1083.0,
+            "end": 1085.0,
+            "text": " If there are 3 classes then 0 to 2"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1085.0,
+            "end": 1087.0,
+            "text": " And it is written here"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1087.0,
+            "end": 1089.0,
+            "text": " You can use label encoder"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1089.0,
+            "end": 1091.0,
+            "text": " To encode target values"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1091.0,
+            "end": 1093.0,
+            "text": " That is y and not the input x"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1093.0,
+            "end": 1095.0,
+            "text": " You can't do this"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1095.0,
+            "end": 1097.0,
+            "text": " So I did the same"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1097.0,
+            "end": 1099.0,
+            "text": " I imported label encoder class"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1099.0,
+            "end": 1101.0,
+            "text": " And made its object"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1101.0,
+            "end": 1103.0,
+            "text": " There are no parameters here"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1103.0,
+            "end": 1105.0,
+            "text": " It will randomly decide"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1105.0,
+            "end": 1107.0,
+            "text": " What value will yes get"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1107.0,
+            "end": 1109.0,
+            "text": " What value will no get"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1109.0,
+            "end": 1111.0,
+            "text": " Yes can get 0 and no can get 1"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1111.0,
+            "end": 1113.0,
+            "text": " Here you don't decide the order"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1113.0,
+            "end": 1115.0,
+            "text": " You don't have this option"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1115.0,
+            "end": 1117.0,
+            "text": " I will just run this one"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1117.0,
+            "end": 1119.0,
+            "text": " And then you will first"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1119.0,
+            "end": 1121.0,
+            "text": " Fit on training data"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1121.0,
+            "end": 1123.0,
+            "text": " Like I am doing here"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1123.0,
+            "end": 1125.0,
+            "text": " Here you have these classes"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1125.0,
+            "end": 1127.0,
+            "text": " No is getting 0 and yes is getting 1"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1127.0,
+            "end": 1129.0,
+            "text": " According to order"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1129.0,
+            "end": 1131.0,
+            "text": " And then I transformed both"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1131.0,
+            "end": 1133.0,
+            "text": " Y train and y test"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1133.0,
+            "end": 1135.0,
+            "text": " And here is my y train"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1135.0,
+            "end": 1137.0,
+            "text": " See first one is"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1137.0,
+            "end": 1139.0,
+            "text": " 1 and then 0"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1139.0,
+            "end": 1141.0,
+            "text": " I guess it was 10th"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1141.0,
+            "end": 1143.0,
+            "text": " The first input"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1143.0,
+            "end": 1145.0,
+            "text": " Was row number 10"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1145.0,
+            "end": 1147.0,
+            "text": " So if I run"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1147.0,
+            "end": 1149.0,
+            "text": " Df"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1149.0,
+            "end": 1151.0,
+            "text": " Up to 15"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1151.0,
+            "end": 1153.0,
+            "text": " Then 10 is yes"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1153.0,
+            "end": 1155.0,
+            "text": " So here"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1155.0,
+            "end": 1157.0,
+            "text": " Yes is 1"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1157.0,
+            "end": 1159.0,
+            "text": " 0 is no"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1159.0,
+            "end": 1161.0,
+            "text": " That's it"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1161.0,
+            "end": 1163.0,
+            "text": " That is how you do label encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1163.0,
+            "end": 1165.0,
+            "text": " So this is a very small thing"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1165.0,
+            "end": 1167.0,
+            "text": " But it is very useful"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1167.0,
+            "end": 1169.0,
+            "text": " And you have to use it in almost every project"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1169.0,
+            "end": 1171.0,
+            "text": " That is why"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1171.0,
+            "end": 1173.0,
+            "text": " This video is important"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1173.0,
+            "end": 1175.0,
+            "text": " Watch it once"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1175.0,
+            "end": 1177.0,
+            "text": " And keep in mind"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1177.0,
+            "end": 1179.0,
+            "text": " How to use ordinary encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1179.0,
+            "end": 1181.0,
+            "text": " When to use label encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1181.0,
+            "end": 1183.0,
+            "text": " And now we will cover"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1183.0,
+            "end": 1185.0,
+            "text": " One hot encoding"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1185.0,
+            "end": 1187.0,
+            "text": " Which is extremely popular"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1187.0,
+            "end": 1189.0,
+            "text": " Extremely used"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1189.0,
+            "end": 1191.0,
+            "text": " So yeah that's it for the video guys"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1191.0,
+            "end": 1193.0,
+            "text": " Thanks for watching"
+        },
+        {
+            "number": "8",
+            "title": "mp3",
+            "start": 1193.0,
+            "end": 1195.0,
+            "text": " Bye"
+        }
+    ],
+    "text": " Hello guys, welcome to my youtube channel In this video we are going to start a new topic We will learn how to encode categorical data So we were doing feature engineering and we saw different things We were focusing on feature transformation We did feature scaling and now we will do a very important thing Which you have to do in almost every machine learning problem That is how to encode categorical data So I will divide this entire content into two videos Let's see what we are going to do in this video So just to give you some perspective Currently we are focusing on feature engineering And there are different sub types of feature engineering And the most important one is feature transformation And in feature transformation you do many things Like feature scaling which we have already done And the second one that we are going to do today is encoding categorical data So we are going to focus on this part And trust me guys it's extremely important So let's first understand what is this whole thing So if you already know about data We have already discussed Data is majorly divided into two types One is numerical data and second is categorical data So numerical data is something like basically numbers Age, weight, height these are all numerical data Categorical data is where there are categories Like gender, nationality, school branch, college branch These are all categorical data Now there are two types in categorical data There are two categories One is nominal categorical data And one is ordinal categorical data So what is nominal data Where there is no relationship or order between categories I will give you one example A good example of nominal data is your state It could be anything It could be West Bengal, Karnataka, Maharashtra Now there is no order You cannot say that Maharashtra's value is greater than West Bengal or Karnataka Each one of them is equal So this kind of data is nominal data One more example could be your engineering branch You cannot say that one branch's value is greater than another So this kind of data is known as nominal data Ordinal data is categorical data Where there is a relationship or order between categories I will give you one example Like your marks in high school Distinction, first class, second class, third class Now you know that the person who has distinction That category is better than first class First class is better than second class Similarly you can say that if you are giving a review Then you are giving excellent in review Or you are giving good or bad So excellent is higher than good And good is higher than bad So this intelligence or ordering in data You will get it in ordinal So now let's talk about how to encode categorical data The problem is that your categorical data Mostly stays in the form of strings And machine learning algorithms expect numbers So as a machine learning engineer, as a data scientist It's your duty to convert those categories into numbers Now there are many ways to convert into numbers There are many encoding techniques But we will study two most popular techniques One technique is called ordinal encoding Which we are going to study in today's video And ordinal encoding is understood by the name What kind of categorical data will be used On ordinal data And the second one is called one-hot encoding And this is applied on nominal data So today's video will be all about ordinal encoding Which means we will focus on ordinal categorical variables And tomorrow's video will be focused on nominal data And we will focus on this technique called one-hot encoding One more thing, we will learn one more thing today Which is called label encoding We are going to learn this today This thing is actually quite similar to ordinal encoding It's very similar, there is just a small difference And that you have to tell So let's quickly discuss what is label encoding So you should know one thing about ordinal encoding If you have any data So you have input columns in data And you have a y output column So whenever you have an input column You collectively call it x So whenever you have any column in x Which has ordinal categorical data So you will apply ordinal encoder there But if your target variable y is categorical Like it happens in classification problem So in classification problem, your output variable y is categorical You can take anything, email spam classifier Or customer churn You can take any example Whether it will rain today or not Whether there will be placement or not If you are solving any such problem So the output there is going to be categorical So you don't use ordinal encoding here There is a different class in scikit-learn Which is called label encoder It does the same work as ordinal encoder But this thing is specially designed for output labels That's why its name is also label encoder And the work of ordinal encoder is If there are columns in input data x Which you can encode to number There you use ordinal encoding This is the major difference Now if you talk about how ordinal encoding works So we will see that quickly Assume that there is a column in your data And that column is called education And in education, the values you have are like this High school, undergraduate, post graduate And there are many values like this Now what you have to do is Transform this column into numerical data Now first of all you will see that This is categorical data Clearly we can understand But is it ordinal or nominal If it was nominal Then you would have used one hot encoding But you can see that Obviously post graduation is greater than under graduation And under graduation is greater than high school So this is ordinal data There is an ordering So now you don't have to do anything You just have to specify that Give the most value to PG Give less value to undergraduate And give the least value to high school You just have to tell this And automatically your ordinal encoding class Of scikit learn will do this internally You can do this yourself It's just that this class works very well with the flow of scikit learn So here will come 0 Here will come 1 Here will come 2 2, 1, 0 and 2 And this is your column transform And that's it There is nothing special here Just understand this concept Ordinal encoding class works on ordinal categorical data And you have to tell What is the order Obviously it can't understand itself How will it understand It doesn't understand data You tell So now what I will do is I will quickly show you one example Where I have a data set There are some ordinal categorical columns I will run this code for you It's a very simple code of scikit learn And I will show you the label encoding there So I will just switch my window To this notebook This is the notebook So I will quickly run these codes So I have this data guys Where I have customer's data Customer's age, gender And their review On a particular product I have their review I also know how far they have studied And then What is this purchased column telling When they bought a product So I have recommended them some other products So did they buy any product from those recommended products Here yes and no So if I run it again So you can see I have customer's age 98 Female Review said good Education is under graduate And he bought a recommended product So I have this data set Now what I have to do I can clearly see here That this is categorical Gender is a categorical column Review is a categorical column Education is also a categorical column And even my target column Y is also categorical Means this is a classification problem Now what I have to do Is to transform all these categorical columns And convert them into numbers There is only one problem First of all let's identify Which column is which kind of categorical variable If you talk about gender Gender value will be male or female Obviously you will check But it is known from common sense That it will be male or female Here you can see That no order can be there So this is a nominal categorical variable We are not talking about age Because it is a numerical column If you talk about review So there are three values here I know I checked Good, average and poor These are three categories So here this is an ordinal categorical variable Because there is an order Same goes with education UG, PG and here is school education And purchased yes or no This is also a nominal categorical variable Now what I have to do I have to put one hot encoder on this one And put ordinal encoder on both of them And put label encoder on this one But now the problem is That we have to teach one hot encoder And if we had taught Then it is a very crooked work Why is it crooked Because what you have to do You have to separate this column Gender And put one hot encoding on it These two have to be separated Review and education And ordinal encoding on them And then both have to be joined It is a very hectic work To avoid this, in scikit learn There is a class called column transformer Which I have not taught you yet I will tell you column transformer in the next video And there we will do That we will have different data And we will create different pipelines And through column transformer We will do all this in one step But it is not possible now So what I am doing for this video I will just ignore age and gender I am ignoring both these columns I will keep review and education And I will keep purchased Now I will show you Ordinal encoding on review and education And I will put label encoding on purchased This is the goal So I have done the same here I have simply extracted this And now this is my data frame Now we start our work So first of all what you have to do Whenever you do any such transformation I have always told you The first thing that you do is You do train test split You have to do train test split You learn to transform on train And apply on both train and test So I am doing one thing I am writing sklearn.modelselection Selection I will import train test split I am creating all my variables quickly X test y test Sorry first it should be y train And then y test y test is equal to train test split Here I am passing my df.ilog All rows from column 0 to 2 And I am passing my y df.ilog All rows last column Test size I am keeping To be equal to 0.2 And that's it This is run And now I have x train and y train I will quickly show you how my x train is looking So this is my x train guys This is my x train The first value is good And undergraduate Now what we will do First of all we will Import ordinal encoder from Xcode.preprocessing Import this class And I will just cut this one And now what you will do You will make an object of ordinal encoder class And while making an object of ordinal encoder class You pass a parameter By saying categories Which is going to be a list And in this list You pass a list How much list you pass How much categorical data you have to transform Here are two columns One is review and one is education So for both I am telling the order Which is to give order to ordinal data I am telling that In review, the worst is poor Better than that is average And best is good So when you are doing transformation Just make sure to give good the most value And give the least value to poor And similarly I am passing one more list For education So I am saying that give least value to school And give most value to PG If I would not have given this If I would not have given this value of categories Then poor, average and good Means the review Would have been decided randomly It is possible that poor Would have got a bigger number And excellent or good Would have got a lesser number So this could have been random But I don't want that I want to create proper categories So that is why I have passed this categories Value This is optional but generally when you work with ordinal values Then you do this So I am running this Now see again what I was saying You fit on train And transform on train and test So I wrote oe.fit Like this And now what I am doing I am transforming X test And X train both Like this Done Both are transformed And this is our X train So you can see the first value is 2 and 1 Why is it 2 and 1 Because if you go up So review was good Good got the most value 2 And here 1 came So if you see Average Average should be 1 And school should be 0 So value of second should be 1 and 0 You can see that You can check it by yourself What I said is exactly the same And that's it You just have to do this much in ordinal encoding Now we are doing one last thing And that is You can run this You have some attributes If you run categories You will see these are the categories Between two columns I will just remove this column Now I have to do one last thing That is my output column Purchased I will encode it by label So if you go to label encoding class People have written explicitly Many people do mistake Even I used to do I used to use label encoder for input columns In fact there are some videos on my channel But I realized this one year ago When I saw their documentation After that I don't make this mistake That I use label encoding Instead of ordinal encoding Label encoding is explicitly It is said that you have to use it When you are working on output column See it is written here Encode target labels with values between 0 and n classes Minus 1 All classes from 0 to 2 If there are 3 classes then 0 to 2 And it is written here You can use label encoder To encode target values That is y and not the input x You can't do this So I did the same I imported label encoder class And made its object There are no parameters here It will randomly decide What value will yes get What value will no get Yes can get 0 and no can get 1 Here you don't decide the order You don't have this option I will just run this one And then you will first Fit on training data Like I am doing here Here you have these classes No is getting 0 and yes is getting 1 According to order And then I transformed both Y train and y test And here is my y train See first one is 1 and then 0 I guess it was 10th The first input Was row number 10 So if I run Df Up to 15 Then 10 is yes So here Yes is 1 0 is no That's it That is how you do label encoding So this is a very small thing But it is very useful And you have to use it in almost every project That is why This video is important Watch it once And keep in mind How to use ordinary encoding When to use label encoding And now we will cover One hot encoding Which is extremely popular Extremely used So yeah that's it for the video guys Thanks for watching Bye"
+}

@@ -1,0 +1,5948 @@
+{
+    "chunks": [
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 0.0,
+            "end": 3.0,
+            "text": " Hello guys, welcome to my youtube channel"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 3.0,
+            "end": 6.0,
+            "text": " In today's video we are going to cover a very interesting topic"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 6.0,
+            "end": 9.0,
+            "text": " which is called one hot encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 9.0,
+            "end": 12.0,
+            "text": " So till now we were working on feature engineering"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 12.0,
+            "end": 17.0,
+            "text": " we did feature scaling and after that we started"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 17.0,
+            "end": 19.0,
+            "text": " how to handle categorical data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 19.0,
+            "end": 24.0,
+            "text": " and in categorical data we learned to handle nominal categorical data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 24.0,
+            "end": 28.0,
+            "text": " I am sorry we learned to handle ordinal categorical data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 28.0,
+            "end": 30.0,
+            "text": " using ordinal encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 30.0,
+            "end": 35.0,
+            "text": " Today we will learn how can we handle nominal categorical data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 35.0,
+            "end": 37.0,
+            "text": " using one hot encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 37.0,
+            "end": 39.0,
+            "text": " So let's start this video"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 39.0,
+            "end": 41.0,
+            "text": " So a quick revision"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 41.0,
+            "end": 46.0,
+            "text": " We have to convert categorical data into numerical data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 46.0,
+            "end": 49.0,
+            "text": " whenever you are working in a machine learning project"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 49.0,
+            "end": 52.0,
+            "text": " The reason behind this is that many machine learning algorithms"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 52.0,
+            "end": 54.0,
+            "text": " don't accept strings"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 54.0,
+            "end": 56.0,
+            "text": " You have to provide numbers"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 56.0,
+            "end": 58.0,
+            "text": " and the problem with real world data sets is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 58.0,
+            "end": 61.0,
+            "text": " that all the categorical variables you have"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 61.0,
+            "end": 63.0,
+            "text": " are generally in the form of strings"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 63.0,
+            "end": 66.0,
+            "text": " So it's your responsibility as a data scientist"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 66.0,
+            "end": 69.0,
+            "text": " to bring those categorical variables"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 69.0,
+            "end": 72.0,
+            "text": " that data from string to number"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 72.0,
+            "end": 74.0,
+            "text": " Now I told you in the last video"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 74.0,
+            "end": 78.0,
+            "text": " that categorical data is of two types"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 78.0,
+            "end": 80.0,
+            "text": " one is nominal"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 82.0,
+            "end": 84.0,
+            "text": " and one is ordinal"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 86.0,
+            "end": 88.0,
+            "text": " Ordinal means"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 88.0,
+            "end": 92.0,
+            "text": " there is an intrinsic order in your data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 92.0,
+            "end": 95.0,
+            "text": " good, bad, excellent"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 95.0,
+            "end": 99.0,
+            "text": " This is categorical data but it has an order"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 99.0,
+            "end": 102.0,
+            "text": " Similarly, nominal data does not have an intrinsic order"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 102.0,
+            "end": 104.0,
+            "text": " male, female, both are equal"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 104.0,
+            "end": 106.0,
+            "text": " there is no order"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 106.0,
+            "end": 110.0,
+            "text": " So we learned that if you have ordinal data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 110.0,
+            "end": 114.0,
+            "text": " then you use ordinal encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 114.0,
+            "end": 117.0,
+            "text": " which we covered in the last video"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 117.0,
+            "end": 120.0,
+            "text": " Now we will focus on this video"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 120.0,
+            "end": 122.0,
+            "text": " that if we have nominal data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 122.0,
+            "end": 124.0,
+            "text": " then how do we handle it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 124.0,
+            "end": 128.0,
+            "text": " using a thing called one-hot encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 128.0,
+            "end": 130.0,
+            "text": " which is the main topic of today's video"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 130.0,
+            "end": 132.0,
+            "text": " So what all we will cover"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 132.0,
+            "end": 137.0,
+            "text": " First we will see how exactly one-hot encoding works"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 137.0,
+            "end": 139.0,
+            "text": " Then we will study an interesting thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 139.0,
+            "end": 141.0,
+            "text": " which is called dummy variable trap"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 141.0,
+            "end": 145.0,
+            "text": " After that we will handle another interesting case"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 145.0,
+            "end": 150.0,
+            "text": " that if our data has a lot of categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 150.0,
+            "end": 152.0,
+            "text": " then how to handle it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 152.0,
+            "end": 154.0,
+            "text": " and finally I will show you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 154.0,
+            "end": 157.0,
+            "text": " all this on a data by running a code"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 157.0,
+            "end": 159.0,
+            "text": " So that's the plan for today's video"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 159.0,
+            "end": 162.0,
+            "text": " So let's first discuss that if you have"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 162.0,
+            "end": 167.0,
+            "text": " a data which is nominal"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 167.0,
+            "end": 169.0,
+            "text": " like color here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 169.0,
+            "end": 174.0,
+            "text": " So how do you want to encode it in numbers"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 174.0,
+            "end": 177.0,
+            "text": " So here if you see we have three colors"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 177.0,
+            "end": 180.0,
+            "text": " Yellow, Blue and Red"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 180.0,
+            "end": 182.0,
+            "text": " We have three colors"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 182.0,
+            "end": 185.0,
+            "text": " means we have three categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 185.0,
+            "end": 188.0,
+            "text": " Now one thing is clearly visible"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 188.0,
+            "end": 191.0,
+            "text": " that color is nominal categorical data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 191.0,
+            "end": 193.0,
+            "text": " because there is no intrinsic order in these colors"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 193.0,
+            "end": 195.0,
+            "text": " All are equal"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 195.0,
+            "end": 197.0,
+            "text": " So now if you want to convert them in numbers"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 197.0,
+            "end": 200.0,
+            "text": " then you will not use ordinal encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 200.0,
+            "end": 202.0,
+            "text": " because if you use ordinal encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 202.0,
+            "end": 205.0,
+            "text": " you will give 0 to yellow, 1 to blue and 2 to red"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 205.0,
+            "end": 207.0,
+            "text": " then your machine learning algorithm will think"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 207.0,
+            "end": 209.0,
+            "text": " that red is more important"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 209.0,
+            "end": 211.0,
+            "text": " and rather quantitatively speaking"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 211.0,
+            "end": 213.0,
+            "text": " is bigger than blue"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 213.0,
+            "end": 215.0,
+            "text": " and blue is bigger than yellow"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 215.0,
+            "end": 217.0,
+            "text": " You can't do this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 217.0,
+            "end": 219.0,
+            "text": " So what is the solution for this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 219.0,
+            "end": 222.0,
+            "text": " is that you do encoding like this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 222.0,
+            "end": 224.0,
+            "text": " So what you do is that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 224.0,
+            "end": 226.0,
+            "text": " in this data, all the categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 226.0,
+            "end": 228.0,
+            "text": " like here there are three categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 228.0,
+            "end": 230.0,
+            "text": " for every category you make a column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 230.0,
+            "end": 232.0,
+            "text": " like if you focus here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 232.0,
+            "end": 235.0,
+            "text": " color underscore y is my first column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 235.0,
+            "end": 237.0,
+            "text": " for yellow color"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 237.0,
+            "end": 240.0,
+            "text": " color underscore b is my second column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 240.0,
+            "end": 242.0,
+            "text": " for blue color"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 242.0,
+            "end": 244.0,
+            "text": " and color underscore r is my third column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 244.0,
+            "end": 246.0,
+            "text": " for red column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 246.0,
+            "end": 248.0,
+            "text": " Now we will pick up the first data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 248.0,
+            "end": 250.0,
+            "text": " the first data is yellow"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 250.0,
+            "end": 253.0,
+            "text": " so in yellow column 1 will come"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 253.0,
+            "end": 255.0,
+            "text": " because it is yellow"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 255.0,
+            "end": 257.0,
+            "text": " and in blue column 0 will come"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 257.0,
+            "end": 259.0,
+            "text": " in red column also 0 will come"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 259.0,
+            "end": 261.0,
+            "text": " if you talk about this blue"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 261.0,
+            "end": 263.0,
+            "text": " third one, then yellow will become 0"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 263.0,
+            "end": 265.0,
+            "text": " blue will become 1"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 265.0,
+            "end": 267.0,
+            "text": " red will become 0 again"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 267.0,
+            "end": 269.0,
+            "text": " if you talk about red, then yellow 0"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 269.0,
+            "end": 271.0,
+            "text": " blue 0, red 1"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 271.0,
+            "end": 273.0,
+            "text": " So basically what you did"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 273.0,
+            "end": 276.0,
+            "text": " you converted kind of string into a vector"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 278.0,
+            "end": 280.0,
+            "text": " this vector means yellow"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 281.0,
+            "end": 286.0,
+            "text": " this vector means blue"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 286.0,
+            "end": 291.0,
+            "text": " and this vector means red"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 291.0,
+            "end": 294.0,
+            "text": " and that is how you do one hot encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 294.0,
+            "end": 297.0,
+            "text": " this is how you do one hot encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 297.0,
+            "end": 299.0,
+            "text": " and that's the whole idea"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 299.0,
+            "end": 301.0,
+            "text": " if you ever get any"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 301.0,
+            "end": 303.0,
+            "text": " nominal categorical data in machine learning"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 303.0,
+            "end": 305.0,
+            "text": " you have to do this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 305.0,
+            "end": 307.0,
+            "text": " as it is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 307.0,
+            "end": 309.0,
+            "text": " now you can ask me"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 309.0,
+            "end": 314.0,
+            "text": " what if I have 50 different categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 314.0,
+            "end": 317.0,
+            "text": " I have 50 different categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 317.0,
+            "end": 319.0,
+            "text": " so will I make 50 new columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 319.0,
+            "end": 321.0,
+            "text": " the answer is yes"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 321.0,
+            "end": 325.0,
+            "text": " you can make as many categories as you want"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 325.0,
+            "end": 329.0,
+            "text": " means this vector will add more terms"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 329.0,
+            "end": 331.0,
+            "text": " and that is how you do it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 331.0,
+            "end": 334.0,
+            "text": " I know dimensionality is increasing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 334.0,
+            "end": 337.0,
+            "text": " but this is the only way you can solve this problem"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 337.0,
+            "end": 340.0,
+            "text": " now we will discuss an interesting thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 340.0,
+            "end": 343.0,
+            "text": " which is called dummy variable trap"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 343.0,
+            "end": 346.0,
+            "text": " now what is dummy variable trap"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 346.0,
+            "end": 348.0,
+            "text": " generally what happens is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 348.0,
+            "end": 350.0,
+            "text": " whenever you do one hot encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 350.0,
+            "end": 352.0,
+            "text": " like you did here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 352.0,
+            "end": 354.0,
+            "text": " so after doing one hot encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 354.0,
+            "end": 356.0,
+            "text": " what you have to do is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 356.0,
+            "end": 358.0,
+            "text": " like you had 3 categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 358.0,
+            "end": 360.0,
+            "text": " so you have 3 columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 360.0,
+            "end": 363.0,
+            "text": " you remove one column from those 3"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 363.0,
+            "end": 365.0,
+            "text": " generally that first column is removed"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 365.0,
+            "end": 367.0,
+            "text": " you can remove the second one"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 367.0,
+            "end": 369.0,
+            "text": " or the last one"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 369.0,
+            "end": 371.0,
+            "text": " but you have to remove one column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 371.0,
+            "end": 373.0,
+            "text": " means if you have n categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 373.0,
+            "end": 375.0,
+            "text": " so you will have n columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 375.0,
+            "end": 377.0,
+            "text": " then you will remove one column from that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 377.0,
+            "end": 379.0,
+            "text": " and keep it with you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 379.0,
+            "end": 381.0,
+            "text": " n-1 columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 381.0,
+            "end": 383.0,
+            "text": " that is how you do it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 383.0,
+            "end": 385.0,
+            "text": " now this looks a bit weird"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 385.0,
+            "end": 387.0,
+            "text": " when I read this for the first time"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 387.0,
+            "end": 389.0,
+            "text": " I was wondering why one column is being removed"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 389.0,
+            "end": 391.0,
+            "text": " the answer is there is a concept here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 391.0,
+            "end": 393.0,
+            "text": " which we have not seen yet"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 393.0,
+            "end": 395.0,
+            "text": " this is called multicollinearity"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 397.0,
+            "end": 399.0,
+            "text": " multicollinearity"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 399.0,
+            "end": 401.0,
+            "text": " we have not studied it properly yet"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 401.0,
+            "end": 403.0,
+            "text": " and I have planned to make a video on it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 403.0,
+            "end": 405.0,
+            "text": " but I can give you a rough idea"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 405.0,
+            "end": 407.0,
+            "text": " multicollinearity is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 407.0,
+            "end": 409.0,
+            "text": " that your input columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 409.0,
+            "end": 411.0,
+            "text": " like here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 411.0,
+            "end": 413.0,
+            "text": " color y"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 413.0,
+            "end": 415.0,
+            "text": " color b"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 415.0,
+            "end": 417.0,
+            "text": " and color r"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 417.0,
+            "end": 419.0,
+            "text": " these are your input columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 419.0,
+            "end": 421.0,
+            "text": " in between these"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 421.0,
+            "end": 423.0,
+            "text": " there is a mathematical relationship"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 423.0,
+            "end": 425.0,
+            "text": " if there is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 425.0,
+            "end": 427.0,
+            "text": " then all these are dependent on each other"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 427.0,
+            "end": 429.0,
+            "text": " and it should not be like that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 429.0,
+            "end": 431.0,
+            "text": " in machine learning"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 431.0,
+            "end": 433.0,
+            "text": " your input columns should be"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 433.0,
+            "end": 435.0,
+            "text": " independent from each other"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 435.0,
+            "end": 437.0,
+            "text": " that is why you call it independent columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 437.0,
+            "end": 439.0,
+            "text": " and y as dependent column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 439.0,
+            "end": 441.0,
+            "text": " because it depends on independent columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 441.0,
+            "end": 443.0,
+            "text": " in machine learning it is a general"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 443.0,
+            "end": 445.0,
+            "text": " wisdom"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 445.0,
+            "end": 447.0,
+            "text": " that your columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 447.0,
+            "end": 449.0,
+            "text": " in input should not have"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 449.0,
+            "end": 451.0,
+            "text": " any relationship"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 451.0,
+            "end": 453.0,
+            "text": " but if you notice here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 453.0,
+            "end": 455.0,
+            "text": " you will see a relationship"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 455.0,
+            "end": 457.0,
+            "text": " if you add all these three"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 457.0,
+            "end": 459.0,
+            "text": " in any row"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 459.0,
+            "end": 461.0,
+            "text": " sum is always 1"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 461.0,
+            "end": 463.0,
+            "text": " and this thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 463.0,
+            "end": 465.0,
+            "text": " is very annoying"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 465.0,
+            "end": 467.0,
+            "text": " if you are working on linear models"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 467.0,
+            "end": 469.0,
+            "text": " linear model means"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 469.0,
+            "end": 471.0,
+            "text": " you will read later"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 471.0,
+            "end": 473.0,
+            "text": " linear regression"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 473.0,
+            "end": 475.0,
+            "text": " and logistic regression"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 475.0,
+            "end": 477.0,
+            "text": " when I will make a video on these"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 477.0,
+            "end": 479.0,
+            "text": " I will explain you what is the problem with multicollinearity"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 479.0,
+            "end": 481.0,
+            "text": " I will explain you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 481.0,
+            "end": 483.0,
+            "text": " but for now you just understand"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 483.0,
+            "end": 485.0,
+            "text": " that you cannot let"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 485.0,
+            "end": 487.0,
+            "text": " your input columns to have"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 487.0,
+            "end": 489.0,
+            "text": " a mathematical relationship"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 489.0,
+            "end": 491.0,
+            "text": " there should not be interdependence"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 491.0,
+            "end": 493.0,
+            "text": " so what you do is you remove a whole column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 493.0,
+            "end": 495.0,
+            "text": " if you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 495.0,
+            "end": 497.0,
+            "text": " remove a whole column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 497.0,
+            "end": 499.0,
+            "text": " then you may have a question"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 499.0,
+            "end": 501.0,
+            "text": " how will we represent all the three colors"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 501.0,
+            "end": 503.0,
+            "text": " means if yellow was"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 503.0,
+            "end": 505.0,
+            "text": " 1 0 0"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 505.0,
+            "end": 507.0,
+            "text": " blue was 0 1 0"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 507.0,
+            "end": 509.0,
+            "text": " and red was 0 0 1"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 509.0,
+            "end": 511.0,
+            "text": " now if I"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 511.0,
+            "end": 513.0,
+            "text": " remove this column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 513.0,
+            "end": 515.0,
+            "text": " then how would"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 515.0,
+            "end": 517.0,
+            "text": " I be able to represent these three"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 517.0,
+            "end": 519.0,
+            "text": " categories the answer is very simple"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 519.0,
+            "end": 521.0,
+            "text": " this is clearly understood"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 521.0,
+            "end": 523.0,
+            "text": " now this is blue column and this is red"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 523.0,
+            "end": 525.0,
+            "text": " column so you are able to"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 525.0,
+            "end": 527.0,
+            "text": " represent blue and red"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 527.0,
+            "end": 529.0,
+            "text": " only problem is in yellow"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 529.0,
+            "end": 531.0,
+            "text": " if both are 0"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 531.0,
+            "end": 533.0,
+            "text": " means blue is 0 and r is 0"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 533.0,
+            "end": 535.0,
+            "text": " red is also 0 so it means yellow"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 535.0,
+            "end": 537.0,
+            "text": " so anyways you did not"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 537.0,
+            "end": 539.0,
+            "text": " need that many columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 539.0,
+            "end": 541.0,
+            "text": " so in machine learning whenever you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 541.0,
+            "end": 543.0,
+            "text": " put one hot encoding so if you have"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 543.0,
+            "end": 545.0,
+            "text": " n categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 545.0,
+            "end": 547.0,
+            "text": " so you keep n-1"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 547.0,
+            "end": 549.0,
+            "text": " columns only"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 549.0,
+            "end": 551.0,
+            "text": " by using n-1 columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 551.0,
+            "end": 553.0,
+            "text": " you can easily represent n categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 553.0,
+            "end": 555.0,
+            "text": " if you will not do this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 555.0,
+            "end": 557.0,
+            "text": " then multicollinearity"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 557.0,
+            "end": 559.0,
+            "text": " problem comes"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 559.0,
+            "end": 561.0,
+            "text": " and by the way one more thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 561.0,
+            "end": 563.0,
+            "text": " these columns we call"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 563.0,
+            "end": 565.0,
+            "text": " dummy variable"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 565.0,
+            "end": 567.0,
+            "text": " so by making dummy variable"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 567.0,
+            "end": 569.0,
+            "text": " multicollinearity problem comes"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 569.0,
+            "end": 571.0,
+            "text": " that's why it is called dummy variable trap"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 571.0,
+            "end": 573.0,
+            "text": " so the way to avoid this is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 573.0,
+            "end": 575.0,
+            "text": " you remove the first column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 575.0,
+            "end": 577.0,
+            "text": " this is the concept I wanted to tell you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 577.0,
+            "end": 579.0,
+            "text": " multicollinearity we will study in detail"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 579.0,
+            "end": 581.0,
+            "text": " in one video so don't take much tension"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 581.0,
+            "end": 583.0,
+            "text": " on this point"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 583.0,
+            "end": 585.0,
+            "text": " now one more question"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 585.0,
+            "end": 587.0,
+            "text": " that came in your mind let's focus on that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 587.0,
+            "end": 589.0,
+            "text": " what if I have"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 589.0,
+            "end": 591.0,
+            "text": " let's say"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 591.0,
+            "end": 593.0,
+            "text": " a dataset"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 593.0,
+            "end": 595.0,
+            "text": " this is the dataset"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 595.0,
+            "end": 597.0,
+            "text": " data of cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 597.0,
+            "end": 599.0,
+            "text": " and second hand cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 599.0,
+            "end": 601.0,
+            "text": " and how much it will sell"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 601.0,
+            "end": 603.0,
+            "text": " we have to predict this now here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 603.0,
+            "end": 605.0,
+            "text": " there is a column called brand"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 605.0,
+            "end": 607.0,
+            "text": " now the brand column is obviously"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 607.0,
+            "end": 609.0,
+            "text": " nominal categorical data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 609.0,
+            "end": 611.0,
+            "text": " you can't say like this between brands"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 611.0,
+            "end": 613.0,
+            "text": " one brand is more than another"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 613.0,
+            "end": 615.0,
+            "text": " it happens in real world in machine learning"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 615.0,
+            "end": 617.0,
+            "text": " you can't say like this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 617.0,
+            "end": 619.0,
+            "text": " that is a nominal"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 619.0,
+            "end": 621.0,
+            "text": " categorical data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 621.0,
+            "end": 623.0,
+            "text": " right"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 623.0,
+            "end": 625.0,
+            "text": " now in brand"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 625.0,
+            "end": 627.0,
+            "text": " I will show you the dataset we will work on"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 627.0,
+            "end": 629.0,
+            "text": " there are around 40 different"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 629.0,
+            "end": 631.0,
+            "text": " brands"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 631.0,
+            "end": 633.0,
+            "text": " means there are 40 categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 633.0,
+            "end": 635.0,
+            "text": " this means if I"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 635.0,
+            "end": 637.0,
+            "text": " put one hot encoding on it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 637.0,
+            "end": 639.0,
+            "text": " then every brand"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 639.0,
+            "end": 641.0,
+            "text": " will have one column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 641.0,
+            "end": 643.0,
+            "text": " maruti, suzuki, hyundai"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 643.0,
+            "end": 645.0,
+            "text": " and all the car brands"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 645.0,
+            "end": 647.0,
+            "text": " will have one column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 647.0,
+            "end": 649.0,
+            "text": " so obviously the dimensionality of your data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 649.0,
+            "end": 651.0,
+            "text": " will increase due to number of columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 651.0,
+            "end": 653.0,
+            "text": " and processing will slow"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 653.0,
+            "end": 655.0,
+            "text": " so in this kind of scenario what you should do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 655.0,
+            "end": 657.0,
+            "text": " that your most frequent"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 657.0,
+            "end": 659.0,
+            "text": " categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 659.0,
+            "end": 661.0,
+            "text": " all the most frequent"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 661.0,
+            "end": 663.0,
+            "text": " categories you just"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 663.0,
+            "end": 665.0,
+            "text": " keep them"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 665.0,
+            "end": 667.0,
+            "text": " and all the other categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 667.0,
+            "end": 669.0,
+            "text": " you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 669.0,
+            "end": 671.0,
+            "text": " transform them in a completely new category"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 671.0,
+            "end": 673.0,
+            "text": " let's say others"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 673.0,
+            "end": 675.0,
+            "text": " let's say maruti"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 675.0,
+            "end": 677.0,
+            "text": " suzuki is a very important category"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 677.0,
+            "end": 679.0,
+            "text": " it has a lot of cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 679.0,
+            "end": 681.0,
+            "text": " hyundai has a lot of cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 681.0,
+            "end": 683.0,
+            "text": " but let's say"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 683.0,
+            "end": 685.0,
+            "text": " land rover has very less cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 685.0,
+            "end": 687.0,
+            "text": " right"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 687.0,
+            "end": 689.0,
+            "text": " all the costly brands have very less cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 689.0,
+            "end": 691.0,
+            "text": " so you combine all those costly"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 691.0,
+            "end": 693.0,
+            "text": " brands and create a new category"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 693.0,
+            "end": 695.0,
+            "text": " by saying others"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 695.0,
+            "end": 697.0,
+            "text": " and now you are"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 697.0,
+            "end": 699.0,
+            "text": " working on 10 categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 699.0,
+            "end": 701.0,
+            "text": " instead of 40 categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 701.0,
+            "end": 703.0,
+            "text": " that is how you reduce the dimensionality"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 703.0,
+            "end": 705.0,
+            "text": " of your data set"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 705.0,
+            "end": 707.0,
+            "text": " and your problem gets solved"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 707.0,
+            "end": 709.0,
+            "text": " but obviously the assumption is that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 709.0,
+            "end": 711.0,
+            "text": " some categories are coming more and some are coming less"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 711.0,
+            "end": 713.0,
+            "text": " then you can use this approach"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 713.0,
+            "end": 715.0,
+            "text": " the data set i will show you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 715.0,
+            "end": 717.0,
+            "text": " today, you have to apply this approach"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 717.0,
+            "end": 719.0,
+            "text": " ok"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 719.0,
+            "end": 721.0,
+            "text": " so we have to discuss these three things"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 721.0,
+            "end": 723.0,
+            "text": " in one hot encoding there is nothing much"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 723.0,
+            "end": 725.0,
+            "text": " it is a simple funda and it is done in a simple way"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 725.0,
+            "end": 727.0,
+            "text": " now let's do one thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 727.0,
+            "end": 729.0,
+            "text": " let's take a practical example"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 729.0,
+            "end": 731.0,
+            "text": " on the same data set"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 731.0,
+            "end": 733.0,
+            "text": " i have taken it here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 733.0,
+            "end": 735.0,
+            "text": " i will show you step by step"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 735.0,
+            "end": 737.0,
+            "text": " how one hot encoding is implemented"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 737.0,
+            "end": 739.0,
+            "text": " and at last i will show you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 739.0,
+            "end": 741.0,
+            "text": " how you can"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 741.0,
+            "end": 743.0,
+            "text": " apply"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 743.0,
+            "end": 745.0,
+            "text": " top frequent categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 745.0,
+            "end": 747.0,
+            "text": " logic on brand"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 747.0,
+            "end": 749.0,
+            "text": " so let's start"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 749.0,
+            "end": 751.0,
+            "text": " so first of all i am importing libraries"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 751.0,
+            "end": 753.0,
+            "text": " i have imported the data set"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 753.0,
+            "end": 755.0,
+            "text": " i have brand, how many kilometers"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 755.0,
+            "end": 757.0,
+            "text": " the car has driven"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 757.0,
+            "end": 759.0,
+            "text": " what is the fuel type, here there are four fuel types"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 759.0,
+            "end": 761.0,
+            "text": " if i remember correctly"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 761.0,
+            "end": 763.0,
+            "text": " diesel, petrol, cng"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 763.0,
+            "end": 765.0,
+            "text": " and i don't remember anything else"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 765.0,
+            "end": 767.0,
+            "text": " how many owners"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 767.0,
+            "end": 769.0,
+            "text": " the car has"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 769.0,
+            "end": 771.0,
+            "text": " first owner, second owner, third owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 771.0,
+            "end": 773.0,
+            "text": " test drive car and finally"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 773.0,
+            "end": 775.0,
+            "text": " its selling price"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 775.0,
+            "end": 777.0,
+            "text": " so if i show you quickly"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 777.0,
+            "end": 779.0,
+            "text": " some interesting things"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 779.0,
+            "end": 781.0,
+            "text": " so you will see"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 781.0,
+            "end": 783.0,
+            "text": " first of all"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 783.0,
+            "end": 785.0,
+            "text": " df"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 785.0,
+            "end": 787.0,
+            "text": " brand.valuecounts"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 787.0,
+            "end": 789.0,
+            "text": " you can see"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 789.0,
+            "end": 791.0,
+            "text": " here there are"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 791.0,
+            "end": 793.0,
+            "text": " many brands"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 793.0,
+            "end": 795.0,
+            "text": " i have not counted yet"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 795.0,
+            "end": 797.0,
+            "text": " but you can see"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 797.0,
+            "end": 799.0,
+            "text": " some brands have more cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 799.0,
+            "end": 801.0,
+            "text": " and then there are certain brands"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 801.0,
+            "end": 803.0,
+            "text": " where there are very less cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 803.0,
+            "end": 805.0,
+            "text": " so"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 805.0,
+            "end": 807.0,
+            "text": " you might be understanding this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 807.0,
+            "end": 809.0,
+            "text": " if i count and tell you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 809.0,
+            "end": 811.0,
+            "text": " so we can run here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 811.0,
+            "end": 813.0,
+            "text": " nunique"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 813.0,
+            "end": 815.0,
+            "text": " so we can understand"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 815.0,
+            "end": 817.0,
+            "text": " that we have total 32 different"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 817.0,
+            "end": 819.0,
+            "text": " brands, i said 40 wrong"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 819.0,
+            "end": 821.0,
+            "text": " now let's see"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 821.0,
+            "end": 823.0,
+            "text": " what is the fuel column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 823.0,
+            "end": 825.0,
+            "text": " so if i write here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 825.0,
+            "end": 827.0,
+            "text": " fuel"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 827.0,
+            "end": 829.0,
+            "text": " and"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 829.0,
+            "end": 831.0,
+            "text": " here we will quickly do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 831.0,
+            "end": 833.0,
+            "text": " value counts"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 835.0,
+            "end": 837.0,
+            "text": " so you can see four different"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 837.0,
+            "end": 839.0,
+            "text": " fuel types, diesel, petrol"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 839.0,
+            "end": 841.0,
+            "text": " cng, lpg"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 841.0,
+            "end": 843.0,
+            "text": " now here also there are two categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 843.0,
+            "end": 845.0,
+            "text": " which are very less but"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 845.0,
+            "end": 847.0,
+            "text": " i am not considering that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 847.0,
+            "end": 849.0,
+            "text": " and next is owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 849.0,
+            "end": 851.0,
+            "text": " so if we talk about owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 851.0,
+            "end": 853.0,
+            "text": " so there are five different categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 853.0,
+            "end": 855.0,
+            "text": " first owner, second owner, third owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 855.0,
+            "end": 857.0,
+            "text": " fourth and above owner and"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 857.0,
+            "end": 859.0,
+            "text": " test drive car, five categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 859.0,
+            "end": 861.0,
+            "text": " rest two are numerical columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 861.0,
+            "end": 863.0,
+            "text": " we don't care about these"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 863.0,
+            "end": 865.0,
+            "text": " so now we will do one thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 865.0,
+            "end": 867.0,
+            "text": " first of all"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 867.0,
+            "end": 869.0,
+            "text": " i will show you how you can"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 869.0,
+            "end": 871.0,
+            "text": " implement this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 871.0,
+            "end": 873.0,
+            "text": " using pandas itself"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 873.0,
+            "end": 875.0,
+            "text": " pandas also have a function which you can"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 875.0,
+            "end": 877.0,
+            "text": " use to do one hot encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 877.0,
+            "end": 879.0,
+            "text": " that function name is get dummies"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 879.0,
+            "end": 881.0,
+            "text": " so you don't have to do anything"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 881.0,
+            "end": 883.0,
+            "text": " you just have to write this code"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 883.0,
+            "end": 885.0,
+            "text": " pd.get dummies"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 885.0,
+            "end": 887.0,
+            "text": " pd.get dummies"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 887.0,
+            "end": 889.0,
+            "text": " pd.get dummies"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 889.0,
+            "end": 891.0,
+            "text": " here you have to tell"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 891.0,
+            "end": 893.0,
+            "text": " your data frame name"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 893.0,
+            "end": 895.0,
+            "text": " and list of those columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 895.0,
+            "end": 897.0,
+            "text": " on which you want to"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 897.0,
+            "end": 899.0,
+            "text": " do one hot encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 899.0,
+            "end": 901.0,
+            "text": " so there are three columns here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 901.0,
+            "end": 903.0,
+            "text": " brand, fuel and owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 903.0,
+            "end": 905.0,
+            "text": " but i am not putting it on brand"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 905.0,
+            "end": 907.0,
+            "text": " because if i put it on brand"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 907.0,
+            "end": 909.0,
+            "text": " then it will become too many columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 909.0,
+            "end": 911.0,
+            "text": " i will show you that in last"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 911.0,
+            "end": 913.0,
+            "text": " for now i am assuming that i have only two"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 913.0,
+            "end": 915.0,
+            "text": " categorical columns fuel and owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 915.0,
+            "end": 917.0,
+            "text": " so what i will do is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 917.0,
+            "end": 919.0,
+            "text": " i will just pass"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 919.0,
+            "end": 921.0,
+            "text": " fuel"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 921.0,
+            "end": 923.0,
+            "text": " and owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 923.0,
+            "end": 925.0,
+            "text": " now pay attention guys"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 925.0,
+            "end": 927.0,
+            "text": " the dimensionality of our data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 927.0,
+            "end": 929.0,
+            "text": " that is 5"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 929.0,
+            "end": 931.0,
+            "text": " i have 5 columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 931.0,
+            "end": 933.0,
+            "text": " now what will happen is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 933.0,
+            "end": 935.0,
+            "text": " this fuel column will move"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 935.0,
+            "end": 937.0,
+            "text": " and instead of this 4 columns will come"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 937.0,
+            "end": 939.0,
+            "text": " so 1 out of 5 is 4"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 939.0,
+            "end": 941.0,
+            "text": " and 4 new columns means"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 941.0,
+            "end": 943.0,
+            "text": " 8 columns will be there"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 943.0,
+            "end": 945.0,
+            "text": " then owner will move"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 945.0,
+            "end": 947.0,
+            "text": " so 7 columns will be there and instead of owner 5 columns will be there"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 947.0,
+            "end": 949.0,
+            "text": " so when we will run this operation"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 949.0,
+            "end": 951.0,
+            "text": " so the new data frame which will come"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 951.0,
+            "end": 953.0,
+            "text": " will have 12 columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 953.0,
+            "end": 955.0,
+            "text": " so lets try it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 955.0,
+            "end": 957.0,
+            "text": " so i run it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 957.0,
+            "end": 959.0,
+            "text": " and here you will notice that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 959.0,
+            "end": 961.0,
+            "text": " we have 12 columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 961.0,
+            "end": 963.0,
+            "text": " and now see our data"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 963.0,
+            "end": 965.0,
+            "text": " brand, km driven, selling price"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 965.0,
+            "end": 967.0,
+            "text": " which is our target variable"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 967.0,
+            "end": 969.0,
+            "text": " it came first, after that see here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 969.0,
+            "end": 971.0,
+            "text": " these are my"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 971.0,
+            "end": 973.0,
+            "text": " 4 columns of fuel"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 973.0,
+            "end": 975.0,
+            "text": " there were 4 categories, so cng"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 975.0,
+            "end": 977.0,
+            "text": " came first, see how naming is happening"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 977.0,
+            "end": 979.0,
+            "text": " column name, underscore category name"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 979.0,
+            "end": 981.0,
+            "text": " column name, underscore category name"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 981.0,
+            "end": 983.0,
+            "text": " so these are my 4 columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 983.0,
+            "end": 985.0,
+            "text": " of fuel"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 985.0,
+            "end": 987.0,
+            "text": " and after this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 987.0,
+            "end": 989.0,
+            "text": " my next 5 columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 989.0,
+            "end": 991.0,
+            "text": " are of owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 993.0,
+            "end": 995.0,
+            "text": " and that is how you do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 995.0,
+            "end": 997.0,
+            "text": " one hot encoding using"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 997.0,
+            "end": 999.0,
+            "text": " pandas, you use get dummies"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 999.0,
+            "end": 1001.0,
+            "text": " now here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1001.0,
+            "end": 1003.0,
+            "text": " we have not solved the problem of multicollinearity"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1003.0,
+            "end": 1005.0,
+            "text": " we have not solved the problem of multicollinearity"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1005.0,
+            "end": 1007.0,
+            "text": " you have not removed the first column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1007.0,
+            "end": 1009.0,
+            "text": " if you have to do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1009.0,
+            "end": 1011.0,
+            "text": " so what you will do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1011.0,
+            "end": 1013.0,
+            "text": " you will copy the same code"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1013.0,
+            "end": 1015.0,
+            "text": " see i have written here k-1 encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1015.0,
+            "end": 1017.0,
+            "text": " why k-1"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1017.0,
+            "end": 1019.0,
+            "text": " k categories so k-1 columns will be made"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1019.0,
+            "end": 1021.0,
+            "text": " so here i have one parameter"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1021.0,
+            "end": 1023.0,
+            "text": " drop"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1023.0,
+            "end": 1025.0,
+            "text": " first, we will set it as true"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1025.0,
+            "end": 1027.0,
+            "text": " and as soon as we set it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1027.0,
+            "end": 1029.0,
+            "text": " as true, now"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1029.0,
+            "end": 1031.0,
+            "text": " we will have 10 columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1031.0,
+            "end": 1033.0,
+            "text": " because one category is less than the other"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1033.0,
+            "end": 1035.0,
+            "text": " so if you notice here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1035.0,
+            "end": 1037.0,
+            "text": " so fuel is diesel, lpg"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1037.0,
+            "end": 1039.0,
+            "text": " and petrol, cng is removed"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1039.0,
+            "end": 1041.0,
+            "text": " see here cng is removed"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1041.0,
+            "end": 1043.0,
+            "text": " and similarly"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1043.0,
+            "end": 1045.0,
+            "text": " if you see here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1045.0,
+            "end": 1047.0,
+            "text": " 4th, 2nd, test car"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1047.0,
+            "end": 1049.0,
+            "text": " and 3rd owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1049.0,
+            "end": 1051.0,
+            "text": " i guess your 1st owner is removed"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1051.0,
+            "end": 1053.0,
+            "text": " see 1st owner is removed"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1053.0,
+            "end": 1055.0,
+            "text": " the first column is removed"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1055.0,
+            "end": 1057.0,
+            "text": " see fuel"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1057.0,
+            "end": 1059.0,
+            "text": " cng is removed, 1st column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1059.0,
+            "end": 1061.0,
+            "text": " and 1st owner is removed"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1061.0,
+            "end": 1063.0,
+            "text": " so that is how you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1063.0,
+            "end": 1065.0,
+            "text": " implement one hot encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1065.0,
+            "end": 1067.0,
+            "text": " using pandas"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1067.0,
+            "end": 1069.0,
+            "text": " now there is a problem"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1069.0,
+            "end": 1071.0,
+            "text": " generally while doing data analysis"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1071.0,
+            "end": 1073.0,
+            "text": " you use pandas"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1073.0,
+            "end": 1075.0,
+            "text": " get dummies"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1075.0,
+            "end": 1077.0,
+            "text": " but while doing machine learning"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1077.0,
+            "end": 1079.0,
+            "text": " you don't use pandas"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1079.0,
+            "end": 1081.0,
+            "text": " the reason is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1081.0,
+            "end": 1083.0,
+            "text": " pandas"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1083.0,
+            "end": 1085.0,
+            "text": " don't remember"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1085.0,
+            "end": 1087.0,
+            "text": " which"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1087.0,
+            "end": 1089.0,
+            "text": " column is kept on which position"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1089.0,
+            "end": 1091.0,
+            "text": " basically"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1091.0,
+            "end": 1093.0,
+            "text": " if you do it again, you will get some other result"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1093.0,
+            "end": 1095.0,
+            "text": " so it doesn't remember"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1095.0,
+            "end": 1097.0,
+            "text": " so we can't implement it in machine learning"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1097.0,
+            "end": 1099.0,
+            "text": " so to implement it in machine learning"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1099.0,
+            "end": 1101.0,
+            "text": " what we do is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1101.0,
+            "end": 1103.0,
+            "text": " we use a class of scikit learn"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1103.0,
+            "end": 1105.0,
+            "text": " one hot encoding class"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1105.0,
+            "end": 1107.0,
+            "text": " it remembers everything"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1107.0,
+            "end": 1109.0,
+            "text": " so what i am going to do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1109.0,
+            "end": 1111.0,
+            "text": " i will show you the same thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1111.0,
+            "end": 1113.0,
+            "text": " using scikit learn"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1113.0,
+            "end": 1115.0,
+            "text": " so to do scikit learn, first of all"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1115.0,
+            "end": 1117.0,
+            "text": " we will split our data in train test split"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1117.0,
+            "end": 1119.0,
+            "text": " so i am giving"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1119.0,
+            "end": 1121.0,
+            "text": " 4 columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1121.0,
+            "end": 1123.0,
+            "text": " in input"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1123.0,
+            "end": 1125.0,
+            "text": " and last column, selling price"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1125.0,
+            "end": 1127.0,
+            "text": " i am giving in output"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1127.0,
+            "end": 1129.0,
+            "text": " by the way, whatever i did, these are not permanent changes"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1129.0,
+            "end": 1131.0,
+            "text": " still"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1131.0,
+            "end": 1133.0,
+            "text": " at this point"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1133.0,
+            "end": 1135.0,
+            "text": " if i show you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1135.0,
+            "end": 1137.0,
+            "text": " my data frame looks exactly the same"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1137.0,
+            "end": 1139.0,
+            "text": " as it was seen above"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1139.0,
+            "end": 1141.0,
+            "text": " no changes"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1141.0,
+            "end": 1143.0,
+            "text": " so i gave 0 to 4"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1143.0,
+            "end": 1145.0,
+            "text": " means these many columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1145.0,
+            "end": 1147.0,
+            "text": " in input"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1147.0,
+            "end": 1149.0,
+            "text": " and minus 1 means this column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1149.0,
+            "end": 1151.0,
+            "text": " i gave it in output"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1151.0,
+            "end": 1153.0,
+            "text": " and when i run this code"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1153.0,
+            "end": 1155.0,
+            "text": " so now i have x train"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1155.0,
+            "end": 1157.0,
+            "text": " this is my x train"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1157.0,
+            "end": 1159.0,
+            "text": " this is my x train"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1159.0,
+            "end": 1161.0,
+            "text": " and"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1161.0,
+            "end": 1163.0,
+            "text": " my x test"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1163.0,
+            "end": 1165.0,
+            "text": " is this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1165.0,
+            "end": 1167.0,
+            "text": " you can see i have only input columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1167.0,
+            "end": 1169.0,
+            "text": " now what you have to do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1169.0,
+            "end": 1171.0,
+            "text": " first of all, you have to"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1171.0,
+            "end": 1173.0,
+            "text": " import one hot encoder class from preprocessing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1173.0,
+            "end": 1175.0,
+            "text": " after that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1175.0,
+            "end": 1177.0,
+            "text": " what you do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1177.0,
+            "end": 1179.0,
+            "text": " i am adding some cells"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1179.0,
+            "end": 1181.0,
+            "text": " you make an object"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1181.0,
+            "end": 1183.0,
+            "text": " ohe is equal to"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1183.0,
+            "end": 1185.0,
+            "text": " one hot encoder"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1185.0,
+            "end": 1187.0,
+            "text": " this is your object"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1187.0,
+            "end": 1189.0,
+            "text": " now what you do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1189.0,
+            "end": 1191.0,
+            "text": " here you have to do a little weird thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1191.0,
+            "end": 1193.0,
+            "text": " why?"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1193.0,
+            "end": 1195.0,
+            "text": " because here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1195.0,
+            "end": 1197.0,
+            "text": " you are not going to put one hot encoding on all your columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1197.0,
+            "end": 1199.0,
+            "text": " so"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1199.0,
+            "end": 1201.0,
+            "text": " you will not put it on brand"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1201.0,
+            "end": 1203.0,
+            "text": " you will not put it on kilometer driven"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1203.0,
+            "end": 1205.0,
+            "text": " you are just putting it on fuel and owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1205.0,
+            "end": 1207.0,
+            "text": " so what happens in this column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1207.0,
+            "end": 1209.0,
+            "text": " that you have to"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1209.0,
+            "end": 1211.0,
+            "text": " remove fuel and owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1211.0,
+            "end": 1213.0,
+            "text": " and put one hot encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1213.0,
+            "end": 1215.0,
+            "text": " and then you have to connect"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1215.0,
+            "end": 1217.0,
+            "text": " these two"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1217.0,
+            "end": 1219.0,
+            "text": " then you get complete input"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1219.0,
+            "end": 1221.0,
+            "text": " now obviously this is difficult"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1221.0,
+            "end": 1223.0,
+            "text": " and problematic"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1223.0,
+            "end": 1225.0,
+            "text": " so there is a solution for this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1225.0,
+            "end": 1227.0,
+            "text": " column transformer"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1227.0,
+            "end": 1229.0,
+            "text": " we will study that in tomorrow's video"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1229.0,
+            "end": 1231.0,
+            "text": " so what you will do in that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1231.0,
+            "end": 1233.0,
+            "text": " you will write a code in a single line"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1233.0,
+            "end": 1235.0,
+            "text": " you can put any other transformer on this column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1235.0,
+            "end": 1237.0,
+            "text": " or any other column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1237.0,
+            "end": 1239.0,
+            "text": " and you will get your result in one line"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1239.0,
+            "end": 1241.0,
+            "text": " but now unfortunately"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1241.0,
+            "end": 1243.0,
+            "text": " what we have to do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1243.0,
+            "end": 1245.0,
+            "text": " we will put one hot encoding on these two"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1245.0,
+            "end": 1247.0,
+            "text": " and then with these two"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1247.0,
+            "end": 1249.0,
+            "text": " we will join it again"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1249.0,
+            "end": 1251.0,
+            "text": " then i will get my x train"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1251.0,
+            "end": 1253.0,
+            "text": " it is a little weird thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1253.0,
+            "end": 1255.0,
+            "text": " i will show you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1255.0,
+            "end": 1257.0,
+            "text": " so what we have to do first"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1257.0,
+            "end": 1259.0,
+            "text": " we have to write ohe.fit"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1259.0,
+            "end": 1261.0,
+            "text": " transform"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1261.0,
+            "end": 1263.0,
+            "text": " i am doing fit and transform in one line"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1263.0,
+            "end": 1265.0,
+            "text": " and here i am"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1265.0,
+            "end": 1267.0,
+            "text": " passing two columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1267.0,
+            "end": 1269.0,
+            "text": " in x train"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1269.0,
+            "end": 1271.0,
+            "text": " fuel"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1271.0,
+            "end": 1273.0,
+            "text": " and owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1273.0,
+            "end": 1275.0,
+            "text": " and when i will run this code"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1275.0,
+            "end": 1277.0,
+            "text": " so what happens"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1277.0,
+            "end": 1279.0,
+            "text": " one hot encoder"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1279.0,
+            "end": 1281.0,
+            "text": " by default produces a sparse matrix"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1281.0,
+            "end": 1283.0,
+            "text": " if i"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1283.0,
+            "end": 1285.0,
+            "text": " run it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1285.0,
+            "end": 1287.0,
+            "text": " so it is written here sparse matrix"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1287.0,
+            "end": 1289.0,
+            "text": " is being produced in which there are nine columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1289.0,
+            "end": 1291.0,
+            "text": " obviously nine columns will come"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1291.0,
+            "end": 1293.0,
+            "text": " four from fuel and five from owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1293.0,
+            "end": 1295.0,
+            "text": " if you want to see it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1295.0,
+            "end": 1297.0,
+            "text": " then you can write it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1297.0,
+            "end": 1299.0,
+            "text": " as this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1299.0,
+            "end": 1301.0,
+            "text": " and you can see"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1301.0,
+            "end": 1303.0,
+            "text": " i have a numpy array"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1303.0,
+            "end": 1305.0,
+            "text": " in which there are nine columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1305.0,
+            "end": 1307.0,
+            "text": " and rows are not as much as they are running"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1307.0,
+            "end": 1309.0,
+            "text": " so i will store it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1309.0,
+            "end": 1311.0,
+            "text": " as x train"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1311.0,
+            "end": 1313.0,
+            "text": " new"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1313.0,
+            "end": 1315.0,
+            "text": " and similarly"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1315.0,
+            "end": 1317.0,
+            "text": " what i will do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1317.0,
+            "end": 1319.0,
+            "text": " test new"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1319.0,
+            "end": 1321.0,
+            "text": " is equal to"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1321.0,
+            "end": 1323.0,
+            "text": " one hot encoding dot"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1323.0,
+            "end": 1325.0,
+            "text": " transform and here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1325.0,
+            "end": 1327.0,
+            "text": " i will pass x test"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1327.0,
+            "end": 1329.0,
+            "text": " and in x test the same two columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1329.0,
+            "end": 1331.0,
+            "text": " fuel and owner"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1331.0,
+            "end": 1333.0,
+            "text": " and i will"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1333.0,
+            "end": 1335.0,
+            "text": " convert this in two array"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1335.0,
+            "end": 1337.0,
+            "text": " and i have"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1337.0,
+            "end": 1339.0,
+            "text": " converted train and test"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1339.0,
+            "end": 1341.0,
+            "text": " now what i have to do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1341.0,
+            "end": 1343.0,
+            "text": " this x"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1343.0,
+            "end": 1345.0,
+            "text": " train"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1345.0,
+            "end": 1347.0,
+            "text": " this x train"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1347.0,
+            "end": 1349.0,
+            "text": " from this i have to remove these two columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1349.0,
+            "end": 1351.0,
+            "text": " and here the array"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1351.0,
+            "end": 1353.0,
+            "text": " i got"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1353.0,
+            "end": 1355.0,
+            "text": " here the array i got"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1355.0,
+            "end": 1357.0,
+            "text": " x train new"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1357.0,
+            "end": 1359.0,
+            "text": " with this append"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1359.0,
+            "end": 1361.0,
+            "text": " i have to do this work"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1361.0,
+            "end": 1363.0,
+            "text": " so here nine columns are there"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1363.0,
+            "end": 1365.0,
+            "text": " and i need"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1365.0,
+            "end": 1367.0,
+            "text": " these two so what i will do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1367.0,
+            "end": 1369.0,
+            "text": " i will write this code, see carefully, simple actually"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1369.0,
+            "end": 1371.0,
+            "text": " what i will do is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1371.0,
+            "end": 1373.0,
+            "text": " i would write"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1373.0,
+            "end": 1375.0,
+            "text": " x train"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1375.0,
+            "end": 1377.0,
+            "text": " from inside"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1377.0,
+            "end": 1379.0,
+            "text": " i will fetch the first two columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1379.0,
+            "end": 1381.0,
+            "text": " brand"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1381.0,
+            "end": 1383.0,
+            "text": " comma"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1383.0,
+            "end": 1385.0,
+            "text": " kilometer"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1385.0,
+            "end": 1387.0,
+            "text": " driven"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1387.0,
+            "end": 1389.0,
+            "text": " ok"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1389.0,
+            "end": 1391.0,
+            "text": " i have removed these two columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1391.0,
+            "end": 1393.0,
+            "text": " and on this i will apply dot values"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1393.0,
+            "end": 1395.0,
+            "text": " so i got"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1395.0,
+            "end": 1397.0,
+            "text": " numpy array"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1397.0,
+            "end": 1399.0,
+            "text": " now obviously i have to do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1399.0,
+            "end": 1401.0,
+            "text": " one hot encoding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1401.0,
+            "end": 1403.0,
+            "text": " but i will not do it now"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1403.0,
+            "end": 1405.0,
+            "text": " i will do it later, now assume that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1405.0,
+            "end": 1407.0,
+            "text": " this hyundai has been converted in a number"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1407.0,
+            "end": 1409.0,
+            "text": " now this is a numpy array"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1409.0,
+            "end": 1411.0,
+            "text": " this is also a numpy array"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1411.0,
+            "end": 1413.0,
+            "text": " i have to stack these two horizontally"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1413.0,
+            "end": 1415.0,
+            "text": " so what i will do i will write this code"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1415.0,
+            "end": 1417.0,
+            "text": " np dot"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1417.0,
+            "end": 1419.0,
+            "text": " x stack"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1419.0,
+            "end": 1421.0,
+            "text": " and here inside a tuple"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1421.0,
+            "end": 1423.0,
+            "text": " i will pass"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1425.0,
+            "end": 1427.0,
+            "text": " this code"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1427.0,
+            "end": 1429.0,
+            "text": " and you can see"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1429.0,
+            "end": 1431.0,
+            "text": " now if i take out its shape"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1431.0,
+            "end": 1433.0,
+            "text": " so this is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1433.0,
+            "end": 1435.0,
+            "text": " 6520211"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1435.0,
+            "end": 1437.0,
+            "text": " i hope you are understanding"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1437.0,
+            "end": 1439.0,
+            "text": " this thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1439.0,
+            "end": 1441.0,
+            "text": " now one more thing i will show you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1441.0,
+            "end": 1443.0,
+            "text": " that what happened here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1443.0,
+            "end": 1445.0,
+            "text": " that your"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1445.0,
+            "end": 1447.0,
+            "text": " as many categories as there were, the same columns were made"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1447.0,
+            "end": 1449.0,
+            "text": " but if you want"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1449.0,
+            "end": 1451.0,
+            "text": " then what you can do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1451.0,
+            "end": 1453.0,
+            "text": " you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1453.0,
+            "end": 1455.0,
+            "text": " can remove the first category"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1455.0,
+            "end": 1457.0,
+            "text": " you can do drop through"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1457.0,
+            "end": 1459.0,
+            "text": " which you remove the first column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1459.0,
+            "end": 1461.0,
+            "text": " to remove multicolony or colinearity"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1461.0,
+            "end": 1463.0,
+            "text": " you can do that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1463.0,
+            "end": 1465.0,
+            "text": " run it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1465.0,
+            "end": 1467.0,
+            "text": " run it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1471.0,
+            "end": 1473.0,
+            "text": " ok"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1473.0,
+            "end": 1475.0,
+            "text": " this is the documentation by the way"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1475.0,
+            "end": 1477.0,
+            "text": " and here is the drop parameter"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1477.0,
+            "end": 1479.0,
+            "text": " we have written drop here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1479.0,
+            "end": 1481.0,
+            "text": " i will do one thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1481.0,
+            "end": 1483.0,
+            "text": " i will quickly run the code one more time"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1483.0,
+            "end": 1485.0,
+            "text": " because we have done a lot of changes"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1485.0,
+            "end": 1487.0,
+            "text": " so that something is wrong"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1487.0,
+            "end": 1489.0,
+            "text": " till here everything is fine"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1489.0,
+            "end": 1491.0,
+            "text": " before one hot encoding we took the train test"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1491.0,
+            "end": 1493.0,
+            "text": " and after that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1493.0,
+            "end": 1495.0,
+            "text": " we came here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1495.0,
+            "end": 1497.0,
+            "text": " here we did"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1497.0,
+            "end": 1499.0,
+            "text": " true"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1499.0,
+            "end": 1501.0,
+            "text": " and now we made"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1501.0,
+            "end": 1503.0,
+            "text": " x train new"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1503.0,
+            "end": 1505.0,
+            "text": " there is some error"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1505.0,
+            "end": 1507.0,
+            "text": " the reason for that is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1507.0,
+            "end": 1509.0,
+            "text": " your drop's input is either first"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1509.0,
+            "end": 1511.0,
+            "text": " or if binary"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1511.0,
+            "end": 1513.0,
+            "text": " so we will give first here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1513.0,
+            "end": 1515.0,
+            "text": " and by giving first"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1515.0,
+            "end": 1517.0,
+            "text": " both the categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1517.0,
+            "end": 1519.0,
+            "text": " both the columns first category"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1519.0,
+            "end": 1521.0,
+            "text": " will be removed so i am running this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1521.0,
+            "end": 1523.0,
+            "text": " and i am running this too"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1523.0,
+            "end": 1525.0,
+            "text": " and now if i show x train new"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1525.0,
+            "end": 1527.0,
+            "text": " so its shape"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1527.0,
+            "end": 1529.0,
+            "text": " is only 7"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1529.0,
+            "end": 1531.0,
+            "text": " ok i hope you are understanding this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1531.0,
+            "end": 1533.0,
+            "text": " now what we will do again"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1533.0,
+            "end": 1535.0,
+            "text": " same"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1535.0,
+            "end": 1537.0,
+            "text": " stacking and now i have"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1537.0,
+            "end": 1539.0,
+            "text": " 9 columns ok"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1539.0,
+            "end": 1541.0,
+            "text": " so this was one thing, one last thing i want to show you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1541.0,
+            "end": 1543.0,
+            "text": " here there is one more parameter"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1543.0,
+            "end": 1545.0,
+            "text": " which we call"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1545.0,
+            "end": 1547.0,
+            "text": " sparse equal to true"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1547.0,
+            "end": 1549.0,
+            "text": " so if you keep this sparse true"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1549.0,
+            "end": 1551.0,
+            "text": " then sparse array is made"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1551.0,
+            "end": 1553.0,
+            "text": " because of which we have to"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1553.0,
+            "end": 1555.0,
+            "text": " do two array here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1555.0,
+            "end": 1557.0,
+            "text": " if you do sparse"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1557.0,
+            "end": 1559.0,
+            "text": " equals"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1559.0,
+            "end": 1561.0,
+            "text": " false"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1561.0,
+            "end": 1563.0,
+            "text": " then you don't need to do this two array"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1563.0,
+            "end": 1565.0,
+            "text": " then you will get this simple"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1565.0,
+            "end": 1567.0,
+            "text": " numpy array"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1567.0,
+            "end": 1569.0,
+            "text": " and you will be able to do the same"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1569.0,
+            "end": 1571.0,
+            "text": " without doing that extra step"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1571.0,
+            "end": 1573.0,
+            "text": " like this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1573.0,
+            "end": 1575.0,
+            "text": " everything is same"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1575.0,
+            "end": 1577.0,
+            "text": " and here one more thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1577.0,
+            "end": 1579.0,
+            "text": " you can control data type"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1579.0,
+            "end": 1581.0,
+            "text": " like now"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1581.0,
+            "end": 1583.0,
+            "text": " this array"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1583.0,
+            "end": 1585.0,
+            "text": " in this you have"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1585.0,
+            "end": 1587.0,
+            "text": " all this in float"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1587.0,
+            "end": 1589.0,
+            "text": " so you can go up"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1589.0,
+            "end": 1591.0,
+            "text": " and specify"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1591.0,
+            "end": 1593.0,
+            "text": " dtype equals np."
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1593.0,
+            "end": 1595.0,
+            "text": " integer 32"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1595.0,
+            "end": 1597.0,
+            "text": " what will happen"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1597.0,
+            "end": 1599.0,
+            "text": " your categories will"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1599.0,
+            "end": 1601.0,
+            "text": " become integer"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1601.0,
+            "end": 1603.0,
+            "text": " so here only this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1603.0,
+            "end": 1605.0,
+            "text": " thing is there"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1605.0,
+            "end": 1607.0,
+            "text": " now one last thing we are going to do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1607.0,
+            "end": 1609.0,
+            "text": " and that is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1609.0,
+            "end": 1611.0,
+            "text": " brand column which has many categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1611.0,
+            "end": 1613.0,
+            "text": " we will"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1613.0,
+            "end": 1615.0,
+            "text": " encode that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1615.0,
+            "end": 1617.0,
+            "text": " now what will be the logic of encoding in that"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1617.0,
+            "end": 1619.0,
+            "text": " first i will show you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1619.0,
+            "end": 1621.0,
+            "text": " if i put value counts on brand"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1621.0,
+            "end": 1623.0,
+            "text": " then"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1623.0,
+            "end": 1625.0,
+            "text": " here it is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1625.0,
+            "end": 1627.0,
+            "text": " i am taking a threshold"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1627.0,
+            "end": 1629.0,
+            "text": " threshold is 100"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1629.0,
+            "end": 1631.0,
+            "text": " so below 100"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1631.0,
+            "end": 1633.0,
+            "text": " in the categories below 100"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1633.0,
+            "end": 1635.0,
+            "text": " i am clubbing them"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1635.0,
+            "end": 1637.0,
+            "text": " and making other category"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1637.0,
+            "end": 1639.0,
+            "text": " and i am taking all the others as individual category"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1639.0,
+            "end": 1641.0,
+            "text": " means this will be"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1641.0,
+            "end": 1643.0,
+            "text": " category till skoda"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1643.0,
+            "end": 1645.0,
+            "text": " but this nissan, jaguar"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1645.0,
+            "end": 1647.0,
+            "text": " volvo, datsun"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1647.0,
+            "end": 1649.0,
+            "text": " these will not be our categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1649.0,
+            "end": 1651.0,
+            "text": " i will club them and make them other"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1651.0,
+            "end": 1653.0,
+            "text": " so what i will do is"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1653.0,
+            "end": 1655.0,
+            "text": " first"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1659.0,
+            "end": 1661.0,
+            "text": " store this series"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1661.0,
+            "end": 1663.0,
+            "text": " in a variable called counts"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1663.0,
+            "end": 1665.0,
+            "text": " and"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1665.0,
+            "end": 1667.0,
+            "text": " i am taking a variable called threshold"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1667.0,
+            "end": 1669.0,
+            "text": " whose value i have made 100"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1669.0,
+            "end": 1671.0,
+            "text": " and here i am putting this logic"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1671.0,
+            "end": 1673.0,
+            "text": " count less than threshold"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1673.0,
+            "end": 1675.0,
+            "text": " dot index"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1675.0,
+            "end": 1677.0,
+            "text": " basically i am taking name of those categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1677.0,
+            "end": 1679.0,
+            "text": " in which"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1679.0,
+            "end": 1681.0,
+            "text": " there are less than threshold cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1681.0,
+            "end": 1683.0,
+            "text": " less than 100 cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1683.0,
+            "end": 1685.0,
+            "text": " nissan, jaguar, volvo"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1685.0,
+            "end": 1687.0,
+            "text": " and i am"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1687.0,
+            "end": 1689.0,
+            "text": " storing that in a variable"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1689.0,
+            "end": 1691.0,
+            "text": " replace"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1691.0,
+            "end": 1693.0,
+            "text": " and here i am putting this logic"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1693.0,
+            "end": 1695.0,
+            "text": " pandas dot get dummies"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1695.0,
+            "end": 1697.0,
+            "text": " i am just passing this particular column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1697.0,
+            "end": 1699.0,
+            "text": " not sending in other columns"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1699.0,
+            "end": 1701.0,
+            "text": " only this particular column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1701.0,
+            "end": 1703.0,
+            "text": " and here i have written"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1703.0,
+            "end": 1705.0,
+            "text": " wherever your"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1705.0,
+            "end": 1707.0,
+            "text": " replace will come"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1707.0,
+            "end": 1709.0,
+            "text": " replace means those brands"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1709.0,
+            "end": 1711.0,
+            "text": " those cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1711.0,
+            "end": 1713.0,
+            "text": " i am replacing that brand with uncommon"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1713.0,
+            "end": 1715.0,
+            "text": " and now i am putting get dummies on it"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1715.0,
+            "end": 1717.0,
+            "text": " and here is my output"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1717.0,
+            "end": 1719.0,
+            "text": " you can see bmw"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1719.0,
+            "end": 1721.0,
+            "text": " chevrolet, ford"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1721.0,
+            "end": 1723.0,
+            "text": " honda, hyundai, mahindra"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1723.0,
+            "end": 1725.0,
+            "text": " maruti, renault, skoda"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1725.0,
+            "end": 1727.0,
+            "text": " tata, toyota and volkswagen"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1727.0,
+            "end": 1729.0,
+            "text": " these are those categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1729.0,
+            "end": 1731.0,
+            "text": " which have more than 100 cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1731.0,
+            "end": 1733.0,
+            "text": " and then i have"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1733.0,
+            "end": 1735.0,
+            "text": " an uncommon category"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1735.0,
+            "end": 1737.0,
+            "text": " in which less than 100 cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1737.0,
+            "end": 1739.0,
+            "text": " so whichever row"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1739.0,
+            "end": 1741.0,
+            "text": " like here no row is visible"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1741.0,
+            "end": 1743.0,
+            "text": " if i"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1745.0,
+            "end": 1747.0,
+            "text": " take sample of 5"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1747.0,
+            "end": 1749.0,
+            "text": " no one is coming in uncommon"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1749.0,
+            "end": 1751.0,
+            "text": " because uncommon has very less cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1751.0,
+            "end": 1753.0,
+            "text": " but there will be a car"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1753.0,
+            "end": 1755.0,
+            "text": " where 1 will come here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1755.0,
+            "end": 1757.0,
+            "text": " so it will come in such a brand"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1757.0,
+            "end": 1759.0,
+            "text": " which has less than 100 cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1759.0,
+            "end": 1761.0,
+            "text": " like this car"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1761.0,
+            "end": 1763.0,
+            "text": " this 5335 row"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1763.0,
+            "end": 1765.0,
+            "text": " is of such a brand"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1765.0,
+            "end": 1767.0,
+            "text": " which has less than 100 cars"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1767.0,
+            "end": 1769.0,
+            "text": " so that is what you do"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1769.0,
+            "end": 1771.0,
+            "text": " when you have a lot of categories"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1771.0,
+            "end": 1773.0,
+            "text": " in your categorical column"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1773.0,
+            "end": 1775.0,
+            "text": " so i wanted to show you this small thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1775.0,
+            "end": 1777.0,
+            "text": " you try this whole thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1777.0,
+            "end": 1779.0,
+            "text": " you will enjoy this thing"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1779.0,
+            "end": 1781.0,
+            "text": " when you will read column transformer"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1781.0,
+            "end": 1783.0,
+            "text": " then you will not have to do this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1783.0,
+            "end": 1785.0,
+            "text": " which i have done here"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1785.0,
+            "end": 1787.0,
+            "text": " you don't have to do this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1787.0,
+            "end": 1789.0,
+            "text": " you will put different transformers"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1789.0,
+            "end": 1791.0,
+            "text": " on different columns in a single code"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1791.0,
+            "end": 1793.0,
+            "text": " and you will be able to define"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1793.0,
+            "end": 1795.0,
+            "text": " your own pipeline"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1795.0,
+            "end": 1797.0,
+            "text": " we will see that in next video"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1797.0,
+            "end": 1799.0,
+            "text": " so i hope you"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1799.0,
+            "end": 1801.0,
+            "text": " understood everything"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1801.0,
+            "end": 1803.0,
+            "text": " this is a very important thing guys"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1803.0,
+            "end": 1805.0,
+            "text": " you have to do this in every project"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1805.0,
+            "end": 1807.0,
+            "text": " so please make sure you don't have any doubt"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1807.0,
+            "end": 1809.0,
+            "text": " related to this"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1809.0,
+            "end": 1811.0,
+            "text": " so that's it for today's video"
+        },
+        {
+            "number": "9",
+            "title": "mp3",
+            "start": 1811.0,
+            "end": 1813.0,
+            "text": " thanks for watching bye"
+        }
+    ],
+    "text": " Hello guys, welcome to my youtube channel In today's video we are going to cover a very interesting topic which is called one hot encoding So till now we were working on feature engineering we did feature scaling and after that we started how to handle categorical data and in categorical data we learned to handle nominal categorical data I am sorry we learned to handle ordinal categorical data using ordinal encoding Today we will learn how can we handle nominal categorical data using one hot encoding So let's start this video So a quick revision We have to convert categorical data into numerical data whenever you are working in a machine learning project The reason behind this is that many machine learning algorithms don't accept strings You have to provide numbers and the problem with real world data sets is that all the categorical variables you have are generally in the form of strings So it's your responsibility as a data scientist to bring those categorical variables that data from string to number Now I told you in the last video that categorical data is of two types one is nominal and one is ordinal Ordinal means there is an intrinsic order in your data good, bad, excellent This is categorical data but it has an order Similarly, nominal data does not have an intrinsic order male, female, both are equal there is no order So we learned that if you have ordinal data then you use ordinal encoding which we covered in the last video Now we will focus on this video that if we have nominal data then how do we handle it using a thing called one-hot encoding which is the main topic of today's video So what all we will cover First we will see how exactly one-hot encoding works Then we will study an interesting thing which is called dummy variable trap After that we will handle another interesting case that if our data has a lot of categories then how to handle it and finally I will show you all this on a data by running a code So that's the plan for today's video So let's first discuss that if you have a data which is nominal like color here So how do you want to encode it in numbers So here if you see we have three colors Yellow, Blue and Red We have three colors means we have three categories Now one thing is clearly visible that color is nominal categorical data because there is no intrinsic order in these colors All are equal So now if you want to convert them in numbers then you will not use ordinal encoding because if you use ordinal encoding you will give 0 to yellow, 1 to blue and 2 to red then your machine learning algorithm will think that red is more important and rather quantitatively speaking is bigger than blue and blue is bigger than yellow You can't do this So what is the solution for this is that you do encoding like this So what you do is that in this data, all the categories like here there are three categories for every category you make a column like if you focus here color underscore y is my first column for yellow color color underscore b is my second column for blue color and color underscore r is my third column for red column Now we will pick up the first data the first data is yellow so in yellow column 1 will come because it is yellow and in blue column 0 will come in red column also 0 will come if you talk about this blue third one, then yellow will become 0 blue will become 1 red will become 0 again if you talk about red, then yellow 0 blue 0, red 1 So basically what you did you converted kind of string into a vector this vector means yellow this vector means blue and this vector means red and that is how you do one hot encoding this is how you do one hot encoding and that's the whole idea if you ever get any nominal categorical data in machine learning you have to do this as it is now you can ask me what if I have 50 different categories I have 50 different categories so will I make 50 new columns the answer is yes you can make as many categories as you want means this vector will add more terms and that is how you do it I know dimensionality is increasing but this is the only way you can solve this problem now we will discuss an interesting thing which is called dummy variable trap now what is dummy variable trap generally what happens is whenever you do one hot encoding like you did here so after doing one hot encoding what you have to do is like you had 3 categories so you have 3 columns you remove one column from those 3 generally that first column is removed you can remove the second one or the last one but you have to remove one column means if you have n categories so you will have n columns then you will remove one column from that and keep it with you n-1 columns that is how you do it now this looks a bit weird when I read this for the first time I was wondering why one column is being removed the answer is there is a concept here which we have not seen yet this is called multicollinearity multicollinearity we have not studied it properly yet and I have planned to make a video on it but I can give you a rough idea multicollinearity is that your input columns like here color y color b and color r these are your input columns in between these there is a mathematical relationship if there is then all these are dependent on each other and it should not be like that in machine learning your input columns should be independent from each other that is why you call it independent columns and y as dependent column because it depends on independent columns in machine learning it is a general wisdom that your columns in input should not have any relationship but if you notice here you will see a relationship if you add all these three in any row sum is always 1 and this thing is very annoying if you are working on linear models linear model means you will read later linear regression and logistic regression when I will make a video on these I will explain you what is the problem with multicollinearity I will explain you but for now you just understand that you cannot let your input columns to have a mathematical relationship there should not be interdependence so what you do is you remove a whole column if you remove a whole column then you may have a question how will we represent all the three colors means if yellow was 1 0 0 blue was 0 1 0 and red was 0 0 1 now if I remove this column then how would I be able to represent these three categories the answer is very simple this is clearly understood now this is blue column and this is red column so you are able to represent blue and red only problem is in yellow if both are 0 means blue is 0 and r is 0 red is also 0 so it means yellow so anyways you did not need that many columns so in machine learning whenever you put one hot encoding so if you have n categories so you keep n-1 columns only by using n-1 columns you can easily represent n categories if you will not do this then multicollinearity problem comes and by the way one more thing these columns we call dummy variable so by making dummy variable multicollinearity problem comes that's why it is called dummy variable trap so the way to avoid this is you remove the first column this is the concept I wanted to tell you multicollinearity we will study in detail in one video so don't take much tension on this point now one more question that came in your mind let's focus on that what if I have let's say a dataset this is the dataset data of cars and second hand cars and how much it will sell we have to predict this now here there is a column called brand now the brand column is obviously nominal categorical data you can't say like this between brands one brand is more than another it happens in real world in machine learning you can't say like this that is a nominal categorical data right now in brand I will show you the dataset we will work on there are around 40 different brands means there are 40 categories this means if I put one hot encoding on it then every brand will have one column maruti, suzuki, hyundai and all the car brands will have one column so obviously the dimensionality of your data will increase due to number of columns and processing will slow so in this kind of scenario what you should do that your most frequent categories all the most frequent categories you just keep them and all the other categories you transform them in a completely new category let's say others let's say maruti suzuki is a very important category it has a lot of cars hyundai has a lot of cars but let's say land rover has very less cars right all the costly brands have very less cars so you combine all those costly brands and create a new category by saying others and now you are working on 10 categories instead of 40 categories that is how you reduce the dimensionality of your data set and your problem gets solved but obviously the assumption is that some categories are coming more and some are coming less then you can use this approach the data set i will show you today, you have to apply this approach ok so we have to discuss these three things in one hot encoding there is nothing much it is a simple funda and it is done in a simple way now let's do one thing let's take a practical example on the same data set i have taken it here i will show you step by step how one hot encoding is implemented and at last i will show you how you can apply top frequent categories logic on brand so let's start so first of all i am importing libraries i have imported the data set i have brand, how many kilometers the car has driven what is the fuel type, here there are four fuel types if i remember correctly diesel, petrol, cng and i don't remember anything else how many owners the car has first owner, second owner, third owner test drive car and finally its selling price so if i show you quickly some interesting things so you will see first of all df brand.valuecounts you can see here there are many brands i have not counted yet but you can see some brands have more cars and then there are certain brands where there are very less cars so you might be understanding this if i count and tell you so we can run here nunique so we can understand that we have total 32 different brands, i said 40 wrong now let's see what is the fuel column so if i write here fuel and here we will quickly do value counts so you can see four different fuel types, diesel, petrol cng, lpg now here also there are two categories which are very less but i am not considering that and next is owner so if we talk about owner so there are five different categories first owner, second owner, third owner fourth and above owner and test drive car, five categories rest two are numerical columns we don't care about these so now we will do one thing first of all i will show you how you can implement this using pandas itself pandas also have a function which you can use to do one hot encoding that function name is get dummies so you don't have to do anything you just have to write this code pd.get dummies pd.get dummies pd.get dummies here you have to tell your data frame name and list of those columns on which you want to do one hot encoding so there are three columns here brand, fuel and owner but i am not putting it on brand because if i put it on brand then it will become too many columns i will show you that in last for now i am assuming that i have only two categorical columns fuel and owner so what i will do is i will just pass fuel and owner now pay attention guys the dimensionality of our data that is 5 i have 5 columns now what will happen is this fuel column will move and instead of this 4 columns will come so 1 out of 5 is 4 and 4 new columns means 8 columns will be there then owner will move so 7 columns will be there and instead of owner 5 columns will be there so when we will run this operation so the new data frame which will come will have 12 columns so lets try it so i run it and here you will notice that we have 12 columns and now see our data brand, km driven, selling price which is our target variable it came first, after that see here these are my 4 columns of fuel there were 4 categories, so cng came first, see how naming is happening column name, underscore category name column name, underscore category name so these are my 4 columns of fuel and after this my next 5 columns are of owner and that is how you do one hot encoding using pandas, you use get dummies now here we have not solved the problem of multicollinearity we have not solved the problem of multicollinearity you have not removed the first column if you have to do so what you will do you will copy the same code see i have written here k-1 encoding why k-1 k categories so k-1 columns will be made so here i have one parameter drop first, we will set it as true and as soon as we set it as true, now we will have 10 columns because one category is less than the other so if you notice here so fuel is diesel, lpg and petrol, cng is removed see here cng is removed and similarly if you see here 4th, 2nd, test car and 3rd owner i guess your 1st owner is removed see 1st owner is removed the first column is removed see fuel cng is removed, 1st column and 1st owner is removed so that is how you implement one hot encoding using pandas now there is a problem generally while doing data analysis you use pandas get dummies but while doing machine learning you don't use pandas the reason is pandas don't remember which column is kept on which position basically if you do it again, you will get some other result so it doesn't remember so we can't implement it in machine learning so to implement it in machine learning what we do is we use a class of scikit learn one hot encoding class it remembers everything so what i am going to do i will show you the same thing using scikit learn so to do scikit learn, first of all we will split our data in train test split so i am giving 4 columns in input and last column, selling price i am giving in output by the way, whatever i did, these are not permanent changes still at this point if i show you my data frame looks exactly the same as it was seen above no changes so i gave 0 to 4 means these many columns in input and minus 1 means this column i gave it in output and when i run this code so now i have x train this is my x train this is my x train and my x test is this you can see i have only input columns now what you have to do first of all, you have to import one hot encoder class from preprocessing after that what you do i am adding some cells you make an object ohe is equal to one hot encoder this is your object now what you do here you have to do a little weird thing why? because here you are not going to put one hot encoding on all your columns so you will not put it on brand you will not put it on kilometer driven you are just putting it on fuel and owner so what happens in this column that you have to remove fuel and owner and put one hot encoding and then you have to connect these two then you get complete input now obviously this is difficult and problematic so there is a solution for this column transformer we will study that in tomorrow's video so what you will do in that you will write a code in a single line you can put any other transformer on this column or any other column and you will get your result in one line but now unfortunately what we have to do we will put one hot encoding on these two and then with these two we will join it again then i will get my x train it is a little weird thing i will show you so what we have to do first we have to write ohe.fit transform i am doing fit and transform in one line and here i am passing two columns in x train fuel and owner and when i will run this code so what happens one hot encoder by default produces a sparse matrix if i run it so it is written here sparse matrix is being produced in which there are nine columns obviously nine columns will come four from fuel and five from owner if you want to see it then you can write it as this and you can see i have a numpy array in which there are nine columns and rows are not as much as they are running so i will store it as x train new and similarly what i will do test new is equal to one hot encoding dot transform and here i will pass x test and in x test the same two columns fuel and owner and i will convert this in two array and i have converted train and test now what i have to do this x train this x train from this i have to remove these two columns and here the array i got here the array i got x train new with this append i have to do this work so here nine columns are there and i need these two so what i will do i will write this code, see carefully, simple actually what i will do is i would write x train from inside i will fetch the first two columns brand comma kilometer driven ok i have removed these two columns and on this i will apply dot values so i got numpy array now obviously i have to do one hot encoding but i will not do it now i will do it later, now assume that this hyundai has been converted in a number now this is a numpy array this is also a numpy array i have to stack these two horizontally so what i will do i will write this code np dot x stack and here inside a tuple i will pass this code and you can see now if i take out its shape so this is 6520211 i hope you are understanding this thing now one more thing i will show you that what happened here that your as many categories as there were, the same columns were made but if you want then what you can do you can remove the first category you can do drop through which you remove the first column to remove multicolony or colinearity you can do that run it run it ok this is the documentation by the way and here is the drop parameter we have written drop here i will do one thing i will quickly run the code one more time because we have done a lot of changes so that something is wrong till here everything is fine before one hot encoding we took the train test and after that we came here here we did true and now we made x train new there is some error the reason for that is your drop's input is either first or if binary so we will give first here and by giving first both the categories both the columns first category will be removed so i am running this and i am running this too and now if i show x train new so its shape is only 7 ok i hope you are understanding this now what we will do again same stacking and now i have 9 columns ok so this was one thing, one last thing i want to show you here there is one more parameter which we call sparse equal to true so if you keep this sparse true then sparse array is made because of which we have to do two array here if you do sparse equals false then you don't need to do this two array then you will get this simple numpy array and you will be able to do the same without doing that extra step like this everything is same and here one more thing you can control data type like now this array in this you have all this in float so you can go up and specify dtype equals np. integer 32 what will happen your categories will become integer so here only this thing is there now one last thing we are going to do and that is brand column which has many categories we will encode that now what will be the logic of encoding in that first i will show you if i put value counts on brand then here it is i am taking a threshold threshold is 100 so below 100 in the categories below 100 i am clubbing them and making other category and i am taking all the others as individual category means this will be category till skoda but this nissan, jaguar volvo, datsun these will not be our categories i will club them and make them other so what i will do is first store this series in a variable called counts and i am taking a variable called threshold whose value i have made 100 and here i am putting this logic count less than threshold dot index basically i am taking name of those categories in which there are less than threshold cars less than 100 cars nissan, jaguar, volvo and i am storing that in a variable replace and here i am putting this logic pandas dot get dummies i am just passing this particular column not sending in other columns only this particular column and here i have written wherever your replace will come replace means those brands those cars i am replacing that brand with uncommon and now i am putting get dummies on it and here is my output you can see bmw chevrolet, ford honda, hyundai, mahindra maruti, renault, skoda tata, toyota and volkswagen these are those categories which have more than 100 cars and then i have an uncommon category in which less than 100 cars so whichever row like here no row is visible if i take sample of 5 no one is coming in uncommon because uncommon has very less cars but there will be a car where 1 will come here so it will come in such a brand which has less than 100 cars like this car this 5335 row is of such a brand which has less than 100 cars so that is what you do when you have a lot of categories in your categorical column so i wanted to show you this small thing you try this whole thing you will enjoy this thing when you will read column transformer then you will not have to do this which i have done here you don't have to do this you will put different transformers on different columns in a single code and you will be able to define your own pipeline we will see that in next video so i hope you understood everything this is a very important thing guys you have to do this in every project so please make sure you don't have any doubt related to this so that's it for today's video thanks for watching bye"
+}

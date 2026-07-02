@@ -1,0 +1,1202 @@
+{
+    "chunks": [
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 0.0,
+            "end": 6.0,
+            "text": " Hi guys, welcome to my youtube channel. In this video we are going to discuss about feature scaling."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 6.0,
+            "end": 15.0,
+            "text": " So we have studied about feature engineering and we have studied that feature engineering is such an important step in building a machine learning model"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 15.0,
+            "end": 24.0,
+            "text": " and we have also seen that there are many more sub steps in feature engineering and one of them is feature scaling."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 24.0,
+            "end": 30.0,
+            "text": " Generally speaking feature scaling is the last thing that you do in a feature engineering pipeline."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 30.0,
+            "end": 38.0,
+            "text": " Meaning after doing everything like data is missing, after imputing it, if you have to apply any transformation,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 38.0,
+            "end": 47.0,
+            "text": " if you have to handle categorical variables, after doing all this and just before giving your data to the machine learning model,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 47.0,
+            "end": 54.0,
+            "text": " you do feature scaling. The good part about feature scaling is it's one of the easiest steps in feature engineering."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 54.0,
+            "end": 66.0,
+            "text": " So in today's video we will talk about feature scaling and the most important technique of feature scaling which we call standardization,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 66.0,
+            "end": 74.0,
+            "text": " we will discuss about that. So let's start this video. So let's start with the formal definition of feature scaling."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 74.0,
+            "end": 81.0,
+            "text": " Feature scaling is a technique to standardize the independent features present in the data in a fixed range."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 81.0,
+            "end": 94.0,
+            "text": " This means that if you have a data set and in data set you have two things, one is your input features and the other is your target variable which you predict."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 94.0,
+            "end": 107.0,
+            "text": " So your input feature is IQ and CGPA and your output is LPA, which means Lakhs per MM package."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 107.0,
+            "end": 119.0,
+            "text": " So here your independent features IQ and CGPA, bringing them in a small range is called feature scaling."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 119.0,
+            "end": 128.0,
+            "text": " That is the core idea. Let's say your IQ is in 100 range and CGPA is in 10 range. So when you do feature scaling,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 128.0,
+            "end": 136.0,
+            "text": " then both of them come in similar range. And trust me it is extremely important for certain machine learning algorithms."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 136.0,
+            "end": 145.0,
+            "text": " Let's discuss why. We are going to discuss why do we need feature scaling. We had briefly discussed this point."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 145.0,
+            "end": 156.0,
+            "text": " I am again discussing this point. So here we have a data set in which one column is age and one column is salary."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 156.0,
+            "end": 168.0,
+            "text": " Now suppose we have a target column, let's say will it purchase or not. Its value will be 1 or 0."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 168.0,
+            "end": 188.0,
+            "text": " Now suppose your age is 50 and one is 27 and salary is 83000 and one is 48000. Now let's say you are solving this classification problem"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 188.0,
+            "end": 200.0,
+            "text": " and you are using a KNN algorithm. I am not sure if you have read KNN. But KNN has a simple funda that it calculates the distance between points"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 200.0,
+            "end": 208.0,
+            "text": " to do its work. Now you have to go deep and read KNN to understand what I am saying. But you can understand that"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 208.0,
+            "end": 217.0,
+            "text": " to do its work, KNN has to calculate distances between two points. Now here you can see if you go to calculate distance,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 217.0,
+            "end": 224.0,
+            "text": " this is one point and this is another point. If we make a coordinate system where age is on x axis and salary is here,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 224.0,
+            "end": 234.0,
+            "text": " then our two points are here. This is first point and this is second point. Now I have to calculate distance between these two."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 234.0,
+            "end": 240.0,
+            "text": " So if you go to calculate distance, you can see that when you are calculating in terms of salaries,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 240.0,
+            "end": 247.0,
+            "text": " basically this is the formula for calculating distance. So if you consider x as salary and y as age,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 247.0,
+            "end": 255.0,
+            "text": " then when you are calculating this difference, it is coming out to be such a big number and the age you are taking out"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 255.0,
+            "end": 266.0,
+            "text": " is coming out to be 529. So this factor will dominate and your KNN will not perform as well. And this is just one example."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 266.0,
+            "end": 272.0,
+            "text": " You will get many examples like this in machine learning of different algorithms. We will discuss this in a while."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 272.0,
+            "end": 282.0,
+            "text": " If you don't scale your values, then your results are not good. I will show you this demonstration in today's video."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 282.0,
+            "end": 289.0,
+            "text": " So I hope you are understanding why feature scaling is important. Because if your independent variables are not scaled,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 289.0,
+            "end": 295.0,
+            "text": " then the logic of some of our machine learning models is created in such a way that they will not function well."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 295.0,
+            "end": 306.0,
+            "text": " This is the core idea. Now what are the types of feature scaling available? If someone asks you what are the types of feature scaling,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 306.0,
+            "end": 326.0,
+            "text": " then basically you have only two types. One is standardization and the other is normalization which we will see in the next video."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 326.0,
+            "end": 340.0,
+            "text": " So there are many more techniques in normalization. The main one is Min-Max Scaler. There is also Robust Scaler which works well on outliers."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 340.0,
+            "end": 347.0,
+            "text": " There are few more scalers which we will discuss in the third video. But today's focus is standardization."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 348.0,
+            "end": 355.0,
+            "text": " We have to understand this technique in and out. We have to code it and see how we are achieving feature scaling through it."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 355.0,
+            "end": 363.0,
+            "text": " That is the core idea of this video. So I hope you are understanding the setup till now. Now let's start our discussion around standardization."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 363.0,
+            "end": 371.0,
+            "text": " One more thing, sometimes in machine learning literature, standardization is also called Z-score normalization."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 371.0,
+            "end": 377.0,
+            "text": " Why is it called? We will discuss it in a while. But let's talk about standardization now."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 377.0,
+            "end": 386.0,
+            "text": " It is very simple to discuss standardization. Let's say you have an input column called age. So what will be the values in age?"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 386.0,
+            "end": 402.0,
+            "text": " Something like this. I have taken some sample values. Let's say you have 50 or 500 values. Basically you have data of age of 500 customers."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 402.0,
+            "end": 413.0,
+            "text": " Now let's say you have data of salary. Now let's say you have to standardize age. So what is the formula for standardization?"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 413.0,
+            "end": 432.0,
+            "text": " You will make a new column called age- and you will transform all the values here. The formula for transforming will be xi-x bar sigma."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 432.0,
+            "end": 447.0,
+            "text": " This is xi-. So if we are calling this column xi, then you can denote all the items with xi. Like this is x1, this is x2, this is x3."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 447.0,
+            "end": 461.0,
+            "text": " Now let's say you have to transform x1. So you have to take out xi-. So xi- is 27-. This is your mean. Mean of what?"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 461.0,
+            "end": 472.0,
+            "text": " This is mean of all 500 values. Let's say mean is 32. So you will write 32 here. And then what does sigma denote? This is standard deviation."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 472.0,
+            "end": 487.0,
+            "text": " Now let's say standard deviation is 10. So here it will be 10. So instead of 27, this value will come here. Similarly for second value, 15- mean will be same."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 487.0,
+            "end": 502.0,
+            "text": " Now let's say 32 divided by 10. Similarly 33, 63, 90. This is how simple it is. You have to simply take out all the values from this column and put it in this formula."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 502.0,
+            "end": 519.0,
+            "text": " Now the good part is that when you standardize with this formula, then a new number will come. Let's say 2.3 or minus 1.2."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 519.0,
+            "end": 535.0,
+            "text": " Like this we will get a lot of numbers. We will get exactly 500 numbers because you have transformed all 500 numbers. Now the mean of these 500 numbers will be equal to 0."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 535.0,
+            "end": 557.0,
+            "text": " And their standard deviation will be 1. So this is what happens in standardization. You put it in this formula and scale any column."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 557.0,
+            "end": 574.0,
+            "text": " And the new values that you get by scaling, one characteristic of that is that the mean of the new series is always 0 and standard deviation is always 1."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 574.0,
+            "end": 587.0,
+            "text": " Now let's try to understand one more thing that what is geometric intuition of this. Like what is geometric intuition? Means how is this thing working?"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 587.0,
+            "end": 605.0,
+            "text": " Now we are taking an example of age and salary. We have two columns and 500 people's data. So if I plot age on x-axis and salary on y-axis,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 605.0,
+            "end": 626.0,
+            "text": " then all the data will look like this. 500 rows are basically a point on this coordinate system. Now we have to transform these coordinates."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 626.0,
+            "end": 643.0,
+            "text": " Means we have to transform age and salary. And we have to take this to a new coordinate system where we can call it age-salary-. Now notice that the mean of this will be somewhere here."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 643.0,
+            "end": 668.0,
+            "text": " Means this is the mean of age and this is the mean of salary. And this is the spread of your data which talks about standard deviation. This is the spread on age axis and this is the spread on salary axis."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 668.0,
+            "end": 685.0,
+            "text": " Now what you have to do is, first of all, when you do standardization, then the first thing is that your mean, means the mean of both, age and salary,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 685.0,
+            "end": 705.0,
+            "text": " should be zero. Means this whole data, this whole block should come here like this. I made it a bit fast but I guess you get the idea."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 705.0,
+            "end": 722.0,
+            "text": " Now the mean is here. Means the mean of age and salary are both zero. This is the first thing. Always you have to center this whole thing. This is called mean centering."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 722.0,
+            "end": 739.0,
+            "text": " Second, suppose now standard deviation was 5 and in terms of salary standard deviation was 6. So now what will happen, in terms of both, standard deviation will be reduced."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 739.0,
+            "end": 754.0,
+            "text": " Means basically the spread of data on both the axis will be reduced so that sigma in terms of age, as in standard deviation in terms of age will be 1 and standard deviation in terms of salary will also be 1."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 754.0,
+            "end": 767.0,
+            "text": " So in a way what you did is, first you took this whole thing to the center which is called mean centering and then you converted it in standard deviation scale."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 767.0,
+            "end": 781.0,
+            "text": " So basically if standard deviation was more than 1, then you squished it. Means you sent this whole thing inside. If standard deviation was less, suppose it was 0.5, then you would have sent it outside, you would have expanded it."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 781.0,
+            "end": 796.0,
+            "text": " But if your standard deviation is more than 1, then you squish it. So geometrically if you want to understand, you are doing two things. You are scaling down in terms of standard deviation."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 796.0,
+            "end": 810.0,
+            "text": " If you were small then you are scaling up. But you are going to a range. 1 is the range. And in terms of mean, you are centering it. So there are two things in standard deviation."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 810.0,
+            "end": 827.0,
+            "text": " First is mean centering and second is scaling by the factor of standard deviation. These two things you do. This is the geometric intuition of standardization. So I hope you understood this discussion."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 827.0,
+            "end": 843.0,
+            "text": " Now in the next step, we will do two things. First we will see an example on a real world dataset that how does standardization work and why is it needed. We will see both the things."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 843.0,
+            "end": 861.0,
+            "text": " And then we will see one more thing. What if there are outliers in my data? Means if my data is like this and one data is here. So when we are bringing it here, then what will happen to this outlier? We will answer this question."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 861.0,
+            "end": 878.0,
+            "text": " And then we will discuss one last point that when should we use standardization specially so that you get all this knowledge. So now let's discuss an example. So I have already prepared a notebook for you."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 878.0,
+            "end": 894.0,
+            "text": " This is the notebook and this is the dataset. Means I have imported 3-4 libraries. This is my dataset. I have downloaded social network ads from Kaggle. And this is my data. I have done some processing with data."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 894.0,
+            "end": 907.0,
+            "text": " I have removed some columns from my data. I have kept the columns that I wanted. Age, Estimated salary, Purchased. Will you buy or not? Classification problem. Now see when you have to do feature scaling,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 907.0,
+            "end": 922.0,
+            "text": " In both cases, you should do train test split first. This is recommended. You can do it without doing it but it is recommended that you do train test split. So I have done train test split here."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 922.0,
+            "end": 945.0,
+            "text": " Now after doing train test split, I will run things in front of you. This is my data and this is my train test split. After doing this, X train's shape 280 rows 2 columns and 120 rows 2 columns."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 945.0,
+            "end": 958.0,
+            "text": " Now in scikit learn, you have a standard scalar class which does exactly the same thing that we have discussed. It will transform every value. By using which formula?"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 958.0,
+            "end": 971.0,
+            "text": " XI-mean divided by standard deviation. You can make this class by yourself. I can show you but you can try it yourself. You have made an object of this class by saying scalar."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 971.0,
+            "end": 986.0,
+            "text": " First of all, you run X train and fit it. Basically, you learn from X train that what are the values. You learn and store everything here. You store mean and standard deviation value."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 986.0,
+            "end": 998.0,
+            "text": " You are fitting it. Fit means doing two things. First, you calculate mean of both columns. Like you are passing X train, you are passing 2 columns. I will show you by running this."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 998.0,
+            "end": 1013.0,
+            "text": " If I write scalar.mean, it has remembered that this is mean of age and this is mean of salary. Similarly, it has stored standard deviation."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1013.0,
+            "end": 1030.0,
+            "text": " You are fitting. Now you are transforming. You are taking every point of X train and applying that formula. You are storing values in X train and X test."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1030.0,
+            "end": 1044.0,
+            "text": " You learn from training data but you transform both. You don't learn from both. You just learn from training and transform test and train."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1044.0,
+            "end": 1059.0,
+            "text": " Next, what is the problem of standard scalar? If you give data frame, which I have given. X train is a data frame. Data frame takes but returns numpy array."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1059.0,
+            "end": 1079.0,
+            "text": " It is difficult to see. I have done that only. I have sent numpy data frame X train. Pandas data frame."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1079.0,
+            "end": 1097.0,
+            "text": " When I applied scaling operation on it, I got X train scaled which is numpy array. This is a problem. I have not done anything to solve this."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1097.0,
+            "end": 1116.0,
+            "text": " I have converted X train scaled in data frame. Now X train scaled is seen. You can see age value is scaled. Similarly, salary value is scaled."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1116.0,
+            "end": 1131.0,
+            "text": " Now what I did is I was showing you using describe function. If you take original X train and apply describe on it. If you talk about age column,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1131.0,
+            "end": 1146.0,
+            "text": " mean is 37.9 and mean salary of original data set is 69000. Standard deviation is 10 and it is 34000. When I apply X train scaled on it,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1146.0,
+            "end": 1168.0,
+            "text": " Age mean is 0, salary mean is 0 and standard deviation is 1. I wanted to show you that scaling is done and both distributions are 0 and 1."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1168.0,
+            "end": 1183.0,
+            "text": " Now let's see what happened by scaling. I have written some code. I have not done anything. I have made a scatter plot."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1183.0,
+            "end": 1198.0,
+            "text": " If you focus on first graph, before scaling I have kept age on x axis and salary on y axis and plotted all data points."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1198.0,
+            "end": 1219.0,
+            "text": " I have plotted X train and X train scaled. If you see, there is no difference. Points are same. Basically, shape of data is same."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1220.0,
+            "end": 1232.0,
+            "text": " If you talk about scale, 40 is mean age and here it is 0. Similarly, here also you can see it is 0. So data is centered."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1232.0,
+            "end": 1247.0,
+            "text": " Origin is here and here. So your data is centered and you have restricted it in standard deviation. This is the first thing I wanted to show you."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1247.0,
+            "end": 1263.0,
+            "text": " Next is, if you want to see the real benefit of scaling, you can see this graph. Here I have plotted PDF of probability density function, age and estimated salary."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1263.0,
+            "end": 1283.0,
+            "text": " So focus on first graph. Here I have plotted PDF of age and estimated salary. Now you can see, I can see only blue line which is actually PDF of age."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1283.0,
+            "end": 1303.0,
+            "text": " This orange line is estimated salary. Since age is in very small range, probably 20-60 years. So in very small range, all data is age."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1303.0,
+            "end": 1317.0,
+            "text": " So this value has peaked. Whereas salaries are spread in very big range. So it is flat. Basically, I want to show you that there is no comparison between both."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1317.0,
+            "end": 1329.0,
+            "text": " Because their scale is very different. If you focus on right side, you can see that when you applied scaling and standardization, both distributions are comparable."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1329.0,
+            "end": 1340.0,
+            "text": " Which means you can apply any operations. Since both are in equal scale, your algorithms will perform better. So this is one thing you should have seen."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1340.0,
+            "end": 1352.0,
+            "text": " Next, if you talk about the impact of age and estimated salary, then again I have plotted this graph. Age distribution before scaling."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1352.0,
+            "end": 1360.0,
+            "text": " And if you focus on numbers below, then this is original. This was the distribution. This was the shape of the distribution. And when we scaled it,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1360.0,
+            "end": 1369.0,
+            "text": " even after that distribution is same. Only scale changed. So this thing you should remember that distribution is retained."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1369.0,
+            "end": 1380.0,
+            "text": " There is no problem in that. Data is same as it is. And same goes with this one, salary. So salary distribution before standardization was this."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1380.0,
+            "end": 1388.0,
+            "text": " But after the distribution, it is again the same. Only scale changed. So this thing you should learn that when you apply standardization,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1388.0,
+            "end": 1399.0,
+            "text": " there is no difference. At least the shape of the distribution is the same. Only scale changed. Your mean will be 0 and standard deviation will be 1."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1399.0,
+            "end": 1409.0,
+            "text": " Now here is an interesting thing. We discussed that scaling is important. So here I have used an algorithm called logistic regression."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1410.0,
+            "end": 1417.0,
+            "text": " This is an algorithm which you will understand in future that in logistic regression, it is important to scale and give values."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1417.0,
+            "end": 1424.0,
+            "text": " If you don't scale and give values, then your results are not good. So I did that. I am showing you an experiment."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1424.0,
+            "end": 1434.0,
+            "text": " I made two logistic regression objects. One is normal logistic regression and one is LR scale. I trained the first object on unscaled values."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1434.0,
+            "end": 1444.0,
+            "text": " And I trained the second one on scaled values. I want to compare the performance of both. And here I did the same prediction."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1444.0,
+            "end": 1453.0,
+            "text": " And when I got the accuracy score, this is actually interesting. When you were taking the actual data without scaling or standardization,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1453.0,
+            "end": 1467.0,
+            "text": " your accuracy was 65%. And when you scaled it, your accuracy increased to 86%. So you can see this experiment proves how important scaling is."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1467.0,
+            "end": 1473.0,
+            "text": " Especially in certain algorithms. First of all, there is no loss in scaling. Generally, if you scale, you will not face any loss."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1473.0,
+            "end": 1478.0,
+            "text": " Yes, depending on the algorithm, you can benefit. Now there is another algorithm called decision tree."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1478.0,
+            "end": 1484.0,
+            "text": " There is no difference in scaling. When you read decision tree, you will understand that there is no need of scaling."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1484.0,
+            "end": 1491.0,
+            "text": " But I will show you an example again. I did the same thing again. I trained decision tree."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1491.0,
+            "end": 1498.0,
+            "text": " Both are different. One is unstandardized and the other is standardized. So this time the result is the same."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1498.0,
+            "end": 1506.0,
+            "text": " Because decision tree is an algorithm on which there is no difference in scaling or standardization."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1506.0,
+            "end": 1513.0,
+            "text": " When you read decision tree and logistic regression, you will remember this video and you will understand that there is no difference."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1513.0,
+            "end": 1520.0,
+            "text": " Now I am not going into the technicalities of decision tree. If you want, you can go to my channel and see the playlist of these two algorithms."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1520.0,
+            "end": 1527.0,
+            "text": " You will understand why standardization doesn't matter in case of decision tree. Now one last point."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1527.0,
+            "end": 1534.0,
+            "text": " The last point is this. I want to show you what happens if outliers are in your data."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1535.0,
+            "end": 1544.0,
+            "text": " So what I did was I studied the range of age and estimated salary in the original data."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1544.0,
+            "end": 1556.0,
+            "text": " I found that the minimum value of age is 18 and the maximum value is 60. Similarly, the minimum value of salary is 15000 and the maximum is 1.5 lakh."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1556.0,
+            "end": 1565.0,
+            "text": " I intentionally put some outliers. For example, I put the data of three people. One has age of 5 years, one has age of 90 and one has age of 95."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1565.0,
+            "end": 1570.0,
+            "text": " Estimated salary of the child is 1000 and the age of the two is 2.5 lakh and 3.5 lakh."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1570.0,
+            "end": 1578.0,
+            "text": " The first one will not buy and the rest will buy. This is outlier data. I appended it to the original data frame."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1578.0,
+            "end": 1587.0,
+            "text": " Now I have 403 rows instead of 400. You can see it in the notebook."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1587.0,
+            "end": 1596.0,
+            "text": " I plotted everything again. If you notice, all this data is here and these are your three outlier points."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1596.0,
+            "end": 1603.0,
+            "text": " Now let's see what happens with outliers when you apply standardization. I hope you are able to understand what will happen."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1603.0,
+            "end": 1615.0,
+            "text": " But if you do everything again, I plotted the train test, called the standard scaler class, made X-trained and X-test scaled, converted them in the data frame."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1615.0,
+            "end": 1633.0,
+            "text": " After that I plotted the graph before scaling and after scaling. This is X-trained data. You can see two outliers."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1633.0,
+            "end": 1646.0,
+            "text": " One outlier went to the test. Don't get confused. But you can see that the outlier is still an outlier. The impact of outlier is not reduced."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1646.0,
+            "end": 1661.0,
+            "text": " Outlier behaves like outlier. This is the most important thing you have to notice. If you apply standardization in an outlier column,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1661.0,
+            "end": 1670.0,
+            "text": " then the impact of outliers is not reduced. Outliers behave as they behave. So you have to handle outliers explicitly."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1670.0,
+            "end": 1682.0,
+            "text": " I did this extra thing to show you this point. But I hope you understood. Now going back to the last point, that is when to use standardization."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1682.0,
+            "end": 1692.0,
+            "text": " You must have understood that if you use standardization, there is no loss. When I applied standardization in decision tree,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1692.0,
+            "end": 1704.0,
+            "text": " then also your accuracy was not reduced or increased. It was the same. So you won't face loss of standardization. But when to apply it, I will tell you."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1704.0,
+            "end": 1713.0,
+            "text": " There are 4-5 cases. Actually, these are the names of some algorithms. Whenever you find these algorithms and you are working on them,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1713.0,
+            "end": 1724.0,
+            "text": " then close your eyes and apply standardization. First is K-means or K-nearest neighbors. In both these algorithms, you calculate Euclidean distances."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1724.0,
+            "end": 1732.0,
+            "text": " And wherever you are calculating distances, if the scale of the variable is too high, then you won't get good results. So here you should do standardization."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1732.0,
+            "end": 1743.0,
+            "text": " Another important feature extraction technique is PCA. In PCA, you have to control variance and you have to do mean centering."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1743.0,
+            "end": 1752.0,
+            "text": " For that, you should do standardization. It is written here. Try to get the feature with maximum variance. And here you should do mean centering."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1752.0,
+            "end": 1758.0,
+            "text": " So when you will read PCA, you will understand. Again, if you want to understand PCA, there is a video on my channel."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1758.0,
+            "end": 1766.0,
+            "text": " Now one more thing, gradient descent. Gradient descent is a very famous thing in machine learning. It is basically that you have a function like this"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1766.0,
+            "end": 1776.0,
+            "text": " and you want to get the minimum value of it. So you start from here and reach here by jumping. Now this is in 2D. It can be in 3D also."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1776.0,
+            "end": 1787.0,
+            "text": " It can be in 4D also. So this technique of calculating minimum is called gradient descent. And in machine learning, it is a very famous technique."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1787.0,
+            "end": 1795.0,
+            "text": " Many algorithms rely on gradient descent to do their work. Linear regression, logistic regression, all deep learning."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1795.0,
+            "end": 1808.0,
+            "text": " All deep learning algorithms rely on gradient descent to do their work. In gradient descent, you initialize some weights."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1808.0,
+            "end": 1818.0,
+            "text": " And you start those weights from 0. So if the scale of two variables is different, then two different weights improve in different ways."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1818.0,
+            "end": 1825.0,
+            "text": " So if one's scale is too high and one's scale is too low, then you cannot converge here. I know this point might sound very technical."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1825.0,
+            "end": 1833.0,
+            "text": " And you should watch the video on gradient descent. Again, it is on my channel. So there you will understand why it is necessary to standardize."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1833.0,
+            "end": 1841.0,
+            "text": " Because if you don't do it, then your multiple weights will initialize from the same values but they will change in different ways."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1841.0,
+            "end": 1848.0,
+            "text": " And you will never be able to converge at this point. So basically your algorithm will never converge. You will not get the best values."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1848.0,
+            "end": 1857.0,
+            "text": " And you will keep on crying. So that's why you use standardization on gradient descent and neural networks."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1857.0,
+            "end": 1864.0,
+            "text": " There are some algorithms where you don't need to use standardization. I will tell you their names."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1864.0,
+            "end": 1871.0,
+            "text": " In future, you will remember them. Decision trees. So in decision trees, you ask a question."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1871.0,
+            "end": 1881.0,
+            "text": " So in this type of comparison, there is no need of scale. You can say 15, 100, 1000."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1881.0,
+            "end": 1886.0,
+            "text": " Actually, I am saying it wrongly. You don't do calculations like this. You do comparisons."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1886.0,
+            "end": 1894.0,
+            "text": " Rather than calculating distances or updating weights, what you do is you do comparisons."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1894.0,
+            "end": 1901.0,
+            "text": " You basically make cuts in the data. So for this, you don't need to change the scale."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1901.0,
+            "end": 1908.0,
+            "text": " So decision tree is an algorithm. Random forest is a tree-based algorithm."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1908.0,
+            "end": 1915.0,
+            "text": " And there are some other famous algorithms like gradient boost, XGBoost."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1915.0,
+            "end": 1920.0,
+            "text": " In all of these, you don't need to scale. Here, if you do it, it won't make a difference."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1920.0,
+            "end": 1929.0,
+            "text": " If you don't do it, it won't make a difference. But if you are dealing with these 5-6 types of algorithms,"
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1930.0,
+            "end": 1938.0,
+            "text": " then standard deviation is a must. So yeah, this is it about standardization."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1938.0,
+            "end": 1944.0,
+            "text": " In tomorrow's video, we will study normalization and how it is different from standardization."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1944.0,
+            "end": 1949.0,
+            "text": " And where to use normalization instead of standardization."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1949.0,
+            "end": 1954.0,
+            "text": " So I hope you liked the video. If so, guys, please consider subscribing, liking, sharing."
+        },
+        {
+            "number": "6",
+            "title": "mp3",
+            "start": 1954.0,
+            "end": 1957.0,
+            "text": " So yeah, that's it. Thanks for watching. Bye."
+        }
+    ],
+    "text": " Hi guys, welcome to my youtube channel. In this video we are going to discuss about feature scaling. So we have studied about feature engineering and we have studied that feature engineering is such an important step in building a machine learning model and we have also seen that there are many more sub steps in feature engineering and one of them is feature scaling. Generally speaking feature scaling is the last thing that you do in a feature engineering pipeline. Meaning after doing everything like data is missing, after imputing it, if you have to apply any transformation, if you have to handle categorical variables, after doing all this and just before giving your data to the machine learning model, you do feature scaling. The good part about feature scaling is it's one of the easiest steps in feature engineering. So in today's video we will talk about feature scaling and the most important technique of feature scaling which we call standardization, we will discuss about that. So let's start this video. So let's start with the formal definition of feature scaling. Feature scaling is a technique to standardize the independent features present in the data in a fixed range. This means that if you have a data set and in data set you have two things, one is your input features and the other is your target variable which you predict. So your input feature is IQ and CGPA and your output is LPA, which means Lakhs per MM package. So here your independent features IQ and CGPA, bringing them in a small range is called feature scaling. That is the core idea. Let's say your IQ is in 100 range and CGPA is in 10 range. So when you do feature scaling, then both of them come in similar range. And trust me it is extremely important for certain machine learning algorithms. Let's discuss why. We are going to discuss why do we need feature scaling. We had briefly discussed this point. I am again discussing this point. So here we have a data set in which one column is age and one column is salary. Now suppose we have a target column, let's say will it purchase or not. Its value will be 1 or 0. Now suppose your age is 50 and one is 27 and salary is 83000 and one is 48000. Now let's say you are solving this classification problem and you are using a KNN algorithm. I am not sure if you have read KNN. But KNN has a simple funda that it calculates the distance between points to do its work. Now you have to go deep and read KNN to understand what I am saying. But you can understand that to do its work, KNN has to calculate distances between two points. Now here you can see if you go to calculate distance, this is one point and this is another point. If we make a coordinate system where age is on x axis and salary is here, then our two points are here. This is first point and this is second point. Now I have to calculate distance between these two. So if you go to calculate distance, you can see that when you are calculating in terms of salaries, basically this is the formula for calculating distance. So if you consider x as salary and y as age, then when you are calculating this difference, it is coming out to be such a big number and the age you are taking out is coming out to be 529. So this factor will dominate and your KNN will not perform as well. And this is just one example. You will get many examples like this in machine learning of different algorithms. We will discuss this in a while. If you don't scale your values, then your results are not good. I will show you this demonstration in today's video. So I hope you are understanding why feature scaling is important. Because if your independent variables are not scaled, then the logic of some of our machine learning models is created in such a way that they will not function well. This is the core idea. Now what are the types of feature scaling available? If someone asks you what are the types of feature scaling, then basically you have only two types. One is standardization and the other is normalization which we will see in the next video. So there are many more techniques in normalization. The main one is Min-Max Scaler. There is also Robust Scaler which works well on outliers. There are few more scalers which we will discuss in the third video. But today's focus is standardization. We have to understand this technique in and out. We have to code it and see how we are achieving feature scaling through it. That is the core idea of this video. So I hope you are understanding the setup till now. Now let's start our discussion around standardization. One more thing, sometimes in machine learning literature, standardization is also called Z-score normalization. Why is it called? We will discuss it in a while. But let's talk about standardization now. It is very simple to discuss standardization. Let's say you have an input column called age. So what will be the values in age? Something like this. I have taken some sample values. Let's say you have 50 or 500 values. Basically you have data of age of 500 customers. Now let's say you have data of salary. Now let's say you have to standardize age. So what is the formula for standardization? You will make a new column called age- and you will transform all the values here. The formula for transforming will be xi-x bar sigma. This is xi-. So if we are calling this column xi, then you can denote all the items with xi. Like this is x1, this is x2, this is x3. Now let's say you have to transform x1. So you have to take out xi-. So xi- is 27-. This is your mean. Mean of what? This is mean of all 500 values. Let's say mean is 32. So you will write 32 here. And then what does sigma denote? This is standard deviation. Now let's say standard deviation is 10. So here it will be 10. So instead of 27, this value will come here. Similarly for second value, 15- mean will be same. Now let's say 32 divided by 10. Similarly 33, 63, 90. This is how simple it is. You have to simply take out all the values from this column and put it in this formula. Now the good part is that when you standardize with this formula, then a new number will come. Let's say 2.3 or minus 1.2. Like this we will get a lot of numbers. We will get exactly 500 numbers because you have transformed all 500 numbers. Now the mean of these 500 numbers will be equal to 0. And their standard deviation will be 1. So this is what happens in standardization. You put it in this formula and scale any column. And the new values that you get by scaling, one characteristic of that is that the mean of the new series is always 0 and standard deviation is always 1. Now let's try to understand one more thing that what is geometric intuition of this. Like what is geometric intuition? Means how is this thing working? Now we are taking an example of age and salary. We have two columns and 500 people's data. So if I plot age on x-axis and salary on y-axis, then all the data will look like this. 500 rows are basically a point on this coordinate system. Now we have to transform these coordinates. Means we have to transform age and salary. And we have to take this to a new coordinate system where we can call it age-salary-. Now notice that the mean of this will be somewhere here. Means this is the mean of age and this is the mean of salary. And this is the spread of your data which talks about standard deviation. This is the spread on age axis and this is the spread on salary axis. Now what you have to do is, first of all, when you do standardization, then the first thing is that your mean, means the mean of both, age and salary, should be zero. Means this whole data, this whole block should come here like this. I made it a bit fast but I guess you get the idea. Now the mean is here. Means the mean of age and salary are both zero. This is the first thing. Always you have to center this whole thing. This is called mean centering. Second, suppose now standard deviation was 5 and in terms of salary standard deviation was 6. So now what will happen, in terms of both, standard deviation will be reduced. Means basically the spread of data on both the axis will be reduced so that sigma in terms of age, as in standard deviation in terms of age will be 1 and standard deviation in terms of salary will also be 1. So in a way what you did is, first you took this whole thing to the center which is called mean centering and then you converted it in standard deviation scale. So basically if standard deviation was more than 1, then you squished it. Means you sent this whole thing inside. If standard deviation was less, suppose it was 0.5, then you would have sent it outside, you would have expanded it. But if your standard deviation is more than 1, then you squish it. So geometrically if you want to understand, you are doing two things. You are scaling down in terms of standard deviation. If you were small then you are scaling up. But you are going to a range. 1 is the range. And in terms of mean, you are centering it. So there are two things in standard deviation. First is mean centering and second is scaling by the factor of standard deviation. These two things you do. This is the geometric intuition of standardization. So I hope you understood this discussion. Now in the next step, we will do two things. First we will see an example on a real world dataset that how does standardization work and why is it needed. We will see both the things. And then we will see one more thing. What if there are outliers in my data? Means if my data is like this and one data is here. So when we are bringing it here, then what will happen to this outlier? We will answer this question. And then we will discuss one last point that when should we use standardization specially so that you get all this knowledge. So now let's discuss an example. So I have already prepared a notebook for you. This is the notebook and this is the dataset. Means I have imported 3-4 libraries. This is my dataset. I have downloaded social network ads from Kaggle. And this is my data. I have done some processing with data. I have removed some columns from my data. I have kept the columns that I wanted. Age, Estimated salary, Purchased. Will you buy or not? Classification problem. Now see when you have to do feature scaling, In both cases, you should do train test split first. This is recommended. You can do it without doing it but it is recommended that you do train test split. So I have done train test split here. Now after doing train test split, I will run things in front of you. This is my data and this is my train test split. After doing this, X train's shape 280 rows 2 columns and 120 rows 2 columns. Now in scikit learn, you have a standard scalar class which does exactly the same thing that we have discussed. It will transform every value. By using which formula? XI-mean divided by standard deviation. You can make this class by yourself. I can show you but you can try it yourself. You have made an object of this class by saying scalar. First of all, you run X train and fit it. Basically, you learn from X train that what are the values. You learn and store everything here. You store mean and standard deviation value. You are fitting it. Fit means doing two things. First, you calculate mean of both columns. Like you are passing X train, you are passing 2 columns. I will show you by running this. If I write scalar.mean, it has remembered that this is mean of age and this is mean of salary. Similarly, it has stored standard deviation. You are fitting. Now you are transforming. You are taking every point of X train and applying that formula. You are storing values in X train and X test. You learn from training data but you transform both. You don't learn from both. You just learn from training and transform test and train. Next, what is the problem of standard scalar? If you give data frame, which I have given. X train is a data frame. Data frame takes but returns numpy array. It is difficult to see. I have done that only. I have sent numpy data frame X train. Pandas data frame. When I applied scaling operation on it, I got X train scaled which is numpy array. This is a problem. I have not done anything to solve this. I have converted X train scaled in data frame. Now X train scaled is seen. You can see age value is scaled. Similarly, salary value is scaled. Now what I did is I was showing you using describe function. If you take original X train and apply describe on it. If you talk about age column, mean is 37.9 and mean salary of original data set is 69000. Standard deviation is 10 and it is 34000. When I apply X train scaled on it, Age mean is 0, salary mean is 0 and standard deviation is 1. I wanted to show you that scaling is done and both distributions are 0 and 1. Now let's see what happened by scaling. I have written some code. I have not done anything. I have made a scatter plot. If you focus on first graph, before scaling I have kept age on x axis and salary on y axis and plotted all data points. I have plotted X train and X train scaled. If you see, there is no difference. Points are same. Basically, shape of data is same. If you talk about scale, 40 is mean age and here it is 0. Similarly, here also you can see it is 0. So data is centered. Origin is here and here. So your data is centered and you have restricted it in standard deviation. This is the first thing I wanted to show you. Next is, if you want to see the real benefit of scaling, you can see this graph. Here I have plotted PDF of probability density function, age and estimated salary. So focus on first graph. Here I have plotted PDF of age and estimated salary. Now you can see, I can see only blue line which is actually PDF of age. This orange line is estimated salary. Since age is in very small range, probably 20-60 years. So in very small range, all data is age. So this value has peaked. Whereas salaries are spread in very big range. So it is flat. Basically, I want to show you that there is no comparison between both. Because their scale is very different. If you focus on right side, you can see that when you applied scaling and standardization, both distributions are comparable. Which means you can apply any operations. Since both are in equal scale, your algorithms will perform better. So this is one thing you should have seen. Next, if you talk about the impact of age and estimated salary, then again I have plotted this graph. Age distribution before scaling. And if you focus on numbers below, then this is original. This was the distribution. This was the shape of the distribution. And when we scaled it, even after that distribution is same. Only scale changed. So this thing you should remember that distribution is retained. There is no problem in that. Data is same as it is. And same goes with this one, salary. So salary distribution before standardization was this. But after the distribution, it is again the same. Only scale changed. So this thing you should learn that when you apply standardization, there is no difference. At least the shape of the distribution is the same. Only scale changed. Your mean will be 0 and standard deviation will be 1. Now here is an interesting thing. We discussed that scaling is important. So here I have used an algorithm called logistic regression. This is an algorithm which you will understand in future that in logistic regression, it is important to scale and give values. If you don't scale and give values, then your results are not good. So I did that. I am showing you an experiment. I made two logistic regression objects. One is normal logistic regression and one is LR scale. I trained the first object on unscaled values. And I trained the second one on scaled values. I want to compare the performance of both. And here I did the same prediction. And when I got the accuracy score, this is actually interesting. When you were taking the actual data without scaling or standardization, your accuracy was 65%. And when you scaled it, your accuracy increased to 86%. So you can see this experiment proves how important scaling is. Especially in certain algorithms. First of all, there is no loss in scaling. Generally, if you scale, you will not face any loss. Yes, depending on the algorithm, you can benefit. Now there is another algorithm called decision tree. There is no difference in scaling. When you read decision tree, you will understand that there is no need of scaling. But I will show you an example again. I did the same thing again. I trained decision tree. Both are different. One is unstandardized and the other is standardized. So this time the result is the same. Because decision tree is an algorithm on which there is no difference in scaling or standardization. When you read decision tree and logistic regression, you will remember this video and you will understand that there is no difference. Now I am not going into the technicalities of decision tree. If you want, you can go to my channel and see the playlist of these two algorithms. You will understand why standardization doesn't matter in case of decision tree. Now one last point. The last point is this. I want to show you what happens if outliers are in your data. So what I did was I studied the range of age and estimated salary in the original data. I found that the minimum value of age is 18 and the maximum value is 60. Similarly, the minimum value of salary is 15000 and the maximum is 1.5 lakh. I intentionally put some outliers. For example, I put the data of three people. One has age of 5 years, one has age of 90 and one has age of 95. Estimated salary of the child is 1000 and the age of the two is 2.5 lakh and 3.5 lakh. The first one will not buy and the rest will buy. This is outlier data. I appended it to the original data frame. Now I have 403 rows instead of 400. You can see it in the notebook. I plotted everything again. If you notice, all this data is here and these are your three outlier points. Now let's see what happens with outliers when you apply standardization. I hope you are able to understand what will happen. But if you do everything again, I plotted the train test, called the standard scaler class, made X-trained and X-test scaled, converted them in the data frame. After that I plotted the graph before scaling and after scaling. This is X-trained data. You can see two outliers. One outlier went to the test. Don't get confused. But you can see that the outlier is still an outlier. The impact of outlier is not reduced. Outlier behaves like outlier. This is the most important thing you have to notice. If you apply standardization in an outlier column, then the impact of outliers is not reduced. Outliers behave as they behave. So you have to handle outliers explicitly. I did this extra thing to show you this point. But I hope you understood. Now going back to the last point, that is when to use standardization. You must have understood that if you use standardization, there is no loss. When I applied standardization in decision tree, then also your accuracy was not reduced or increased. It was the same. So you won't face loss of standardization. But when to apply it, I will tell you. There are 4-5 cases. Actually, these are the names of some algorithms. Whenever you find these algorithms and you are working on them, then close your eyes and apply standardization. First is K-means or K-nearest neighbors. In both these algorithms, you calculate Euclidean distances. And wherever you are calculating distances, if the scale of the variable is too high, then you won't get good results. So here you should do standardization. Another important feature extraction technique is PCA. In PCA, you have to control variance and you have to do mean centering. For that, you should do standardization. It is written here. Try to get the feature with maximum variance. And here you should do mean centering. So when you will read PCA, you will understand. Again, if you want to understand PCA, there is a video on my channel. Now one more thing, gradient descent. Gradient descent is a very famous thing in machine learning. It is basically that you have a function like this and you want to get the minimum value of it. So you start from here and reach here by jumping. Now this is in 2D. It can be in 3D also. It can be in 4D also. So this technique of calculating minimum is called gradient descent. And in machine learning, it is a very famous technique. Many algorithms rely on gradient descent to do their work. Linear regression, logistic regression, all deep learning. All deep learning algorithms rely on gradient descent to do their work. In gradient descent, you initialize some weights. And you start those weights from 0. So if the scale of two variables is different, then two different weights improve in different ways. So if one's scale is too high and one's scale is too low, then you cannot converge here. I know this point might sound very technical. And you should watch the video on gradient descent. Again, it is on my channel. So there you will understand why it is necessary to standardize. Because if you don't do it, then your multiple weights will initialize from the same values but they will change in different ways. And you will never be able to converge at this point. So basically your algorithm will never converge. You will not get the best values. And you will keep on crying. So that's why you use standardization on gradient descent and neural networks. There are some algorithms where you don't need to use standardization. I will tell you their names. In future, you will remember them. Decision trees. So in decision trees, you ask a question. So in this type of comparison, there is no need of scale. You can say 15, 100, 1000. Actually, I am saying it wrongly. You don't do calculations like this. You do comparisons. Rather than calculating distances or updating weights, what you do is you do comparisons. You basically make cuts in the data. So for this, you don't need to change the scale. So decision tree is an algorithm. Random forest is a tree-based algorithm. And there are some other famous algorithms like gradient boost, XGBoost. In all of these, you don't need to scale. Here, if you do it, it won't make a difference. If you don't do it, it won't make a difference. But if you are dealing with these 5-6 types of algorithms, then standard deviation is a must. So yeah, this is it about standardization. In tomorrow's video, we will study normalization and how it is different from standardization. And where to use normalization instead of standardization. So I hope you liked the video. If so, guys, please consider subscribing, liking, sharing. So yeah, that's it. Thanks for watching. Bye."
+}
